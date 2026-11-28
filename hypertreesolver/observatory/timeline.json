@@ -1996,6 +1996,51 @@
       "title": "Gecombineerde faseoptimalisatie verkort de volledige route verder",
       "summary": "Op de vrijgegeven twaalfzettenontwikkelstand van vaste 3^5 combineert de producent een kortere tussenfase met de nieuwe slotfase. De vier complete ruwe routes kosten 39.096, 33.798, 36.562 en 31.264 primitieve QTM; na dezelfde afzonderlijke reductie 39.020, 33.742, 36.496 en 31.218. De beste gereduceerde route is 7.802 QTM korter dan de gereduceerde referentie. De fase-uitgang is gelijk op alle 2.430 gerichte markers. Alle acht routes zijn volgens het checkpoint fysiek vooruit en terug gecontroleerd en bereiken Color en Labels eerst op hun eigen eindcursor. Dit zijn constructieve bovengrenzen, geen faseoptimum, geen state-only productprestatie en geen onafhankelijke review van deze nieuwe matrix.",
       "status": "result"
+    },
+    {
+      "id": "vis1-w3-state-only-stream-final-receipt",
+      "date": "2026-11-28T22:05:22Z",
+      "track": "solver",
+      "wave": "VIS1",
+      "title": "State-only solver geeft daadwerkelijk opeenvolgende verbeteringen uit",
+      "summary": "Op vaste 3^5 ontvangt de fysiek verifiërende C#-ontvangroute voor de vrijgegeven Color-ontwikkelstanden vijf opeenvolgende kandidaten: dev12 39.096, 33.798, 33.742, 31.264 en 31.218; dev24 40.994, 35.220, 35.126, 30.044 en 29.988 primitieve QTM. De eerste route is geverifieerd na 9,969 respectievelijk 10,366 s vanaf processtart; de beste na 15,075 en 15,386 s. Beide eerste routes zijn vóór de terminalmelding beschikbaar. De laatste verificatie loopt voorbij de ontvangst van de terminalmelding, maar wordt vóór diens verwerking afgerond. Known8 Color en Labels leveren elk 8 QTM. Dit is een producentproef met de echte procesketen en ontvangverificatie, nog geen gemonteerde paneelproef of algemene optimaliteitsclaim.",
+      "status": "result"
+    },
+    {
+      "id": "vis1-k04-dev24-complete-phase-matrix",
+      "date": "2026-11-28T22:06:33Z",
+      "track": "knowledge",
+      "wave": "K04",
+      "title": "Gecombineerde faseoptimalisatie nu ook op de langere ontwikkelstand",
+      "summary": "De K-04-review op de vrijgegeven vaste 3^5 dev24-stand vergelijkt vier complete ruwe routes van 40.994, 35.220, 35.818 en 30.044 primitieve QTM. Na dezelfde afzonderlijke reductie bedragen de kosten 40.880, 35.126, 35.742 en 29.988. De beste gereduceerde route is 10.892 QTM korter dan de gereduceerde referentie. De volledige tussenfase-uitgang is gelijk op alle 2.430 markers. De review rapporteert fysieke forward- en inversereplay en eerste zichtbare doelbereiking op de eigen eindcursor; het beste woord komt overeen met de state-only producentuitvoer. Dit zijn constructieve bovengrenzen, geen afzonderlijke faseoptima of primitief optimum.",
+      "status": "result"
+    },
+    {
+      "id": "vis1-k07-capacity-and-s09-negative-search",
+      "date": "2026-11-28T22:06:33Z",
+      "track": "joint",
+      "wave": "K07 / S09",
+      "title": "Exacte capaciteitsreferentie en begrensde negatieve zoekproef",
+      "summary": "De K-07-review controleert de exacte middenzetcapaciteit 10.752 voor d=12 en k=5 met gehele combinatoriek. De afzonderlijke S-09-proef op de vrijgegeven vaste 3^5 dev12-stand verandert de volgorde van toegelaten kinderen bij zoekstraal 12. Na 249.840 kindovergangen in 1,761 s is geen route gevonden; de bestaande route van 39.020 QTM bleef behouden. De zoekstraal is niet uitgeput. Dit negatieve zoekresultaat is geen uitsluiting op afstand 12 en wijzigt de afzonderlijk bewezen bronafstand niet.",
+      "status": "result"
+    },
+    {
+      "id": "vis1-k03-k04-independent-raw-route-reviews",
+      "date": "2026-11-28T22:07:38Z",
+      "track": "knowledge",
+      "wave": "K03 / K04",
+      "title": "Onafhankelijke fysieke review van drie ruwe constructieve routes",
+      "summary": "Een onafhankelijke fysieke replay bevestigt de twee volledige ruwe W53-routes van 33.798 en 35.220 primitieve QTM voor dev12 en dev24, en de gecombineerde ruwe W36/W53-route van 31.264 QTM voor dev12. Color en Labels worden voor het eerst bereikt op de eigen eindcursor; inverse replay herstelt de bron. De ruwe W53-routes behouden 2.110 lagere markers aan de fase-uitgang; de alternatieve C6-uitgang van dev12 is gelijk op alle 2.430 markers. Deze onafhankelijke review dekt de ruwe woorden, niet de afzonderlijk gereduceerde woorden, faseoptimaliteit of productlatenties.",
+      "status": "result"
+    },
+    {
+      "id": "vis1-w3-mounted-stream-cross-platform-dev12-dev24",
+      "date": "2026-11-28T22:16:18Z",
+      "track": "joint",
+      "wave": "VIS1",
+      "title": "Gemonteerde productketen ontvangt en speelt verbeterende solverroutes af",
+      "summary": "De headless gemonteerde paneel- en scèneproef op Windows en Linux levert voor vaste 3^5 op drie bekende ontwikkelbronnen vier geval/doelcombinaties per platform: known8 Color en Labels elk 8 QTM; dev12 Color 39.096 → 33.798 → 33.742 → 31.264 → 31.218; dev24 Color 40.994 → 35.220 → 35.126 → 30.044 → 29.988. De eerste bedienbare langere route verschijnt vóór terminal, op Windows/Linux na 6,699/8,386 s voor dev12 en 6,925/8,365 s voor dev24. Beste acceptatie respectievelijk 10,876/13,524 en 10,762/13,390 s. Alle vier combinaties per platform zijn daadwerkelijk aangetroffen; volledige lange playback, onderbreking, hervatting en inverse zijn op dev12 getest, niet op dev24. Geen algemene dekking, menselijke schermacceptatie, volledige lange replay van dev24 of bewijs van retentie bij een echte producerstop in het paneel. De proef gebruikt nog een onderzoeksprovider met afzonderlijke runtime, geen definitieve productiearchitectuur.",
+      "status": "result"
     }
   ]
 }
