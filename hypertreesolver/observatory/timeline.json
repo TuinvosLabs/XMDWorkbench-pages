@@ -1960,6 +1960,15 @@
       "title": "Langere ontwikkelbron levert eerste geverifieerde route en afzonderlijke reductie",
       "summary": "Vervolg op het eerdere checkpoint zonder bovengrens: in een nieuwe producentvergelijking op vaste 3^5 Color leveren beide providerversies voor de langere vrijgegeven ontwikkelbron een afspeelbare route van 40.994 primitieve QTM (L=12). Voor de nieuwe provider is de gemeten tijd tot terugkeer van het geverifieerde plan 20,407 s, geen paneelresponsmeting. Een afzonderlijke vervolgreductie brengt het woord naar 40.880 QTM (114 minder), met dezelfde volledige eindstand, eerste zichtbare doelhit en inversecontrole op alle 2.430 markers. De twaalfzettenontwikkelbron levert opnieuw 39.096 QTM. Geen geïntegreerde reductie, algemene dekking, algemene tijdgarantie of bewezen optimum voor de lange route. Eerdere negatieve proeven blijven geldig; onafhankelijke review staat open.",
       "status": "result"
+    },
+    {
+      "id": "vis1-mounted-scene-known8-cross-platform",
+      "date": "2026-11-28T12:10:40Z",
+      "track": "solver",
+      "wave": "VIS1",
+      "title": "Exacte achtzettenroute in de gemonteerde productketen",
+      "summary": "Voor vaste 3^5 bereiken Color en Labels op dezelfde vrijgegeven ontwikkelstand elk 8 primitieve QTM (L=U=8) in een headless proef met het daadwerkelijk gemonteerde solverpaneel en de scène. De oudere provider gebruikt hier een beperkte brongebonden adapterhorizon; dit is niet de integratie van de nieuwere automatische providerpolicy. Op Windows is het plan gereed na 937,5 en 860,4 ms, op Linux na 818,1 en 777,0 ms, telkens één meting per doel. Afzonderlijke fysieke forward- en inversereplay, omkeerbare playback en broninvalidatie zijn gecontroleerd. Beide geslaagde proeven gebruiken identieke productbron; de productwijziging is nog niet in de hoofdversie opgenomen. Geen menselijke scherm- of GPU-acceptatie, geen algemene dekking, geen bewijs van streaming of langere oplossingen in het paneel.",
+      "status": "result"
     }
   ]
 }
