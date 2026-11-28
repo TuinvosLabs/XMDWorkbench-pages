@@ -2,16 +2,16 @@
   "schema": "observatory-publication/1",
   "version": "1.0",
   "lastEvent": "2026-11-28T22:16:18Z",
-  "graphVersion": "v10",
+  "graphVersion": "v16",
   "timelineCount": 133,
   "graphCounts": {
-    "id": "v10",
-    "layer": 9,
-    "label": "Langere state-only zoekactie en constructieve discovery",
-    "nodes": 634,
-    "relations": 583,
-    "sources": 130,
-    "date": "2026-11-26"
+    "id": "v16",
+    "layer": 15,
+    "label": "Gereconcilieerde solver- en kennisprojectie",
+    "nodes": 665,
+    "relations": 612,
+    "sources": 167,
+    "date": "2026-11-28"
   },
   "notice": "Publieke afgeleide onderzoeksweergave. Geen interne bronregisters of ruwe bewijzen. Wetenschappelijke resultaten zijn gebonden aan de getoonde onderzoekscontracten."
 }

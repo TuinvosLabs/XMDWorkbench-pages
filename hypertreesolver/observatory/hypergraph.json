@@ -90,6 +90,60 @@
       "relations": 583,
       "sources": 130,
       "date": "2026-11-26"
+    },
+    {
+      "id": "v11",
+      "layer": 10,
+      "label": "Historische route en axiale projecties",
+      "nodes": 639,
+      "relations": 588,
+      "sources": 134,
+      "date": "2026-11-26"
+    },
+    {
+      "id": "v12",
+      "layer": 11,
+      "label": "Zichtbare afstand en disjuncte tegels",
+      "nodes": 644,
+      "relations": 594,
+      "sources": 139,
+      "date": "2026-11-26"
+    },
+    {
+      "id": "v13",
+      "layer": 12,
+      "label": "Projecties, macrotransport en zoekportfolio",
+      "nodes": 650,
+      "relations": 600,
+      "sources": 147,
+      "date": "2026-11-26"
+    },
+    {
+      "id": "v14",
+      "layer": 13,
+      "label": "Gereconcilieerde discovery-onderzoekslaag",
+      "nodes": 652,
+      "relations": 601,
+      "sources": 150,
+      "date": "2026-11-26"
+    },
+    {
+      "id": "v15",
+      "layer": 14,
+      "label": "Zichtbare karaktergrenzen en routecontracten",
+      "nodes": 657,
+      "relations": 604,
+      "sources": 156,
+      "date": "2026-11-26"
+    },
+    {
+      "id": "v16",
+      "layer": 15,
+      "label": "Gereconcilieerde solver- en kennisprojectie",
+      "nodes": 665,
+      "relations": 612,
+      "sources": 167,
+      "date": "2026-11-28"
     }
   ],
   "nodes": [
@@ -4529,6 +4583,223 @@
       "kind": "result",
       "layer": 9,
       "label": "Geïntegreerde solververificatie",
+      "named": true
+    },
+    {
+      "id": "N0635",
+      "kind": "result",
+      "layer": 10,
+      "label": "Historische state-only oplossingsroute",
+      "named": true
+    },
+    {
+      "id": "N0636",
+      "kind": "lemma",
+      "layer": 10,
+      "label": "Additieve axiale pariteitsprojecties",
+      "named": true
+    },
+    {
+      "id": "N0637",
+      "kind": "result",
+      "layer": 10,
+      "label": "Exacte afstand voor historisch Full-doel",
+      "named": true
+    },
+    {
+      "id": "N0638",
+      "kind": "lemma",
+      "layer": 10,
+      "label": "Georiënteerd doel en centrumframe",
+      "named": true
+    },
+    {
+      "id": "N0639",
+      "kind": "result",
+      "layer": 10,
+      "label": "Historische zichtbare afstandskandidaten",
+      "named": true
+    },
+    {
+      "id": "N0640",
+      "kind": "lemma",
+      "layer": 11,
+      "label": "Kosten van hoek- en centrumherstel",
+      "named": true
+    },
+    {
+      "id": "N0641",
+      "kind": "result",
+      "layer": 11,
+      "label": "Uitsluiting van korte zichtbare routes",
+      "named": true
+    },
+    {
+      "id": "N0642",
+      "kind": "lemma",
+      "layer": 11,
+      "label": "Noodzakelijke middendraaien",
+      "named": true
+    },
+    {
+      "id": "N0643",
+      "kind": "result",
+      "layer": 11,
+      "label": "Exacte zichtbare afstand op historische stand",
+      "named": true
+    },
+    {
+      "id": "N0644",
+      "kind": "result",
+      "layer": 11,
+      "label": "Disjuncte achtlabeltegels",
+      "named": true
+    },
+    {
+      "id": "N0645",
+      "kind": "lemma",
+      "layer": 12,
+      "label": "Axiaal doelbeeld voor zichtbare doelen",
+      "named": true
+    },
+    {
+      "id": "N0646",
+      "kind": "lemma",
+      "layer": 12,
+      "label": "Gezamenlijke centrum- en rank-4-projectie",
+      "named": true
+    },
+    {
+      "id": "N0647",
+      "kind": "result",
+      "layer": 12,
+      "label": "Lokale hoekactie via overlappende macro’s",
+      "named": true
+    },
+    {
+      "id": "N0648",
+      "kind": "lemma",
+      "layer": 12,
+      "label": "Tariefbehoudende catalogussymmetrie",
+      "named": true
+    },
+    {
+      "id": "N0649",
+      "kind": "result",
+      "layer": 12,
+      "label": "State-only portfoliovergelijking",
+      "named": true
+    },
+    {
+      "id": "N0650",
+      "kind": "result",
+      "layer": 12,
+      "label": "Wortelrangschikking per zoekrichting",
+      "named": true
+    },
+    {
+      "id": "N0651",
+      "kind": "result",
+      "layer": 13,
+      "label": "Kennisknoop N0651",
+      "named": false
+    },
+    {
+      "id": "N0652",
+      "kind": "result",
+      "layer": 13,
+      "label": "Analytische kaart en buurbehoud",
+      "named": true
+    },
+    {
+      "id": "N0653",
+      "kind": "result",
+      "layer": 14,
+      "label": "Gezamenlijk beeld van framepariteit",
+      "named": true
+    },
+    {
+      "id": "N0654",
+      "kind": "result",
+      "layer": 14,
+      "label": "Combinatie van zichtbare ondergrenzen",
+      "named": true
+    },
+    {
+      "id": "N0655",
+      "kind": "result",
+      "layer": 14,
+      "label": "Gedeelde macrovoorbereiding bij vaste volgorde",
+      "named": true
+    },
+    {
+      "id": "N0656",
+      "kind": "result",
+      "layer": 14,
+      "label": "Kennisknoop N0656",
+      "named": false
+    },
+    {
+      "id": "N0657",
+      "kind": "result",
+      "layer": 14,
+      "label": "Kennisknoop N0657",
+      "named": false
+    },
+    {
+      "id": "N0658",
+      "kind": "result",
+      "layer": 15,
+      "label": "Retentieverlies in de zoekboom",
+      "named": true
+    },
+    {
+      "id": "N0659",
+      "kind": "result",
+      "layer": 15,
+      "label": "Zoekbreedte en zoekdiepte",
+      "named": true
+    },
+    {
+      "id": "N0660",
+      "kind": "result",
+      "layer": 15,
+      "label": "Vijf zichtbare patroonprojecties",
+      "named": true
+    },
+    {
+      "id": "N0661",
+      "kind": "result",
+      "layer": 15,
+      "label": "Karaktergrens naast patroonafstanden",
+      "named": true
+    },
+    {
+      "id": "N0662",
+      "kind": "result",
+      "layer": 15,
+      "label": "Gepaarde breedtevergelijking",
+      "named": true
+    },
+    {
+      "id": "N0663",
+      "kind": "result",
+      "layer": 15,
+      "label": "Hergebruik van betaalde voorbereiding",
+      "named": true
+    },
+    {
+      "id": "N0664",
+      "kind": "result",
+      "layer": 15,
+      "label": "Macrocompositie met gewenst overlapeffect",
+      "named": true
+    },
+    {
+      "id": "N0665",
+      "kind": "lemma",
+      "layer": 15,
+      "label": "Unie van catalogusuitsluitingen",
       "named": true
     }
   ],
@@ -11358,7 +11629,345 @@
       "conclusions": [
         "N0634"
       ]
+    },
+    {
+      "id": "H0584",
+      "kind": "dependency",
+      "layer": 10,
+      "premises": [
+        "N0625",
+        "N0627"
+      ],
+      "conclusions": [
+        "N0635"
+      ]
+    },
+    {
+      "id": "H0585",
+      "kind": "dependency",
+      "layer": 10,
+      "premises": [
+        "N0626"
+      ],
+      "conclusions": [
+        "N0636"
+      ]
+    },
+    {
+      "id": "H0586",
+      "kind": "dependency",
+      "layer": 10,
+      "premises": [
+        "N0635",
+        "N0636"
+      ],
+      "conclusions": [
+        "N0637"
+      ]
+    },
+    {
+      "id": "H0587",
+      "kind": "dependency",
+      "layer": 10,
+      "premises": [
+        "N0636",
+        "N0637"
+      ],
+      "conclusions": [
+        "N0638"
+      ]
+    },
+    {
+      "id": "H0588",
+      "kind": "dependency",
+      "layer": 10,
+      "premises": [
+        "N0626",
+        "N0635"
+      ],
+      "conclusions": [
+        "N0639"
+      ]
+    },
+    {
+      "id": "H0589",
+      "kind": "dependency",
+      "layer": 11,
+      "premises": [
+        "N0636",
+        "N0638"
+      ],
+      "conclusions": [
+        "N0640"
+      ]
+    },
+    {
+      "id": "H0590",
+      "kind": "dependency",
+      "layer": 11,
+      "premises": [
+        "N0640",
+        "N0639"
+      ],
+      "conclusions": [
+        "N0641"
+      ]
+    },
+    {
+      "id": "H0591",
+      "kind": "dependency",
+      "layer": 11,
+      "premises": [
+        "N0640"
+      ],
+      "conclusions": [
+        "N0642"
+      ]
+    },
+    {
+      "id": "H0592",
+      "kind": "dependency",
+      "layer": 11,
+      "premises": [
+        "N0641",
+        "N0642",
+        "N0635"
+      ],
+      "conclusions": [
+        "N0643"
+      ]
+    },
+    {
+      "id": "H0593",
+      "kind": "dependency",
+      "layer": 11,
+      "premises": [
+        "N0629",
+        "N0618"
+      ],
+      "conclusions": [
+        "N0644"
+      ]
+    },
+    {
+      "id": "H0594",
+      "kind": "association",
+      "layer": 11,
+      "premises": [
+        "N0630"
+      ],
+      "conclusions": [
+        "N0642"
+      ]
+    },
+    {
+      "id": "H0595",
+      "kind": "dependency",
+      "layer": 12,
+      "premises": [
+        "N0636",
+        "N0626"
+      ],
+      "conclusions": [
+        "N0645"
+      ]
+    },
+    {
+      "id": "H0596",
+      "kind": "dependency",
+      "layer": 12,
+      "premises": [
+        "N0640",
+        "N0626"
+      ],
+      "conclusions": [
+        "N0646"
+      ]
+    },
+    {
+      "id": "H0597",
+      "kind": "dependency",
+      "layer": 12,
+      "premises": [
+        "N0617",
+        "N0644"
+      ],
+      "conclusions": [
+        "N0647"
+      ]
+    },
+    {
+      "id": "H0598",
+      "kind": "dependency",
+      "layer": 12,
+      "premises": [
+        "N0628"
+      ],
+      "conclusions": [
+        "N0648"
+      ]
+    },
+    {
+      "id": "H0599",
+      "kind": "dependency",
+      "layer": 12,
+      "premises": [
+        "N0635"
+      ],
+      "conclusions": [
+        "N0649"
+      ]
+    },
+    {
+      "id": "H0600",
+      "kind": "dependency",
+      "layer": 12,
+      "premises": [
+        "N0635",
+        "N0625"
+      ],
+      "conclusions": [
+        "N0650"
+      ]
+    },
+    {
+      "id": "H0601",
+      "kind": "dependency",
+      "layer": 13,
+      "premises": [
+        "N0616",
+        "N0621",
+        "N0630"
+      ],
+      "conclusions": [
+        "N0651"
+      ]
+    },
+    {
+      "id": "H0602",
+      "kind": "dependency",
+      "layer": 14,
+      "premises": [
+        "N0645"
+      ],
+      "conclusions": [
+        "N0653"
+      ]
+    },
+    {
+      "id": "H0603",
+      "kind": "dependency",
+      "layer": 14,
+      "premises": [
+        "N0653",
+        "N0646"
+      ],
+      "conclusions": [
+        "N0654"
+      ]
+    },
+    {
+      "id": "H0604",
+      "kind": "dependency",
+      "layer": 14,
+      "premises": [
+        "N0647"
+      ],
+      "conclusions": [
+        "N0655"
+      ]
+    },
+    {
+      "id": "H0605",
+      "kind": "dependency",
+      "layer": 15,
+      "premises": [
+        "N0625",
+        "N0649"
+      ],
+      "conclusions": [
+        "N0658"
+      ]
+    },
+    {
+      "id": "H0606",
+      "kind": "dependency",
+      "layer": 15,
+      "premises": [
+        "N0649",
+        "N0658"
+      ],
+      "conclusions": [
+        "N0659"
+      ]
+    },
+    {
+      "id": "H0607",
+      "kind": "dependency",
+      "layer": 15,
+      "premises": [
+        "N0646"
+      ],
+      "conclusions": [
+        "N0660"
+      ]
+    },
+    {
+      "id": "H0608",
+      "kind": "dependency",
+      "layer": 15,
+      "premises": [
+        "N0645",
+        "N0660"
+      ],
+      "conclusions": [
+        "N0661"
+      ]
+    },
+    {
+      "id": "H0609",
+      "kind": "dependency",
+      "layer": 15,
+      "premises": [
+        "N0659"
+      ],
+      "conclusions": [
+        "N0662"
+      ]
+    },
+    {
+      "id": "H0610",
+      "kind": "dependency",
+      "layer": 15,
+      "premises": [
+        "N0644"
+      ],
+      "conclusions": [
+        "N0663"
+      ]
+    },
+    {
+      "id": "H0611",
+      "kind": "dependency",
+      "layer": 15,
+      "premises": [
+        "N0647"
+      ],
+      "conclusions": [
+        "N0664"
+      ]
+    },
+    {
+      "id": "H0612",
+      "kind": "dependency",
+      "layer": 15,
+      "premises": [
+        "N0648"
+      ],
+      "conclusions": [
+        "N0665"
+      ]
     }
   ],
-  "description": "Gesaneerde actieve incidentietopologie. Alle actieve knopen en hyperrelaties in de vier gecontroleerde versies zijn opgenomen. Alleen geselecteerde onderzoekslabels zijn publiek gemaakt. Overige labels, bronpinnen, guards, bewijsdata en interne toelatingsstatus blijven privé. Een relationele verbinding is geen formele bewijsacceptatie. CHAIN-03/04 en het S-programma zijn research-overlays, geen nieuwe canonieke toelatingen."
+  "description": "Gesaneerde actieve incidentietopologie. Alle actieve knopen en hyperrelaties in de vier gecontroleerde versies zijn opgenomen. Alleen geselecteerde onderzoekslabels zijn publiek gemaakt. Overige labels, bronpinnen, guards, bewijsdata en interne toelatingsstatus blijven privé. Een relationele verbinding is geen formele bewijsacceptatie. CHAIN-03/04 en het S-programma zijn research-overlays, geen nieuwe canonieke toelatingen. De opvolgende gereconcilieerde onderzoeksprojecties zijn structureel gevalideerde append-only overlays, geen nieuwe canonieke toelatingen."
 }
