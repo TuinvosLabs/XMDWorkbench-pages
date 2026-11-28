@@ -1969,6 +1969,33 @@
       "title": "Exacte achtzettenroute in de gemonteerde productketen",
       "summary": "Voor vaste 3^5 bereiken Color en Labels op dezelfde vrijgegeven ontwikkelstand elk 8 primitieve QTM (L=U=8) in een headless proef met het daadwerkelijk gemonteerde solverpaneel en de scène. De oudere provider gebruikt hier een beperkte brongebonden adapterhorizon; dit is niet de integratie van de nieuwere automatische providerpolicy. Op Windows is het plan gereed na 937,5 en 860,4 ms, op Linux na 818,1 en 777,0 ms, telkens één meting per doel. Afzonderlijke fysieke forward- en inversereplay, omkeerbare playback en broninvalidatie zijn gecontroleerd. Beide geslaagde proeven gebruiken identieke productbron; de productwijziging is nog niet in de hoofdversie opgenomen. Geen menselijke scherm- of GPU-acceptatie, geen algemene dekking, geen bewijs van streaming of langere oplossingen in het paneel.",
       "status": "result"
+    },
+    {
+      "id": "vis1-dev12-independent-exact-distance",
+      "date": "2026-11-28T21:43:08Z",
+      "track": "joint",
+      "wave": "VIS1",
+      "title": "Onafhankelijke bevestiging van exacte afstand twaalf",
+      "summary": "Een onafhankelijk geïmplementeerde fysieke checker bevestigt op dezelfde vrijgegeven vaste 3^5-ontwikkelstand de exacte afstand van 12 primitieve QTM voor Color, Labels en Full. De volledige zoekstraal 10 is uitgeput na 48.869 bezoeken; de even positiepariteit sluit 11 uit. Een afzonderlijke bewijsgetuige van 12 bereikt de volledige identiteit en inverse replay reconstrueert de bron. Dit bevestigt de eerdere afstandsafleiding, maar het getuigenwoord is niet door de state-only solver gevonden en is geen algemene verbetering van de ondergrens.",
+      "status": "result"
+    },
+    {
+      "id": "vis1-k03-w53-c8-real-phase-inputs",
+      "date": "2026-11-28T21:45:55Z",
+      "track": "knowledge",
+      "wave": "K03",
+      "title": "Kortere slotfase op twee werkelijke fysieke fase-ingangen",
+      "summary": "Op twee vrijgegeven vaste 3^5-ontwikkelstanden levert de aansluiting van bestaande W53-operatoren kortere complete Color- en Labels-routes. De ruwe volledige kosten dalen van 39.096 naar 33.798 en van 40.994 naar 35.220 primitieve QTM; na afzonderlijke gelijke reductie van 39.020 naar 33.742 en van 40.880 naar 35.126. De producent rapporteert fysieke forward- en inversereplay, identieke volledige eindstanden per bron en eerste zichtbare doelhits op de eigen eindcursor. Dit zijn constructieve bovengrenzen vanaf bekende fase-ingangen, geen primitieve optima of geïntegreerde productlatenties. Onafhankelijke review van de nieuwe aansluiting staat open.",
+      "status": "result"
+    },
+    {
+      "id": "vis1-k04-combined-c6-c8-matrix",
+      "date": "2026-11-28T21:49:00Z",
+      "track": "knowledge",
+      "wave": "K04",
+      "title": "Gecombineerde faseoptimalisatie verkort de volledige route verder",
+      "summary": "Op de vrijgegeven twaalfzettenontwikkelstand van vaste 3^5 combineert de producent een kortere tussenfase met de nieuwe slotfase. De vier complete ruwe routes kosten 39.096, 33.798, 36.562 en 31.264 primitieve QTM; na dezelfde afzonderlijke reductie 39.020, 33.742, 36.496 en 31.218. De beste gereduceerde route is 7.802 QTM korter dan de gereduceerde referentie. De fase-uitgang is gelijk op alle 2.430 gerichte markers. Alle acht routes zijn volgens het checkpoint fysiek vooruit en terug gecontroleerd en bereiken Color en Labels eerst op hun eigen eindcursor. Dit zijn constructieve bovengrenzen, geen faseoptimum, geen state-only productprestatie en geen onafhankelijke review van deze nieuwe matrix.",
+      "status": "result"
     }
   ]
 }
