@@ -2599,6 +2599,51 @@
       "title": "Volledige routes gereplayed; eerdere portfolio blijft korter",
       "summary": "Voor twee bestaande ontwikkelbronnen levert de nieuwe constructie eerste Color en Labels op 12.685 en 12.879 primitieve QTM. Een afzonderlijke producentreplay controleert de volledige inverse op 2.430 markers. De eerdere portfolio blijft korter met 12.201 en 12.859. De nieuwe universele claim impliceert dus geen individuele routewinst; onafhankelijke review open.",
       "status": "result"
+    },
+    {
+      "id": "mb03-catalytic-two-geometries-final-producer",
+      "date": "2026-11-29T22:56:34Z",
+      "track": "solver",
+      "wave": "MB-01",
+      "title": "Katalytische route wint op twee geometrieën; zes controles blijven negatief",
+      "summary": "Op twee mechanistisch ontworpen bronnen daalt eerste Color en Labels tegenover het volledige oude menu van 208 naar 104 en van 148 naar 106 primitieve QTM. Zes nul- en mengcontroles behouden de kortere bestaande routes; verplicht katalytisch corrigeren is daar duurder. Producentresultaat binnen het bevroren menu, geen algemene of primitieve optimaliteitsclaim; onafhankelijke review open.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-physical-oracle-second-geometry-producer",
+      "date": "2026-11-29T22:56:34Z",
+      "track": "solver",
+      "wave": "MB-01",
+      "title": "Tweede geometrie bevestigt begrensde cyclische afstanden",
+      "summary": "De tweede fysieke graaf omvat 639 volledige standen en 1.284 gerichte primitieve randen. De drie cyclische bronbeelden hebben eerste Color en Labels op 82, 106 en 106 QTM. De eerste geometrie blijft op 80, 104 en 104. Twee producentimplementaties vergelijken achterwaartse en voorwaartse BFS. Exactheid geldt alleen binnen beide opgenomen grafen; onafhankelijke review open.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-paired-k4-twelve-physical-readbacks-producer",
+      "date": "2026-11-29T22:56:34Z",
+      "track": "joint",
+      "wave": "MB-01",
+      "title": "Twaalf fysieke controles van gekoppelde K4-terminal",
+      "summary": "Twaalf woorden uit zes tariefklassen van 104–114 QTM bereiken op de onderzochte lokale taken eerste Color en Labels tegen de opgegeven prijs. Beide lokale correctieafstanden dalen telkens met twee. Dit is een fysieke kruiscontrole tussen producenten, geen onafhankelijke beoordeling van alle 202.240 taken of de universele 15.667 QTM.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-paired-k4-transport-audit-producer",
+      "date": "2026-11-29T23:01:28Z",
+      "track": "knowledge",
+      "wave": "MB-01",
+      "title": "Volledige betaalde transportcontrole van K4-paarbibliotheek",
+      "summary": "De producentcontrole reconstrueert 1.920 beginwoorden op 2.430 markers en toetst 115.200 primitieve conjugaties. De 202.240 lokale taken vallen in zes tariefklassen van 104–114 QTM. De minimale prijzen gelden binnen de betaalde wortel- en conjugatiegrammatica; geen onbeperkte primitieve optimaliteit. Onafhankelijke universele review blijft open.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-five-body-mobius-counterexample-producer",
+      "date": "2026-11-29T23:01:28Z",
+      "track": "knowledge",
+      "wave": "MB-01",
+      "title": "Vijfde-orde-interactie weerlegt uitsluitend paarsgewijze prijsmodellering",
+      "summary": "Voor 32 richtingkeuzen zijn telkens alle 32 activatiedeelverzamelingen exact ontbonden. In 22 van 32 gevallen onderschat afkapping na paartermen de volledige menukosten; in twee gevallen is de vijfde-ordebijdrage positief met 18 QTM. Een getuige geeft 366 QTM als paarvoorspelling tegenover 420 QTM als exact reconstrueerbare menuprijs. Producentresultaat voor dit begrensde fysieke menu, geen primitieve ondergrens of universele routeprijs; onafhankelijke review open.",
+      "status": "result"
     }
   ]
 }
