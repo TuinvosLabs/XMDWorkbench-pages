@@ -2176,6 +2176,78 @@
       "title": "Producentafleiding onder 17.000: 16.977 QTM",
       "summary": "Een nieuwe wiskundige producentafleiding voor alle bereikbare vaste 3^5-standen tot Color en Labels begrenst de kosten van betaalbare gelijktijdige paarsplitsingen via een conflictgraaf. De verbeterde vervolgkosten leiden tot 5.686 + 780 + 10.511 = 16.977 primitieve QTM, ook zonder selectie over getekende herlabelingen. Het resultaat is een universele constructieve producentbovengrens met onafhankelijke beoordeling nog open. De onafhankelijk bevestigde 17.171 blijft afzonderlijk geldig. Geen exacte diameter, Full/Oriented of productclaim.",
       "status": "result"
+    },
+    {
+      "id": "ubr3-16173-producer",
+      "date": "2026-11-29T08:04:50Z",
+      "track": "solver",
+      "wave": "UBR-3",
+      "title": "Nieuwe fysieke operatorbibliotheek en producentbovengrens 16.173",
+      "summary": "Voor iedere bereikbare vaste 3^5-stand tot Color en Labels geeft de nieuwe betaalde constructie 5.686 + 362 + 10.125 = 16.173 primitieve QTM. De K4-paarbibliotheek heeft tarieven 62/64/66/68 in plaats van 68–74. De 113.760 ongeordende paartaken zijn gedekt; 82 volledige schema’s zijn doorgerekend. Dit checkpoint is een producentbewijs, geen exacte diameter of productacceptatie.",
+      "status": "result"
+    },
+    {
+      "id": "ubr3-16030-producer",
+      "date": "2026-11-29T08:05:32Z",
+      "track": "knowledge",
+      "wave": "UBR-3",
+      "title": "Geodetische plaatsing en conflictgraafkosten: 16.030 QTM",
+      "summary": "De producentafleiding voor iedere bereikbare vaste 3^5-stand tot Color en Labels combineert 5.682 betaalde plaatsingszetten, 380 voor een gemeenschappelijke fysieke vervolgkeuze en maximaal 9.968 resterende correcties. De universele constructieve bovengrens is 16.030 primitieve QTM. Geodetische driecycli en gewogen conflictgrafen verscherpen de afzonderlijke kosten. Onafhankelijke beoordeling van dit checkpoint is op dit moment nog open; geen exacte diameter.",
+      "status": "result"
+    },
+    {
+      "id": "ubr3-16173-independent-review",
+      "date": "2026-11-29T08:18:12Z",
+      "track": "joint",
+      "wave": "UBR-3",
+      "title": "Universele zichtbare bovengrens 16.173 onafhankelijk bevestigd",
+      "summary": "Een onafhankelijke mathematische review bevestigt de betaalde existentiegrens 16.173 primitieve QTM voor iedere bereikbare vaste 3^5-stand tot Color en Labels. De fysieke paarbibliotheek, 3.360 letterlijke seeds en 4.320 verschillende actieconjugaten zijn gecontroleerd; de 22 kostenlagen reproduceren 5.686 + 362 + 10.125. Implementatieacceptatie, exacte diameter en Full/Oriented blijven afzonderlijk.",
+      "status": "result"
+    },
+    {
+      "id": "ubr3-16030-independent-review",
+      "date": "2026-11-29T08:18:12Z",
+      "track": "joint",
+      "wave": "UBR-3",
+      "title": "Universele zichtbare bovengrens 16.030 onafhankelijk bevestigd",
+      "summary": "De onafhankelijke mathematische review bevestigt voor iedere bereikbare vaste 3^5-stand tot Color en Labels de constructieve grens 5.682 + 380 + 9.968 = 16.030 primitieve QTM. De kostencontrole reproduceert 19 lagen; de plaatsingscontrole omvat 194 even cyclusprofielen en 33.567 drietallen, en de helperkosten zijn getoetst voor 47.642 even schuldprofielen. Het betreft bestaan van betaalde oplossingen, niet de exacte diameter of acceptatie van de solver als product.",
+      "status": "result"
+    },
+    {
+      "id": "ubr3-16030-state-only-implementation",
+      "date": "2026-11-29T08:20:01Z",
+      "track": "solver",
+      "wave": "UBR-3",
+      "title": "State-only onderzoekssolver implementeert de 16.030-policy",
+      "summary": "De producent heeft de nieuwe fysieke vervolgpolicy voor vaste 3^5 Color en Labels in de state-only onderzoekssolver geïmplementeerd. Zes historische bereikbare bronprofielen zijn met twee betaalde alternatieven doorgerekend. De beste concrete routes verbeteren onder meer van 12.577 naar 12.201 en van 280 naar 264 QTM; de eerdere beste alternatieven blijven beschikbaar. Dit zijn brongebonden getuigen, geen primitieve optima of nieuwe universele grens. Onafhankelijke implementatie- en productacceptatie blijven apart.",
+      "status": "result"
+    },
+    {
+      "id": "ubr3-placement-fibre-producer",
+      "date": "2026-11-29T08:22:48Z",
+      "track": "knowledge",
+      "wave": "UBR-3",
+      "title": "Grens aan gezamenlijke optimalisatie van plaatsing en vervolg",
+      "summary": "Voor de onderzochte deterministische plaatsingsregel en een vervolgkostenfunctie die uitsluitend de geplaatste hoge zichtbare toestand leest, leidt het producentbewijs af dat het maximum van de som gelijk is aan de som van de afzonderlijke werkelijke maxima. Twee bereikbare fysieke voorbeelden hebben dezelfde 4.897 betaalde plaatsingszetten en gelijke plaatsingswaarnemingen, maar verschillende zichtbare vervolgkosten. De stelling geldt niet automatisch voor adaptieve plaatsingskeuze of betaalde woordreductie over een fasegrens. Onafhankelijke beoordeling staat open.",
+      "status": "result"
+    },
+    {
+      "id": "ubr3-selected-routes-independent-replay",
+      "date": "2026-11-29T08:24:17Z",
+      "track": "joint",
+      "wave": "UBR-3",
+      "title": "Twaalf geselecteerde routes onafhankelijk fysiek gecontroleerd",
+      "summary": "Voor zes historische ontwikkelprofielen zijn beide geselecteerde constructieve routes onafhankelijk teruggespeeld tot de eerste Color- en Labels-doelen, met volledige reconstructie onder inversie. Ook 230.400 prijscellen en 829.440 lokale effecttabelvermeldingen zijn vergeleken. Dit bevestigt de geselecteerde woorden en tabellen, niet de algemene uitvoering van de solver op onbekende invoer of productacceptatie.",
+      "status": "result"
+    },
+    {
+      "id": "ubr3-15964-producer",
+      "date": "2026-11-29T08:37:40Z",
+      "track": "knowledge",
+      "wave": "UBR-3",
+      "title": "Producentbovengrens onder 16.000: 15.964 QTM",
+      "summary": "Voor iedere bereikbare vaste 3^5-stand tot Color en Labels levert een korter betaald gemeenschappelijk prefix van 316 QTM de nieuwe constructieve producentbovengrens 5.682 + 316 + 9.966 = 15.964 primitieve QTM. Twee integerrekenmodellen reproduceren de uitkomst; het uitvoerbare kostencertificaat controleert 20 lagen, 24.480 paarstaten, 1.920 hoekstaten en 47.642 even schuldhistogrammen. Onafhankelijke review van deze nieuwe grens staat open; 16.030 is afzonderlijk onafhankelijk bevestigd. Geen exacte diameter, Full/Oriented of productclaim.",
+      "status": "result"
     }
   ]
 }
