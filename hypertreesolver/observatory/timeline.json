@@ -2041,6 +2041,15 @@
       "title": "Gemonteerde productketen ontvangt en speelt verbeterende solverroutes af",
       "summary": "De headless gemonteerde paneel- en scèneproef op Windows en Linux levert voor vaste 3^5 op drie bekende ontwikkelbronnen vier geval/doelcombinaties per platform: known8 Color en Labels elk 8 QTM; dev12 Color 39.096 → 33.798 → 33.742 → 31.264 → 31.218; dev24 Color 40.994 → 35.220 → 35.126 → 30.044 → 29.988. De eerste bedienbare langere route verschijnt vóór terminal, op Windows/Linux na 6,699/8,386 s voor dev12 en 6,925/8,365 s voor dev24. Beste acceptatie respectievelijk 10,876/13,524 en 10,762/13,390 s. Alle vier combinaties per platform zijn daadwerkelijk aangetroffen; volledige lange playback, onderbreking, hervatting en inverse zijn op dev12 getest, niet op dev24. Geen algemene dekking, menselijke schermacceptatie, volledige lange replay van dev24 of bewijs van retentie bij een echte producerstop in het paneel. De proef gebruikt nog een onderzoeksprovider met afzonderlijke runtime, geen definitieve productiearchitectuur.",
       "status": "result"
+    },
+    {
+      "id": "q03-dev12-state-only-color-u12",
+      "date": "2026-11-29T05:48:28Z",
+      "track": "solver",
+      "wave": "Q-03",
+      "title": "State-only zoekarm vindt de twaalfzettenoplossing voor dev12",
+      "summary": "Een nieuwe C#-zoekarm vindt op dezelfde bekende vaste 3^5-ontwikkelstand dev12 zelfstandig vanuit de fysieke toestand een Color-oplossing van 12 primitieve QTM. Het producentreceipt vermeldt 172.247 geëvalueerde kindovergangen, 0,3425 s inclusief replay en controle op 2.430 markers. De invoer bevat geen zettenhistorie. De bronidentiteit komt overeen met de eerder onafhankelijk bewezen exacte afstand 12; de nieuwe gevonden route bereikt daarmee op deze specifieke bron het primitieve optimum. Eén ontwikkelproef, geen onafhankelijke reproductie van deze zoekarm, geen nieuwe bevestigingscohort, geen algemene dekking of gemonteerde productacceptatie. De eerdere lange constructieve routes blijven afzonderlijke historische resultaten.",
+      "status": "result"
     }
   ]
 }
