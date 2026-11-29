@@ -2248,6 +2248,24 @@
       "title": "Producentbovengrens onder 16.000: 15.964 QTM",
       "summary": "Voor iedere bereikbare vaste 3^5-stand tot Color en Labels levert een korter betaald gemeenschappelijk prefix van 316 QTM de nieuwe constructieve producentbovengrens 5.682 + 316 + 9.966 = 15.964 primitieve QTM. Twee integerrekenmodellen reproduceren de uitkomst; het uitvoerbare kostencertificaat controleert 20 lagen, 24.480 paarstaten, 1.920 hoekstaten en 47.642 even schuldhistogrammen. Onafhankelijke review van deze nieuwe grens staat open; 16.030 is afzonderlijk onafhankelijk bevestigd. Geen exacte diameter, Full/Oriented of productclaim.",
       "status": "result"
+    },
+    {
+      "id": "ubr3-15964-independent-review",
+      "date": "2026-11-29T10:05:45Z",
+      "track": "joint",
+      "wave": "UBR-3",
+      "title": "Universele zichtbare bovengrens 15.964 onafhankelijk bevestigd",
+      "summary": "De onafhankelijke mathematische review bevestigt voor iedere fysiek bereikbare vaste 3^5-stand tot Color en Labels de universele constructieve bovengrens 5.682 + 316 + 9.966 = 15.964 primitieve QTM, met 180 betaalde gerichte kwartslagoperatoren. Het gewijzigde 19-stappenbeleid en alle 20 numerieke kostenlagen zijn onafhankelijk gereconstrueerd; de drie exacte eindmaxima komen overeen. Geen nieuwe schemazoekactie of vergelijking van individuele laagdigests; exacte diameter, Full/Oriented, onafhankelijke solveruitvoering en productacceptatie blijven afzonderlijk.",
+      "status": "result"
+    },
+    {
+      "id": "ubr3-placement-fibre-independent-review",
+      "date": "2026-11-29T10:08:07Z",
+      "track": "joint",
+      "wave": "UBR-3",
+      "title": "Plaatsingsvezelstelling onafhankelijk bevestigd binnen haar scope",
+      "summary": "De onafhankelijke review bevestigt dat voor de onderzochte vaste deterministische plaatsing en een vervolgkostenfunctie die alleen de geplaatste hoge zichtbare toestand leest, het maximum van de som gelijk is aan de som van de afzonderlijke werkelijke maxima. Twee bereikbare getuigen zijn onafhankelijk fysiek teruggespeeld met 4.898 gelijke plaatsingswaarnemingen, 4.897 betaalde plaatsingszetten en volledige inversecontrole. De uitkomst betreft werkelijke maxima, niet noodzakelijk de scherpte van certificaatgrenzen; adaptieve plaatsing en woordreductie over fasegrenzen vallen buiten deze stelling.",
+      "status": "result"
     }
   ]
 }
