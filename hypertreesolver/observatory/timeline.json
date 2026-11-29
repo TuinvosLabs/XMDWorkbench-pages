@@ -2050,6 +2050,69 @@
       "title": "State-only zoekarm vindt de twaalfzettenoplossing voor dev12",
       "summary": "Een nieuwe C#-zoekarm vindt op dezelfde bekende vaste 3^5-ontwikkelstand dev12 zelfstandig vanuit de fysieke toestand een Color-oplossing van 12 primitieve QTM. Het producentreceipt vermeldt 172.247 geëvalueerde kindovergangen, 0,3425 s inclusief replay en controle op 2.430 markers. De invoer bevat geen zettenhistorie. De bronidentiteit komt overeen met de eerder onafhankelijk bewezen exacte afstand 12; de nieuwe gevonden route bereikt daarmee op deze specifieke bron het primitieve optimum. Eén ontwikkelproef, geen onafhankelijke reproductie van deze zoekarm, geen nieuwe bevestigingscohort, geen algemene dekking of gemonteerde productacceptatie. De eerdere lange constructieve routes blijven afzonderlijke historische resultaten.",
       "status": "result"
+    },
+    {
+      "id": "kq-dev12-independent-search-replay",
+      "date": "2026-11-29T06:10:41Z",
+      "track": "joint",
+      "wave": "KQ-05",
+      "title": "Twee afzonderlijke zoekarmen reproduceren dev12 in twaalf zetten",
+      "summary": "Op dezelfde bekende vaste 3^5-ontwikkelstand vinden twee afzonderlijke state-only zoekarmen een woord van 12 primitieve QTM. De oorspronkelijke C#-arm is onafhankelijk opnieuw gebouwd en uitgevoerd; beide woorden bereiken voor Color en Labels de eerste doelprefix op 12 en zijn fysiek voorwaarts en invers gecontroleerd op 2.430 markers. De volledige eindtoestand is identiteit. De eerder onafhankelijk bewezen bronspecifieke ondergrens 12 blijft gelden. Twee gevonden API/CLI-randgevallen zijn hersteld en gericht opnieuw getest. Onafhankelijke beoordeling van de gemonteerde productketen blijft afzonderlijk open.",
+      "status": "result"
+    },
+    {
+      "id": "kq-visible-terminal-micro-oracle",
+      "date": "2026-11-29T06:10:41Z",
+      "track": "knowledge",
+      "wave": "KQ-03",
+      "title": "Fysieke tabelsuffixen en begrensde orakeltoets",
+      "summary": "Voor vaste 3^5 en zichtbare doelen bevat de directe straal-tweetabel 27.931 zichtbare sleutels en de ankertabel 27.751 klassen. Een afzonderlijke rotatiecontrole mist de directe tabel en levert een fysiek betaalde suffix van drie primitieve QTM. Het kleine orakel omvat 576 standen; op 103.680 getoetste uitgaande overgangen gaf de nieuwe gezamenlijke hoek-centrumgrens geen strengere grens dan de gewogen referentie. Producentmeting en reproduceerbare controles, beoordeling van het nieuwe lemma afzonderlijk open. Geen gratis normalisatie of algemene winstclaim.",
+      "status": "result"
+    },
+    {
+      "id": "q-quality-paired-development-portfolio",
+      "date": "2026-11-29T06:16:21Z",
+      "track": "solver",
+      "wave": "Q-06",
+      "title": "Gepaarde vergelijking van korte zoekarm en constructief portfolio",
+      "summary": "Dertig afgeronde uitvoeringen op tien vrijgegeven ontwikkelstand/doelparen vergelijken de constructieve W3-route, de korte C#-arm en hun portfolio. Op zes verse ontwikkelstanden voor Color vindt de korte arm twee oplossingen; alle zes hebben binnen 15 seconden een afspeelbare portfoliokandidaat. Bij beëindiging wint het portfolio eenmaal, speelt tweemaal gelijk en verliest driemaal van de gepaarde W3-route. Op fresh-3 is U12 in 0,334 s beschikbaar tegenover gepaarde W3 U29.800; de runtimeondergrens was toen 10. Producentmeting, geen bevestigingscohort of algemene dekking. Een zoekmisser blijft UNKNOWN.",
+      "status": "result"
+    },
+    {
+      "id": "q-dev12-mounted-csharp-visible-u12",
+      "date": "2026-11-29T06:16:21Z",
+      "track": "solver",
+      "wave": "Q-06",
+      "title": "Gemonteerd C#-paneel levert dev12 U12 voor beide zichtbare doelen",
+      "summary": "De producentproef op de bekende vaste 3^5-stand biedt vóór het eindevent een bedienbare oplossing van 12 primitieve QTM: Color na 0,3630 s en Labels na 0,3506 s. Beide headless paneelproeven controleren playback en terugkeer naar de bron. De provider gebruikt hier geen afzonderlijke Python-runtime. De build en de afgestemde headless testruntime verschillen; een gemengde runtime faalde vóór het venster opende. Onafhankelijke gemonteerde acceptatie op de beoogde productruntime blijft open. Geen release- of algemene prestatieclaim.",
+      "status": "result"
+    },
+    {
+      "id": "q-retention-terminal-join-comparison",
+      "date": "2026-11-29T06:32:46Z",
+      "track": "solver",
+      "wave": "Q-06",
+      "title": "Retentievariatie en koude tabeljoin verbeteren de referentie niet",
+      "summary": "Veertig zoekjobs op tien eerder vrijgegeven ontwikkelstand/doelparen vergelijken vier armen. De bestaande rangschikking vindt vijf korte oplossingen; de alternatieve retentie vier, zonder nieuwe oplossing op een eerdere misser. Op dev12 geeft de tabeljoin een geldige 10+2-route, maar inclusief koude tabelbouw kost die 187.236 overgangen tegen 172.247 rechtstreeks; 0,704 tegen 0,487 s. De directe tabelaudit telt 27.931 sleutels, 32.400 gecontroleerde paren en 726 fysieke controles. Producentmeting, nieuwe onafhankelijke review open; geen productwijziging. Hergebruikte ontwikkeldata, geen nieuwe bevestiging.",
+      "status": "result"
+    },
+    {
+      "id": "kq-fresh3-exact12-corner-centre",
+      "date": "2026-11-29T06:37:02Z",
+      "track": "joint",
+      "wave": "KQ-06",
+      "title": "Tweede ontwikkelstand met bronspecifiek exact twaalf",
+      "summary": "Op de vrijgegeven vaste 3^5-ontwikkelstand fresh-3 bereikt een state-only gevonden woord Color en Labels voor het eerst op 12 primitieve QTM; de inverse is fysiek gecontroleerd op 2.430 markers. De 32 hoekframes hebben samen afstand 120 en een buitenzet reduceert die met hoogstens 16; het afzonderlijke centrum vereist vier middenzetten. Dit geeft 8+4=12 als ondergrens. Twee implementaties voltooien daarnaast de uitsluiting tot en met 10 met elk 6.267 bezoeken; even pariteit sluit 11 uit. Het nieuwe bronspecifieke afstandsbewijs heeft producentstatus, afzonderlijke onafhankelijke review is open. De gecombineerde grens verhoogt op twee andere ontwikkelstanden uitsluitend L10 naar L12. De vergelijking van de grensimplementaties omvat 1.620 gerichte buren. Geen algemene optimaliteitsclaim.",
+      "status": "result"
+    },
+    {
+      "id": "kq-dev24-retained-frontier-floor",
+      "date": "2026-11-29T06:37:02Z",
+      "track": "knowledge",
+      "wave": "KQ-06",
+      "title": "Dev24: behouden zoekfrontiers blijven minstens acht zetten van doel",
+      "summary": "Twee begrensde zoekdiagnoses tot diepte 30 leveren samen 4.320 behouden padvermeldingen; geen directe of fysiek betaalde ankertabeltreffer. De minimale zichtbare afstandssom op deze behouden standen is 566; één kwartslag verlaagt die met hoogstens 72. Daarmee vereisen juist deze behouden standen nog minstens acht primitieve QTM en helpt een gewone directe straal-zeventabel hier niet. Dit is een resterende afstand op de onderzochte frontiers, geen ondergrens voor de oorspronkelijke dev24-bron. De bestaande gereduceerde W3-bovengrens 29.988 blijft afzonderlijk geldig. Producentdiagnose; kortere routes via niet-behouden standen blijven onbekend.",
+      "status": "result"
     }
   ]
 }
