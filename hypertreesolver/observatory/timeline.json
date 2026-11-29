@@ -2266,6 +2266,60 @@
       "title": "Plaatsingsvezelstelling onafhankelijk bevestigd binnen haar scope",
       "summary": "De onafhankelijke review bevestigt dat voor de onderzochte vaste deterministische plaatsing en een vervolgkostenfunctie die alleen de geplaatste hoge zichtbare toestand leest, het maximum van de som gelijk is aan de som van de afzonderlijke werkelijke maxima. Twee bereikbare getuigen zijn onafhankelijk fysiek teruggespeeld met 4.898 gelijke plaatsingswaarnemingen, 4.897 betaalde plaatsingszetten en volledige inversecontrole. De uitkomst betreft werkelijke maxima, niet noodzakelijk de scherpte van certificaatgrenzen; adaptieve plaatsing en woordreductie over fasegrenzen vallen buiten deze stelling.",
       "status": "result"
+    },
+    {
+      "id": "mb01-independent-finite-control",
+      "date": "2026-11-29T13:42:11Z",
+      "track": "joint",
+      "wave": "MB-01",
+      "title": "Onafhankelijke eindige controle van gezamenlijke macrokosten",
+      "summary": "Een onafhankelijke fysieke controle met 180 gerichte kwartslagoperatoren en 2.430 markers bevestigt op een beperkt helperwoordenboek de gelijkheid van exacte min-plus-eliminatie en enumeratie voor alle 16 deelverzamelingen. De tegenvoorbeelden tonen dat afzonderlijke schilkeuzen niet altijd gezamenlijk uitvoerbaar zijn, conjugaties betaalde zetten vereisen en negatieve tussengain niet zonder meer mag worden weggefilterd. Dit betreft uitsluitend het eindige controledomein, niet de nieuwe producentwoorden of de onbeperkte primitieve afstand.",
+      "status": "result"
+    },
+    {
+      "id": "mb-k01-k04-mobius-objective-producer",
+      "date": "2026-11-29T13:42:34Z",
+      "track": "knowledge",
+      "wave": "MB-K01–K04",
+      "title": "Möbius-interactie hangt af van de gekozen kostenfunctie",
+      "summary": "Producentanalyse van dezelfde legale viermacrocyclus: bij verplichte uitvoering komt de gezamenlijke winst van 152 QTM voort uit eerste- en tweede-orde bijdragen; bij optioneel gebruik uit een vierde-orde bijdrage. Een vierde-orde term in de optionele catalogusfunctie bewijst daarmee geen intrinsieke vierlichaamswerking. Dit is een begrensde catalogusanalyse; onafhankelijke beoordeling van deze specifieke uitkomst staat open.",
+      "status": "result"
+    },
+    {
+      "id": "mb-s02-action-closure-producer",
+      "date": "2026-11-29T13:43:02Z",
+      "track": "solver",
+      "wave": "MB-S02",
+      "title": "Fysiek niet-commuterende macroconstructie met eindige sluiting",
+      "summary": "De producent controleert 1.920 vooraf begrensde spellingen, waarvan 1.552 niet-commuteren met de gekozen macro. De geselecteerde actieverzameling sluit op 36 volledige markerstanden, met daarnaast een commutatief controlegeval. De fysieke kosten zijn letterlijke betaalde kwartslagen. Geen universele afstandsclaim; onafhankelijke controle van de specifieke constructie staat open.",
+      "status": "result"
+    },
+    {
+      "id": "mb-s03-s04-micro-oracle-producer",
+      "date": "2026-11-29T13:44:33Z",
+      "track": "solver",
+      "wave": "MB-S03–S04",
+      "title": "Exacte eindige macro-oracle verslaat lokale keuzen",
+      "summary": "De producent vergelijkt op 36 volledige markerstanden 341 woorden per stand over vijf begrensde horizonnen, met dezelfde fysieke voltooiingsfunctie. De exacte selectie is beter dan tweestapsgreedy op 20 van 36 standen en beter dan de commutatieve controle op 32 van 36. Een geselecteerde route kost 92 QTM ondanks negatieve eerste tussengain; een andere kost 58 QTM. Exactheid geldt alleen binnen het onderzochte macro- en voltooiingsdomein, niet voor alle primitieve woorden. Onafhankelijke review staat open.",
+      "status": "result"
+    },
+    {
+      "id": "mb-k05-shared-action-oracle-producer",
+      "date": "2026-11-29T13:47:17Z",
+      "track": "knowledge",
+      "wave": "MB-K05",
+      "title": "Gedeelde fysieke actie voorkomt onderschatting door losse schillen",
+      "summary": "De producent vergelijkt een exacte min-plus-oracle met gelaagde kortste-padberekening op 32 bereikbare markerstanden binnen drie bevroren beslissingen. Afzonderlijk geminimaliseerde schilkosten onderschatten de gezamenlijke kosten in vijf gevallen, maximaal 34 QTM. Dit is een eindig actiecatalogusresultaat, geen onbeperkte primitieve afstand of universele grens. Onafhankelijke review staat open.",
+      "status": "result"
+    },
+    {
+      "id": "mb-k06-15928-producer",
+      "date": "2026-11-29T13:47:17Z",
+      "track": "knowledge",
+      "wave": "MB-K06",
+      "title": "Producentbovengrens 15.928 QTM via betaalde grensreductie",
+      "summary": "Voor vaste 3^5 Color en Labels leidt de producent uit de eerdere universele 15.964-policy een nieuwe constructieve bovengrens van 15.928 primitieve QTM af. Fysiek equivalente herspelling in disjuncte halve-woordvensters geeft onder de gebruikte signed herlabelingsverdeling een exacte gemiddelde besparing van 2.167/60 QTM; de reeds betaalde helpers en schilkosten blijven inbegrepen. De afleiding gebruikt de verwachting om een betaalde keuze te begrenzen, geen korting op afzonderlijke willekeurige woorden. Onafhankelijke review van de nieuwe grens staat open; 15.964 blijft de bevestigde referentie. Geen exacte diameter, Full/Oriented of productclaim.",
+      "status": "result"
     }
   ]
 }
