@@ -2321,28 +2321,284 @@
       "summary": "Voor vaste 3^5 Color en Labels leidt de producent uit de eerdere universele 15.964-policy een nieuwe constructieve bovengrens van 15.928 primitieve QTM af. Fysiek equivalente herspelling in disjuncte halve-woordvensters geeft onder de gebruikte signed herlabelingsverdeling een exacte gemiddelde besparing van 2.167/60 QTM; de reeds betaalde helpers en schilkosten blijven inbegrepen. De afleiding gebruikt de verwachting om een betaalde keuze te begrenzen, geen korting op afzonderlijke willekeurige woorden. Onafhankelijke review van de nieuwe grens staat open; 15.964 blijft de bevestigde referentie. Geen exacte diameter, Full/Oriented of productclaim.",
       "status": "result"
     },
-    {"id":"mb-s07-t16-15928-producer","date":"2026-11-29T13:51:26Z","track":"solver","wave":"MB-S07","title":"Deterministische T16-herspelling geeft 15.928 QTM","summary":"De producent verkort een 34-QTM-macro tot 22 betaalde QTM met dezelfde volledige fysieke werking. De vaste eerdere universele Color/Labels-policy bevat precies drie zulke macro's, zodat 36 QTM uniform wordt bespaard. De constructieve bovengrens 15.928 geldt voor vaste 3^5; dit is een afzonderlijke trajectgewijze afleiding van dezelfde eerdere producentgrens, geen optelbare extra besparing. Onafhankelijke review van deze afleiding staat op dit checkpoint nog open.","status":"result"},
-    {"id":"mb-s02-s04-finite-independent-review","date":"2026-11-29T13:52:08Z","track":"solver","wave":"MB-S02–S04","title":"Onafhankelijke fysieke bevestiging van de eindige micro-oracle","summary":"Een onafhankelijke reconstructie bevestigt 36 volledige markerstanden, alle 144 actietransities, 36 fysieke terminalwoorden met eerste Labels en volledige inverse, en 180 Bellman-waarden zonder afwijkingen. De geselecteerde 58- en 92-QTM-woorden zijn fysiek bevestigd. Exactheid blijft beperkt tot het eindige macro- en voltooiingsdomein; geen onbeperkte primitieve optimaliteit of universele solverprestatie.","status":"result"},
-    {"id":"mb-k04-mobius-independent-review","date":"2026-11-29T13:52:08Z","track":"knowledge","wave":"MB-K04","title":"Onafhankelijke bevestiging van eindige Möbius-algebra","summary":"De onafhankelijke berekening van alle 16 deelverzamelingen bevestigt de eerste- en tweede-ordebijdragen bij verplichte uitvoering en de vierde-ordebijdrage van 152 QTM bij optionele selectie. De interactieorde is afhankelijk van de kostenfunctie. Dit bewijst geen intrinsieke vierlichaamswerking; de gezamenlijke tensorproef heeft een aparte bewijsstatus.","status":"result"},
-    {"id":"mb-k06-refit-15914-producer","date":"2026-11-29T13:52:28Z","track":"knowledge","wave":"MB-K06","title":"Producentbovengrens 15.914 QTM met nieuwe vaste policy","summary":"Een vergelijking van 252 vaste schema's levert een betaalde 20-macroreeks van 312 QTM. Met plaatsingskosten 5.682 en een exact berekende resterende grens van 9.920 volgt 15.914 primitieve QTM voor iedere bereikbare vaste 3^5-stand tot Color en Labels. Producentbewijs; onafhankelijke reconstructie van de nieuwe Bellman-lagen staat op dit checkpoint open.","status":"result"},
-    {"id":"mb-k07-corner-pairs-15879-producer","date":"2026-11-29T13:53:43Z","track":"knowledge","wave":"MB-K07","title":"Producentbovengrens 15.879 QTM met gekoppelde hoekparen","summary":"Zestien disjuncte hoekparen kunnen worden afgewerkt met gezamenlijk geprijsde fysieke woorden. Van 3.600 lokale combinaties zijn 2.141 goedkoper dan losse afwerking, maximaal 40 QTM per paar. De gezamenlijke K5-recursie geeft een resterende grens van 9.885 QTM inclusief de andere schillen. Samen met 5.682 plaatsing en 312 prefix volgt een constructieve universele Color/Labels-bovengrens van 15.879 primitieve QTM. Onafhankelijke review staat op dit checkpoint open.","status":"result"},
-    {"id":"mb-s05-s06-development-comparison","date":"2026-11-29T13:53:48Z","track":"solver","wave":"MB-S05–S06","title":"Vervolgkostenbewuste plaatsing heeft wisselend effect","summary":"De producent vergelijkt alternatieve plaatsing op zes vaste ontwikkelstanden. De ene plaatsingskeuze kan hogere plaatsingskosten maar lagere volledige vervolgkosten hebben; een tweede voorbeeld toont het omgekeerde. Geen van de zes verbetert het sterkste bestaande portfolio op dezelfde bron. Behoud van de kortste beschikbare fysieke oplossing blijft noodzakelijk. Geen algemene prestatieverbetering aangetoond.","status":"result"},
-    {"id":"mb-s07-15928-independent-review","date":"2026-11-29T13:55:05Z","track":"joint","wave":"MB-S07","title":"Universele bovengrens 15.928 QTM onafhankelijk bevestigd","summary":"De onafhankelijke fysieke reconstructie bevestigt de gelijke werking van de 34- en 22-QTM-woorden op alle 2.430 markers, en dat de signed herlabelingen betaalde primitieve acties behouden. De drie vervangingen besparen uniform 36 QTM in de eerder bevestigde constructie. Daarmee is 15.928 een onafhankelijk bevestigde universele constructieve bovengrens voor vaste 3^5 Color en Labels. Geen exacte diameter, Full/Oriented of productclaim.","status":"result"},
-    {"id":"mb-s07-refit-15914-implementation","date":"2026-11-29T13:56:05Z","track":"solver","wave":"MB-S07","title":"State-only uitvoering van de 15.914-policy","summary":"Een producentimplementatie van de 20-macroreeks berekent de drie exacte vervolgmaxima en gebruikt de betaalde prefix van 312 QTM. Zeven ontwikkelbeelden leveren afzonderlijk geprijsde eerste Color- en Labels-cursors. Dit is een implementatiecheckpoint met fysieke producentcontrole, geen onafhankelijke acceptatie van alle bronroutes of productuitvoering.","status":"result"},
-    {"id":"mb-s07-first-goal-counterexample","date":"2026-11-29T13:56:15Z","track":"joint","wave":"MB-S07","title":"Gelijk macro-eindpunt garandeert geen gelijke eerste doelbereiking","summary":"Een afzonderlijke fysieke controle bevestigt de volledige actie-equivalentie van 1.920 signed T16-woordparen. Een tegenvoorbeeld toont dat de oude spelling op de vierde kwartslag beide zichtbare doelen bereikt, terwijl de nieuwe spelling binnen die macro geen zichtbaar doel bereikt. De universele eindpuntconstructie blijft geldig, maar de eerste doelcursor moet op het werkelijk uitgevoerde woord worden bepaald en een eerdere kortere oplossing behouden.","status":"result"},
-    {"id":"mb-k06-15914-independent-review","date":"2026-11-29T13:58:17Z","track":"joint","wave":"MB-K06","title":"Universele bovengrens 15.914 QTM onafhankelijk bevestigd","summary":"De onafhankelijke bewijsreview herberekent 21 exacte gehele Bellman-lagen van de nieuwe vaste policy, inclusief gezamenlijke orbitkernen en betaalde hulp- en vervolgkosten. De drie eindmaxima komen overeen; 5.682 + 312 + 9.920 = 15.914 primitieve QTM. Dit is een universele constructieve bovengrens voor alle bereikbare vaste 3^5-standen tot Color en Labels, geen exacte diameter of productacceptatie.","status":"result"},
-    {"id":"mb-s07-corner-15879-implementation","date":"2026-11-29T13:59:50Z","track":"solver","wave":"MB-S07","title":"Gekoppelde hoekpolicy fysiek geïmplementeerd","summary":"De producent past de gezamenlijke hoekpaartarieven toe in één gemeenschappelijke fysieke keuze over de schillen. De zeven ontwikkelroutes hebben afzonderlijke volledige woordkosten en eerste zichtbare doelcursors. De universele mathematische review en onafhankelijke replay van deze specifieke uitvoer zijn afzonderlijke verificaties.","status":"result"},
-    {"id":"mb-k07-15879-independent-review","date":"2026-11-29T14:07:40Z","track":"joint","wave":"MB-K07","title":"Universele bovengrens 15.879 QTM onafhankelijk bevestigd","summary":"De onafhankelijke reviewer reconstrueert 721 betaalde éénhoekwoorden, de 3.600 gezamenlijke tweehoekkosten en de identieke orbitkernen voor 16 disjuncte hoekparen. Alle 2.141 kortere combinaties worden via exacte fysieke inverse-identiteiten gerechtvaardigd. De 21-laags gehele Bellman-recursie geeft dezelfde K5-grens. Met de eerder bevestigde andere schilkosten volgt 5.682 + 312 + 9.885 = 15.879 primitieve QTM voor iedere bereikbare vaste 3^5-stand tot Color en Labels. De tabeldigest is niet afzonderlijk vergeleken; de numerieke reconstructie en het bewijs zijn bevestigd. Geen exacte diameter, Full/Oriented of productclaim.","status":"result"},
-    {"id":"mb-s07-k4-singleton-92-producer","date":"2026-11-29T14:13:15Z","track":"solver","wave":"MB-S07","title":"Betaalde K4-singletonfamilie van 92 QTM","summary":"Een niet-commuterende macrocombinatie levert volgens producentreplay een geïsoleerde gerichte K4-driecyclus. Getekend transport en inverse dekken 640 gerichte taken op 80 K4-stukken met 92 betaalde QTM. Voor het referentie-effect kost de onderzochte bestaande helperroute 126 QTM. De winst van 34 QTM is effectgebonden, geen primitief optimum of vaste aftrek van de universele bovengrens. Dubbele transposities vallen buiten deze familie; onafhankelijke review staat open.","status":"result"},
-    {"id":"mb-physical-followup-protocol","date":"2026-11-29T19:50:50Z","track":"solver","wave":"MB-01","title":"Fysiek vervolgonderzoek vastgelegd","summary":"Een vooraf vastgelegd vervolgprotocol onderzoekt gezamenlijke spellingen voor drie hoeken en combinaties van K4-plaatsing met betaalde correcties. Het vergelijkt volledige fysieke vervolgkosten en eerste zichtbare doelbereiking. Dit is een gestart producentonderzoek, geen nieuw resultaat of universele grens; de onafhankelijke review van de 92-QTM-K4-familie blijft open.","status":"active"},
-    {"id":"mb-followup-k4-singleton-independent-review","date":"2026-11-29T19:53:27Z","track":"joint","wave":"MB-01","title":"Onafhankelijke fysieke bevestiging van de 92-QTM-K4-familie","summary":"Alle 640 gerichte driecycli op 80 K4-stukken zijn onafhankelijk op hun volledige fysieke effect en beide inversen gecontroleerd. De 92-QTM-operator en uitvoerbare 126-QTM-helper hebben hetzelfde volledige effect; de winst is 34 betaalde kwartslagen. Geen primitief optimum of universele aftrek; dubbele transposities zijn niet gedekt door deze familie.","status":"result"},
-    {"id":"mb-followup-triad-finite-producer","date":"2026-11-29T19:53:57Z","track":"solver","wave":"MB-01","title":"Compatibele driehoekspellingen verbeteren een eindig menu","summary":"In 64 hoekcombinaties zijn 355.914 geordende spellingen en 384 volgordeminima onderzocht. Vijf verbeteren paar plus losse hoek, drie verbeteren ook de gereduceerde controle; maximaal 4 QTM. Afzonderlijk geminimaliseerde aansluitingen onderschatten bij 16 van 64 gevallen het gezamenlijke menu-optimum. Producentresultaat binnen een begrensd fysiek spellingmenu; geen universele afstandsclaim.","status":"result"},
-    {"id":"mb-followup-triad-finite-independent-review","date":"2026-11-29T19:57:58Z","track":"joint","wave":"MB-01","title":"Eindige driehoekproef onafhankelijk bevestigd","summary":"De onafhankelijke reconstructie bevestigt alle 64 gezamenlijke minima en 355.914 geordende spellingen; 192 letterlijke routes zijn volledig vooruit en terug gecontroleerd inclusief eerste Color/Labels. De vijf verbeteringen en maximale winst van 4 QTM blijven geldig binnen het bevroren menu, niet over alle primitieve woorden.","status":"result"},
-    {"id":"mb02-triad-sparse-15865-producer","date":"2026-11-29T20:00:03Z","track":"knowledge","wave":"MB-01","title":"Producentbovengrens 15.865 QTM met hoekketens en sparse K4","summary":"Een gemeenschappelijke fysieke middenspelling levert 37.761 verbeteringen in 216.000 lokale drievoudige hoekkostencellen, maximaal 18 QTM. Tien disjuncte driehoekketens en één paar dekken alle 32 hoeken. Met oude K4-prijzen volgt 15.866 QTM; de nieuwe K4-restfinanciering geeft 15.865 QTM voor elke bereikbare vaste 3^5-stand tot Color en Labels. Producentbewijs; onafhankelijke review staat op dit checkpoint open.","status":"result"},
-    {"id":"mb02-weighted-conflicts-15858-producer","date":"2026-11-29T20:03:14Z","track":"knowledge","wave":"MB-01","title":"Producentbovengrens 15.858 QTM via gewogen conflictgrenzen","summary":"Gewogen conflicttransversalen en verfijnde restfinanciering verlagen de gezamenlijke K3/K4-kosten. Samen met de hoekketen geeft 5.682 + 312 + 9.864 = 15.858 primitieve QTM voor iedere bereikbare vaste 3^5-stand tot Color en Labels. Onafhankelijke beoordeling van deze nieuwe delta staat open. Geen exacte diameter, Full/Oriented of productclaim.","status":"result"},
-    {"id":"mb-followup-crossed-k4-producer","date":"2026-11-29T20:03:43Z","track":"solver","wave":"MB-01","title":"Gelijk geprijsde plaatsingen hebben verschillende K4-vervolgkosten","summary":"Op vier bewust ontworpen ontwikkelbeelden kosten beide plaatsingen 84 QTM. Twee driecyclusgevallen verbeteren van 208 naar 174 en 176 betaalde QTM inclusief eerste Color en Labels; de twee dubbele-transpositiecontroles behouden 210. De winst is bron- en catalogusgebonden, geen universele korting of primitieve optimaliteit. Onafhankelijke review van deze specifieke gekruiste proef staat open.","status":"result"},
-    {"id":"mb02-15865-independent-review","date":"2026-11-29T20:05:47Z","track":"joint","wave":"MB-01","title":"Universele bovengrens 15.865 QTM onafhankelijk bevestigd","summary":"De onafhankelijke reviewer reconstrueert alle 216.000 compatibele hoekkostencellen, de disjuncte hoekdekking, 227.520 K4-vier-schuldgevallen en 21 gehele Bellman-lagen. Met plaatsing 5.682, prefix 312 en vervolggrens 9.871 volgt 15.865 primitieve QTM voor iedere bereikbare vaste 3^5-stand tot Color en Labels. De afzonderlijke tabeldigest is niet vergeleken. Geen exacte diameter, Full/Oriented of productclaim; 15.858 blijft producentbewijs.","status":"result"},
-    {"id":"mb-followup-mixed-k4-splice-independent-review","date":"2026-11-29T20:10:22Z","track":"joint","wave":"MB-01","title":"Onafhankelijke fysieke controle: geen nieuwe routewinst in gemengde proeven","summary":"Op vier gemengde K4-restpatronen zijn 140 betaalde volledige woorden, vier referenties en 108 singletontransporten onafhankelijk gecontroleerd; verplicht gebruik van de nieuwe singleton is telkens duurder. Een afzonderlijke vierhoekvervanging op twee ontwikkelroutes evenaart de bestaande lokale prijzen van 354 en 392 QTM; acht volledige geselecteerde routes zijn gereplayed, zonder winst in eerste doelbereiking. Geen nieuwe universele conclusie; de proef met twee verschillende plaatsingen heeft een afzonderlijke status.","status":"result"},
-    {"id":"mb02-multidefect-placement-producer","date":"2026-11-29T20:11:55Z","track":"knowledge","wave":"MB-01","title":"Meerdere K4-afwijkingen: beste plaatsing wisselt per bron","summary":"Twee ontworpen bereikbare standen met meerdere K4-afwijkingen geven bij twee even dure plaatsingen eerste Color/Labels van 216 tegenover 278 QTM en omgekeerd. Een vaste voorkeur kost in dit menu op één bron 62 extra QTM. Volledige vervolgpolicyprijzen zijn afzonderlijk onderzocht; de 62 QTM is geen universele korting. Producentresultaat, onafhankelijke beoordeling open.","status":"result"}
+    {
+      "id": "mb-s07-t16-15928-producer",
+      "date": "2026-11-29T13:51:26Z",
+      "track": "solver",
+      "wave": "MB-S07",
+      "title": "Deterministische T16-herspelling geeft 15.928 QTM",
+      "summary": "De producent verkort een 34-QTM-macro tot 22 betaalde QTM met dezelfde volledige fysieke werking. De vaste eerdere universele Color/Labels-policy bevat precies drie zulke macro's, zodat 36 QTM uniform wordt bespaard. De constructieve bovengrens 15.928 geldt voor vaste 3^5; dit is een afzonderlijke trajectgewijze afleiding van dezelfde eerdere producentgrens, geen optelbare extra besparing. Onafhankelijke review van deze afleiding staat op dit checkpoint nog open.",
+      "status": "result"
+    },
+    {
+      "id": "mb-s02-s04-finite-independent-review",
+      "date": "2026-11-29T13:52:08Z",
+      "track": "solver",
+      "wave": "MB-S02–S04",
+      "title": "Onafhankelijke fysieke bevestiging van de eindige micro-oracle",
+      "summary": "Een onafhankelijke reconstructie bevestigt 36 volledige markerstanden, alle 144 actietransities, 36 fysieke terminalwoorden met eerste Labels en volledige inverse, en 180 Bellman-waarden zonder afwijkingen. De geselecteerde 58- en 92-QTM-woorden zijn fysiek bevestigd. Exactheid blijft beperkt tot het eindige macro- en voltooiingsdomein; geen onbeperkte primitieve optimaliteit of universele solverprestatie.",
+      "status": "result"
+    },
+    {
+      "id": "mb-k04-mobius-independent-review",
+      "date": "2026-11-29T13:52:08Z",
+      "track": "knowledge",
+      "wave": "MB-K04",
+      "title": "Onafhankelijke bevestiging van eindige Möbius-algebra",
+      "summary": "De onafhankelijke berekening van alle 16 deelverzamelingen bevestigt de eerste- en tweede-ordebijdragen bij verplichte uitvoering en de vierde-ordebijdrage van 152 QTM bij optionele selectie. De interactieorde is afhankelijk van de kostenfunctie. Dit bewijst geen intrinsieke vierlichaamswerking; de gezamenlijke tensorproef heeft een aparte bewijsstatus.",
+      "status": "result"
+    },
+    {
+      "id": "mb-k06-refit-15914-producer",
+      "date": "2026-11-29T13:52:28Z",
+      "track": "knowledge",
+      "wave": "MB-K06",
+      "title": "Producentbovengrens 15.914 QTM met nieuwe vaste policy",
+      "summary": "Een vergelijking van 252 vaste schema's levert een betaalde 20-macroreeks van 312 QTM. Met plaatsingskosten 5.682 en een exact berekende resterende grens van 9.920 volgt 15.914 primitieve QTM voor iedere bereikbare vaste 3^5-stand tot Color en Labels. Producentbewijs; onafhankelijke reconstructie van de nieuwe Bellman-lagen staat op dit checkpoint open.",
+      "status": "result"
+    },
+    {
+      "id": "mb-k07-corner-pairs-15879-producer",
+      "date": "2026-11-29T13:53:43Z",
+      "track": "knowledge",
+      "wave": "MB-K07",
+      "title": "Producentbovengrens 15.879 QTM met gekoppelde hoekparen",
+      "summary": "Zestien disjuncte hoekparen kunnen worden afgewerkt met gezamenlijk geprijsde fysieke woorden. Van 3.600 lokale combinaties zijn 2.141 goedkoper dan losse afwerking, maximaal 40 QTM per paar. De gezamenlijke K5-recursie geeft een resterende grens van 9.885 QTM inclusief de andere schillen. Samen met 5.682 plaatsing en 312 prefix volgt een constructieve universele Color/Labels-bovengrens van 15.879 primitieve QTM. Onafhankelijke review staat op dit checkpoint open.",
+      "status": "result"
+    },
+    {
+      "id": "mb-s05-s06-development-comparison",
+      "date": "2026-11-29T13:53:48Z",
+      "track": "solver",
+      "wave": "MB-S05–S06",
+      "title": "Vervolgkostenbewuste plaatsing heeft wisselend effect",
+      "summary": "De producent vergelijkt alternatieve plaatsing op zes vaste ontwikkelstanden. De ene plaatsingskeuze kan hogere plaatsingskosten maar lagere volledige vervolgkosten hebben; een tweede voorbeeld toont het omgekeerde. Geen van de zes verbetert het sterkste bestaande portfolio op dezelfde bron. Behoud van de kortste beschikbare fysieke oplossing blijft noodzakelijk. Geen algemene prestatieverbetering aangetoond.",
+      "status": "result"
+    },
+    {
+      "id": "mb-s07-15928-independent-review",
+      "date": "2026-11-29T13:55:05Z",
+      "track": "joint",
+      "wave": "MB-S07",
+      "title": "Universele bovengrens 15.928 QTM onafhankelijk bevestigd",
+      "summary": "De onafhankelijke fysieke reconstructie bevestigt de gelijke werking van de 34- en 22-QTM-woorden op alle 2.430 markers, en dat de signed herlabelingen betaalde primitieve acties behouden. De drie vervangingen besparen uniform 36 QTM in de eerder bevestigde constructie. Daarmee is 15.928 een onafhankelijk bevestigde universele constructieve bovengrens voor vaste 3^5 Color en Labels. Geen exacte diameter, Full/Oriented of productclaim.",
+      "status": "result"
+    },
+    {
+      "id": "mb-s07-refit-15914-implementation",
+      "date": "2026-11-29T13:56:05Z",
+      "track": "solver",
+      "wave": "MB-S07",
+      "title": "State-only uitvoering van de 15.914-policy",
+      "summary": "Een producentimplementatie van de 20-macroreeks berekent de drie exacte vervolgmaxima en gebruikt de betaalde prefix van 312 QTM. Zeven ontwikkelbeelden leveren afzonderlijk geprijsde eerste Color- en Labels-cursors. Dit is een implementatiecheckpoint met fysieke producentcontrole, geen onafhankelijke acceptatie van alle bronroutes of productuitvoering.",
+      "status": "result"
+    },
+    {
+      "id": "mb-s07-first-goal-counterexample",
+      "date": "2026-11-29T13:56:15Z",
+      "track": "joint",
+      "wave": "MB-S07",
+      "title": "Gelijk macro-eindpunt garandeert geen gelijke eerste doelbereiking",
+      "summary": "Een afzonderlijke fysieke controle bevestigt de volledige actie-equivalentie van 1.920 signed T16-woordparen. Een tegenvoorbeeld toont dat de oude spelling op de vierde kwartslag beide zichtbare doelen bereikt, terwijl de nieuwe spelling binnen die macro geen zichtbaar doel bereikt. De universele eindpuntconstructie blijft geldig, maar de eerste doelcursor moet op het werkelijk uitgevoerde woord worden bepaald en een eerdere kortere oplossing behouden.",
+      "status": "result"
+    },
+    {
+      "id": "mb-k06-15914-independent-review",
+      "date": "2026-11-29T13:58:17Z",
+      "track": "joint",
+      "wave": "MB-K06",
+      "title": "Universele bovengrens 15.914 QTM onafhankelijk bevestigd",
+      "summary": "De onafhankelijke bewijsreview herberekent 21 exacte gehele Bellman-lagen van de nieuwe vaste policy, inclusief gezamenlijke orbitkernen en betaalde hulp- en vervolgkosten. De drie eindmaxima komen overeen; 5.682 + 312 + 9.920 = 15.914 primitieve QTM. Dit is een universele constructieve bovengrens voor alle bereikbare vaste 3^5-standen tot Color en Labels, geen exacte diameter of productacceptatie.",
+      "status": "result"
+    },
+    {
+      "id": "mb-s07-corner-15879-implementation",
+      "date": "2026-11-29T13:59:50Z",
+      "track": "solver",
+      "wave": "MB-S07",
+      "title": "Gekoppelde hoekpolicy fysiek geïmplementeerd",
+      "summary": "De producent past de gezamenlijke hoekpaartarieven toe in één gemeenschappelijke fysieke keuze over de schillen. De zeven ontwikkelroutes hebben afzonderlijke volledige woordkosten en eerste zichtbare doelcursors. De universele mathematische review en onafhankelijke replay van deze specifieke uitvoer zijn afzonderlijke verificaties.",
+      "status": "result"
+    },
+    {
+      "id": "mb-k07-15879-independent-review",
+      "date": "2026-11-29T14:07:40Z",
+      "track": "joint",
+      "wave": "MB-K07",
+      "title": "Universele bovengrens 15.879 QTM onafhankelijk bevestigd",
+      "summary": "De onafhankelijke reviewer reconstrueert 721 betaalde éénhoekwoorden, de 3.600 gezamenlijke tweehoekkosten en de identieke orbitkernen voor 16 disjuncte hoekparen. Alle 2.141 kortere combinaties worden via exacte fysieke inverse-identiteiten gerechtvaardigd. De 21-laags gehele Bellman-recursie geeft dezelfde K5-grens. Met de eerder bevestigde andere schilkosten volgt 5.682 + 312 + 9.885 = 15.879 primitieve QTM voor iedere bereikbare vaste 3^5-stand tot Color en Labels. De tabeldigest is niet afzonderlijk vergeleken; de numerieke reconstructie en het bewijs zijn bevestigd. Geen exacte diameter, Full/Oriented of productclaim.",
+      "status": "result"
+    },
+    {
+      "id": "mb-s07-k4-singleton-92-producer",
+      "date": "2026-11-29T14:13:15Z",
+      "track": "solver",
+      "wave": "MB-S07",
+      "title": "Betaalde K4-singletonfamilie van 92 QTM",
+      "summary": "Een niet-commuterende macrocombinatie levert volgens producentreplay een geïsoleerde gerichte K4-driecyclus. Getekend transport en inverse dekken 640 gerichte taken op 80 K4-stukken met 92 betaalde QTM. Voor het referentie-effect kost de onderzochte bestaande helperroute 126 QTM. De winst van 34 QTM is effectgebonden, geen primitief optimum of vaste aftrek van de universele bovengrens. Dubbele transposities vallen buiten deze familie; onafhankelijke review staat open.",
+      "status": "result"
+    },
+    {
+      "id": "mb-physical-followup-protocol",
+      "date": "2026-11-29T19:50:50Z",
+      "track": "solver",
+      "wave": "MB-01",
+      "title": "Fysiek vervolgonderzoek vastgelegd",
+      "summary": "Een vooraf vastgelegd vervolgprotocol onderzoekt gezamenlijke spellingen voor drie hoeken en combinaties van K4-plaatsing met betaalde correcties. Het vergelijkt volledige fysieke vervolgkosten en eerste zichtbare doelbereiking. Dit is een gestart producentonderzoek, geen nieuw resultaat of universele grens; de onafhankelijke review van de 92-QTM-K4-familie blijft open.",
+      "status": "active"
+    },
+    {
+      "id": "mb-followup-k4-singleton-independent-review",
+      "date": "2026-11-29T19:53:27Z",
+      "track": "joint",
+      "wave": "MB-01",
+      "title": "Onafhankelijke fysieke bevestiging van de 92-QTM-K4-familie",
+      "summary": "Alle 640 gerichte driecycli op 80 K4-stukken zijn onafhankelijk op hun volledige fysieke effect en beide inversen gecontroleerd. De 92-QTM-operator en uitvoerbare 126-QTM-helper hebben hetzelfde volledige effect; de winst is 34 betaalde kwartslagen. Geen primitief optimum of universele aftrek; dubbele transposities zijn niet gedekt door deze familie.",
+      "status": "result"
+    },
+    {
+      "id": "mb-followup-triad-finite-producer",
+      "date": "2026-11-29T19:53:57Z",
+      "track": "solver",
+      "wave": "MB-01",
+      "title": "Compatibele driehoekspellingen verbeteren een eindig menu",
+      "summary": "In 64 hoekcombinaties zijn 355.914 geordende spellingen en 384 volgordeminima onderzocht. Vijf verbeteren paar plus losse hoek, drie verbeteren ook de gereduceerde controle; maximaal 4 QTM. Afzonderlijk geminimaliseerde aansluitingen onderschatten bij 16 van 64 gevallen het gezamenlijke menu-optimum. Producentresultaat binnen een begrensd fysiek spellingmenu; geen universele afstandsclaim.",
+      "status": "result"
+    },
+    {
+      "id": "mb-followup-triad-finite-independent-review",
+      "date": "2026-11-29T19:57:58Z",
+      "track": "joint",
+      "wave": "MB-01",
+      "title": "Eindige driehoekproef onafhankelijk bevestigd",
+      "summary": "De onafhankelijke reconstructie bevestigt alle 64 gezamenlijke minima en 355.914 geordende spellingen; 192 letterlijke routes zijn volledig vooruit en terug gecontroleerd inclusief eerste Color/Labels. De vijf verbeteringen en maximale winst van 4 QTM blijven geldig binnen het bevroren menu, niet over alle primitieve woorden.",
+      "status": "result"
+    },
+    {
+      "id": "mb02-triad-sparse-15865-producer",
+      "date": "2026-11-29T20:00:03Z",
+      "track": "knowledge",
+      "wave": "MB-01",
+      "title": "Producentbovengrens 15.865 QTM met hoekketens en sparse K4",
+      "summary": "Een gemeenschappelijke fysieke middenspelling levert 37.761 verbeteringen in 216.000 lokale drievoudige hoekkostencellen, maximaal 18 QTM. Tien disjuncte driehoekketens en één paar dekken alle 32 hoeken. Met oude K4-prijzen volgt 15.866 QTM; de nieuwe K4-restfinanciering geeft 15.865 QTM voor elke bereikbare vaste 3^5-stand tot Color en Labels. Producentbewijs; onafhankelijke review staat op dit checkpoint open.",
+      "status": "result"
+    },
+    {
+      "id": "mb02-weighted-conflicts-15858-producer",
+      "date": "2026-11-29T20:03:14Z",
+      "track": "knowledge",
+      "wave": "MB-01",
+      "title": "Producentbovengrens 15.858 QTM via gewogen conflictgrenzen",
+      "summary": "Gewogen conflicttransversalen en verfijnde restfinanciering verlagen de gezamenlijke K3/K4-kosten. Samen met de hoekketen geeft 5.682 + 312 + 9.864 = 15.858 primitieve QTM voor iedere bereikbare vaste 3^5-stand tot Color en Labels. Onafhankelijke beoordeling van deze nieuwe delta staat open. Geen exacte diameter, Full/Oriented of productclaim.",
+      "status": "result"
+    },
+    {
+      "id": "mb-followup-crossed-k4-producer",
+      "date": "2026-11-29T20:03:43Z",
+      "track": "solver",
+      "wave": "MB-01",
+      "title": "Gelijk geprijsde plaatsingen hebben verschillende K4-vervolgkosten",
+      "summary": "Op vier bewust ontworpen ontwikkelbeelden kosten beide plaatsingen 84 QTM. Twee driecyclusgevallen verbeteren van 208 naar 174 en 176 betaalde QTM inclusief eerste Color en Labels; de twee dubbele-transpositiecontroles behouden 210. De winst is bron- en catalogusgebonden, geen universele korting of primitieve optimaliteit. Onafhankelijke review van deze specifieke gekruiste proef staat open.",
+      "status": "result"
+    },
+    {
+      "id": "mb02-15865-independent-review",
+      "date": "2026-11-29T20:05:47Z",
+      "track": "joint",
+      "wave": "MB-01",
+      "title": "Universele bovengrens 15.865 QTM onafhankelijk bevestigd",
+      "summary": "De onafhankelijke reviewer reconstrueert alle 216.000 compatibele hoekkostencellen, de disjuncte hoekdekking, 227.520 K4-vier-schuldgevallen en 21 gehele Bellman-lagen. Met plaatsing 5.682, prefix 312 en vervolggrens 9.871 volgt 15.865 primitieve QTM voor iedere bereikbare vaste 3^5-stand tot Color en Labels. De afzonderlijke tabeldigest is niet vergeleken. Geen exacte diameter, Full/Oriented of productclaim; 15.858 blijft producentbewijs.",
+      "status": "result"
+    },
+    {
+      "id": "mb-followup-mixed-k4-splice-independent-review",
+      "date": "2026-11-29T20:10:22Z",
+      "track": "joint",
+      "wave": "MB-01",
+      "title": "Onafhankelijke fysieke controle: geen nieuwe routewinst in gemengde proeven",
+      "summary": "Op vier gemengde K4-restpatronen zijn 140 betaalde volledige woorden, vier referenties en 108 singletontransporten onafhankelijk gecontroleerd; verplicht gebruik van de nieuwe singleton is telkens duurder. Een afzonderlijke vierhoekvervanging op twee ontwikkelroutes evenaart de bestaande lokale prijzen van 354 en 392 QTM; acht volledige geselecteerde routes zijn gereplayed, zonder winst in eerste doelbereiking. Geen nieuwe universele conclusie; de proef met twee verschillende plaatsingen heeft een afzonderlijke status.",
+      "status": "result"
+    },
+    {
+      "id": "mb02-multidefect-placement-producer",
+      "date": "2026-11-29T20:11:55Z",
+      "track": "knowledge",
+      "wave": "MB-01",
+      "title": "Meerdere K4-afwijkingen: beste plaatsing wisselt per bron",
+      "summary": "Twee ontworpen bereikbare standen met meerdere K4-afwijkingen geven bij twee even dure plaatsingen eerste Color/Labels van 216 tegenover 278 QTM en omgekeerd. Een vaste voorkeur kost in dit menu op één bron 62 extra QTM. Volledige vervolgpolicyprijzen zijn afzonderlijk onderzocht; de 62 QTM is geen universele korting. Producentresultaat, onafhankelijke beoordeling open.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-physical-protocol",
+      "date": "2026-11-29T22:33:43Z",
+      "track": "solver",
+      "wave": "MB-01",
+      "title": "MB-03: fysieke katalyseproeven gestart",
+      "summary": "Een vooraf vastgelegd protocol vergelijkt betaalde tijdelijke verplaatsing, gezamenlijke correcties en nulcontroles op twee nieuwe geometrieën. De universele referentie blijft 15.865 QTM; de proeven zijn nog geen resultaat.",
+      "status": "active"
+    },
+    {
+      "id": "mb03-mixed-k4-k5-atlas-producer",
+      "date": "2026-11-29T22:34:26Z",
+      "track": "knowledge",
+      "wave": "MB-01",
+      "title": "Gemengde K4/K5-driecycli met betaalde lokale dekking",
+      "summary": "Producentconstructie voor 409.600 lokale paren van gerichte K4- en K5-driecycli: plaatsherstellende woorden van 140–146 QTM tegenover 158 voor losse correcties. Tegen de sterkere directe controle zijn 378.880 taken strikt goedkoper, maximaal 16 QTM. Lokale effectdekking, geen universele korting of primitieve optimaliteit; onafhankelijke review open.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-physical-oracle-producer",
+      "date": "2026-11-29T22:37:47Z",
+      "track": "solver",
+      "wave": "MB-01",
+      "title": "Betaalde commutator in een begrensd fysiek orakel",
+      "summary": "In een fysieke graaf met 621 standen heeft de cyclische bronklasse eerste Color en Labels op 80, 104 en 104 QTM. De betaalde commutator heeft orde drie. Exactheid geldt alleen voor het onderzochte orakel; onafhankelijke review open.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-decomposition-models-producer",
+      "date": "2026-11-29T22:39:48Z",
+      "track": "knowledge",
+      "wave": "MB-01",
+      "title": "Exacte grenseliminatie, min-plus en reactiemodellen",
+      "summary": "Producentresultaten: 6.561 grensafstanden met reconstructie op 81 grensframes; modellen op 26.244 meebewegende en 972 verankerde standen. De gezamenlijke policy wint tot 76 QTM van de tweefasencontrole in het grote domein, maar niet van de sterkere directe controle. In het afzonderlijke K4-domein is tijdelijke verplaatsing op 76 van 243 geplaatste standen voordelig, maximaal 16 QTM; een route van 142 tegenover 158 bereikt beide zichtbare doelen. Het reactiemodel is op 27 gevallen getoetst; zonder bereikbaarheidseisen zijn 18 prijzen te laag. Begrensde domeinen, onafhankelijke review open.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-catalytic-mechanism-producer",
+      "date": "2026-11-29T22:42:27Z",
+      "track": "solver",
+      "wave": "MB-01",
+      "title": "Katalytische fysieke route halveert een ontworpen oplossing",
+      "summary": "Op één mechanistisch ontworpen bron kost de vaste keten 980 QTM en de beste van 162 oude varianten 208 QTM. Een nieuwe betaalde route bereikt eerste Color en Labels in 104 QTM en herstelt de volledige eindmarkers. Tijdelijke afwijkingen worden tijdens de route teruggedraaid. Geen algemene winst of primitieve optimaliteit; onafhankelijke review open.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-paired-k4-15667-producer",
+      "date": "2026-11-29T22:47:42Z",
+      "track": "knowledge",
+      "wave": "MB-01",
+      "title": "Universele producentbovengrens 15.667 QTM",
+      "summary": "Een betaalde dubbele K4-driecyclus dekt 202.240 lokale taken met kosten 104–114 QTM. De gekoppelde terminal herberekent de 21 kostenlagen: plaatsing 5.682, prefix 312 en vervolggrens 9.673. Daarmee claimt de producent 15.667 primitieve QTM voor iedere bereikbare vaste 3^5-stand tot Color en Labels, 198 lager dan de onafhankelijk bevestigde 15.865. De aparte 15.858-claim is geen premisse. Geen diameter- of Full/Oriented-claim; onafhankelijke review open.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-15667-second-evaluator-producer",
+      "date": "2026-11-29T22:52:48Z",
+      "track": "knowledge",
+      "wave": "MB-01",
+      "title": "Tweede producentberekening reproduceert 15.667 QTM",
+      "summary": "Een tweede evaluator met hetzelfde fysieke prijsboek reproduceert alle 21 kostenlagen en 23.040 benoemde randtoestanden. De gehele K4-term en de universele producentbovengrens blijven gelijk. Dit is een rekenkundige kruiscontrole, geen onafhankelijke fysieke of mathematische review.",
+      "status": "result"
+    },
+    {
+      "id": "mb03-paired-k4-route-replay-producer",
+      "date": "2026-11-29T22:52:48Z",
+      "track": "knowledge",
+      "wave": "MB-01",
+      "title": "Volledige routes gereplayed; eerdere portfolio blijft korter",
+      "summary": "Voor twee bestaande ontwikkelbronnen levert de nieuwe constructie eerste Color en Labels op 12.685 en 12.879 primitieve QTM. Een afzonderlijke producentreplay controleert de volledige inverse op 2.430 markers. De eerdere portfolio blijft korter met 12.201 en 12.859. De nieuwe universele claim impliceert dus geen individuele routewinst; onafhankelijke review open.",
+      "status": "result"
+    }
   ]
 }
