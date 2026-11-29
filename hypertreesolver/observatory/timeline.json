@@ -2113,6 +2113,69 @@
       "title": "Dev24: behouden zoekfrontiers blijven minstens acht zetten van doel",
       "summary": "Twee begrensde zoekdiagnoses tot diepte 30 leveren samen 4.320 behouden padvermeldingen; geen directe of fysiek betaalde ankertabeltreffer. De minimale zichtbare afstandssom op deze behouden standen is 566; één kwartslag verlaagt die met hoogstens 72. Daarmee vereisen juist deze behouden standen nog minstens acht primitieve QTM en helpt een gewone directe straal-zeventabel hier niet. Dit is een resterende afstand op de onderzochte frontiers, geen ondergrens voor de oorspronkelijke dev24-bron. De bestaande gereduceerde W3-bovengrens 29.988 blijft afzonderlijk geldig. Producentdiagnose; kortere routes via niet-behouden standen blijven onbekend.",
       "status": "result"
+    },
+    {
+      "id": "ubr2-signed-policy-17171-producer",
+      "date": "2026-11-29T07:37:35Z",
+      "track": "knowledge",
+      "wave": "UBR-2",
+      "title": "Universele zichtbare bovengrens 17.171: nieuwe constructie",
+      "summary": "Voor iedere bereikbare vaste 3^5-stand tot Color en Labels wordt na betaalde plaatsing één volledige vervolgpolicy gekozen uit 3.840 getekende asherlabelingen. Iedere letter wordt betaald terugvertaald naar de oorspronkelijke assen. De producentafleiding geeft 5.686 + 780 + 10.705 = 17.171 primitieve QTM. Dit is een universele constructieve bovengrens, geen exacte diameter, Full/Oriented-resultaat of productacceptatie. Onafhankelijke beoordeling van deze nieuwe policy stond op dit checkpoint open.",
+      "status": "result"
+    },
+    {
+      "id": "ubr2-joint-bounds-independent-review",
+      "date": "2026-11-29T07:39:23Z",
+      "track": "joint",
+      "wave": "UBR-2",
+      "title": "Onafhankelijke beoordeling van vier universele constructieve grenzen",
+      "summary": "Voor alle bereikbare vaste 3^5-standen tot Color en Labels zijn de betaalde constructieve bovengrenzen 22.582, 21.814, 19.005 en 18.378 primitieve QTM onafhankelijk mathematisch bevestigd. De gezamenlijke keuze van fysieke acties en de volledige kostenafleiding zijn gecontroleerd. De historische onafhankelijk beoordeelde bovengrens was 59.094 QTM. Het oordeel betreft bestaan van een betaalde oplossing, niet de exacte diameter of acceptatie van een productimplementatie.",
+      "status": "result"
+    },
+    {
+      "id": "a3-relative-corner-debt-producer",
+      "date": "2026-11-29T07:47:09Z",
+      "track": "knowledge",
+      "wave": "A3-CRD",
+      "title": "Relatieve hoekframes leveren scherpere zichtbare ondergrenzen",
+      "summary": "Voor vaste bereikbare 3^5-standen tot Color en Labels combineert een nieuwe producentafleiding individuele en relatieve hoekframeafstanden met de afzonderlijke centrumafstand. Op 576 deterministische ontwikkelwoorden (571 verschillende volledige standen) is de grens 75 keer sterker dan de gereconstrueerde referentiecombinatie, maximaal twee primitieve QTM. Vijftien bronspecifieke exactheidskandidaten zijn afhankelijk van de doelpremissen; onafhankelijke beoordeling blijft open. Geen volledige providerbenchmark, algemene snelheid of diameterclaim.",
+      "status": "result"
+    },
+    {
+      "id": "ubr2-17172-independent-review",
+      "date": "2026-11-29T07:47:35Z",
+      "track": "joint",
+      "wave": "UBR-2",
+      "title": "Universele zichtbare bovengrens 17.172 dubbel onafhankelijk bevestigd",
+      "summary": "De constructie voor alle bereikbare vaste 3^5-standen tot Color en Labels heeft twee onafhankelijke mathematische beoordelingen. De betaalde kosten zijn maximaal 5.686 + 812 + 10.674 = 17.172 primitieve QTM. Zes geselecteerde complete routes zijn onafhankelijk fysiek gecontroleerd, inclusief volledige inverse. Dit is een existentiegrens; productuitvoering en exacte diameter blijven afzonderlijk open.",
+      "status": "result"
+    },
+    {
+      "id": "ubr2-17171-state-only-implementation",
+      "date": "2026-11-29T07:49:43Z",
+      "track": "solver",
+      "wave": "UBR-2",
+      "title": "Universele 17.171-policy geïmplementeerd in state-only onderzoekssolver",
+      "summary": "De getekende selectie van de volledige vervolgpolicy is in de onderzoekssolver geïmplementeerd. Het producentcheckpoint reproduceert de kosten 5.686 + 780 + 10.705 = 17.171 primitieve QTM voor vaste 3^5 Color en Labels. Zes geselecteerde en twaalf aanvullende complete woorden zijn fysiek gecontroleerd; de beste eerdere zes blijven behouden. Dit is producentimplementatie, geen onafhankelijke uitvoering van deze implementatie of productacceptatie.",
+      "status": "result"
+    },
+    {
+      "id": "ubr2-17171-independent-review",
+      "date": "2026-11-29T07:53:56Z",
+      "track": "joint",
+      "wave": "UBR-2",
+      "title": "Onafhankelijk bevestigde universele zichtbare bovengrens 17.171",
+      "summary": "De universele constructieve bovengrens 17.171 primitieve QTM is onafhankelijk mathematisch bevestigd voor iedere bereikbare vaste 3^5-stand tot Color en Labels. De afleiding telt 5.686 betaalde plaatsingszetten, 780 voor het gezamenlijke prefix en maximaal 10.705 voor het vervolg. De toets omvat 24.480 exacte ongelijkheden en controle van de betaalde terugvertaling. Op één afzonderlijk bereikbaar profiel zijn de routes 8.158 en 7.880 fysiek gecontroleerd; beide herstellen de bron onder inversie. Dit zijn concrete getuigen, geen diameterwaarden. Geen Full/Oriented-resultaat of onafhankelijke productuitvoering.",
+      "status": "result"
+    },
+    {
+      "id": "ubr3-16977-producer",
+      "date": "2026-11-29T07:56:49Z",
+      "track": "knowledge",
+      "wave": "UBR-3",
+      "title": "Producentafleiding onder 17.000: 16.977 QTM",
+      "summary": "Een nieuwe wiskundige producentafleiding voor alle bereikbare vaste 3^5-standen tot Color en Labels begrenst de kosten van betaalbare gelijktijdige paarsplitsingen via een conflictgraaf. De verbeterde vervolgkosten leiden tot 5.686 + 780 + 10.511 = 16.977 primitieve QTM, ook zonder selectie over getekende herlabelingen. Het resultaat is een universele constructieve producentbovengrens met onafhankelijke beoordeling nog open. De onafhankelijk bevestigde 17.171 blijft afzonderlijk geldig. Geen exacte diameter, Full/Oriented of productclaim.",
+      "status": "result"
     }
   ]
 }
