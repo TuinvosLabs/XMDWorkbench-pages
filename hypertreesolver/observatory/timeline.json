@@ -2644,6 +2644,15 @@
       "title": "Vijfde-orde-interactie weerlegt uitsluitend paarsgewijze prijsmodellering",
       "summary": "Voor 32 richtingkeuzen zijn telkens alle 32 activatiedeelverzamelingen exact ontbonden. In 22 van 32 gevallen onderschat afkapping na paartermen de volledige menukosten; in twee gevallen is de vijfde-ordebijdrage positief met 18 QTM. Een getuige geeft 366 QTM als paarvoorspelling tegenover 420 QTM als exact reconstrueerbare menuprijs. Producentresultaat voor dit begrensde fysieke menu, geen primitieve ondergrens of universele routeprijs; onafhankelijke review open.",
       "status": "result"
+    },
+    {
+      "id": "a3-antipodal-pair-projection-producer",
+      "date": "2026-11-30T08:13:46Z",
+      "track": "knowledge",
+      "wave": "A3-APP",
+      "title": "Exacte antipodale hoekpaarprojectie verscherpt lokale ondergrenzen",
+      "summary": "Voor bereikbare vaste 3^5-standen tot Color en Labels telt de exacte geometrische hoekpaarprojectie 3.571.200 bereikbare abstracte toestanden tegenover 3.686.400 in de versoepelde projectie. Beide abstracte diameters zijn zeven buitenkwartslagen. Binnen het botsingsvrije domein geeft de geometrie 67.119 keer een strikt sterkere afstand, maximaal twee buitenkwartslagen. Op 384 deterministische ontwikkelwoorden (383 verschillende volledige standen) levert de uitbreiding echter geen extra verbetering boven de pariteitsafgeronde CRD-resourcegrens (0 QTM), en geen nieuwe exactheidskandidaten. De producent rapporteert 384 volledige inversecontroles, 720 fysieke consistentiecontroles en 11.520 paarprojecties. Exactheid betreft uitsluitend de abstracte projectie; geen volledige fysieke diameter, nieuwe universele bovengrens of gemeten zoekwinst. Onafhankelijke review en volledige providervergelijking open.",
+      "status": "result"
     }
   ]
 }
