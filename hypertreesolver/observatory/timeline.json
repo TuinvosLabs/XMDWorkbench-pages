@@ -2671,6 +2671,15 @@
       "title": "Collectieve vijfhoekcapaciteit versterkt de ondergrens",
       "summary": "Voor bereikbare vaste 3^5-standen tot Color en Labels levert de gezamenlijke relatieve hoekschuld over vijf hoekframes (of vier en een stationair referentieframe) een nieuwe buitenlaagondergrens: per kwartslag veranderen maximaal zes paartermen, elk met maximaal één. De producent rapporteert drie van 192 unieke ontwikkelstanden met strikte winst vóór pariteitsafronding en één na afronding ten opzichte van de bestaande gecombineerde hoek- en paargrens. Bij die stand stijgt de ruwe buitenlaagondergrens van 7 naar 8; met de geërfde pariteit van 7 naar 9 QTM, tegenover een bekende fysieke inverse van 11 QTM. Dit geeft conditioneel 9 ≤ d ≤ 11, geen primitief optimum. Zonder de pariteitspremisse blijft de ruwe verbetering geldig. Middenlaagkosten blijven afzonderlijk; overlappende buitenlaaggrenzen worden met een maximum gecombineerd. De producent rapporteert 192 inversecontroles, 360 fysieke randcontroles en 178.560 paarrandcontroles. De volledige zoekprovider is niet vergeleken; 237.336 subsetcontroles per evaluatie maken efficiëntere selectie noodzakelijk vóór inzet. Geen nieuwe universele bovengrens, zoekprestatieclaim of onafhankelijke review.",
       "status": "result"
+    },
+    {
+      "id": "qmb-3d-exact-synchronized-operator-foundation-producer",
+      "date": "2026-12-02T08:01:44Z",
+      "track": "joint",
+      "wave": "QMB-G0",
+      "title": "Exacte operatorbasis voor collectieve driedimensionale constraints",
+      "summary": "Voor de klassieke vaste 3^3-kubus met twaalf gerichte buitenkwartslagen en zichtbaar labeldoel is de eerste niet-nulwaarde van de exacte niet-negatieve woordtelling gelijk aan de kortste afstand. De producent rapporteert overeenstemming met breedte-eerst zoeken voor alle 105.046 zichtbare standen tot en met diepte vijf, 42 projectiecontroles en 48 gesynchroniseerde splitsingscontroles. Een gezamenlijke constraint op drie hoekstukken heeft afstand 5 QTM terwijl de grootste afzonderlijke paarafstand 3 QTM is; voor deze getuige is ook de zichtbare labelafstand 5 QTM. Op lengte vijf worden 19 woorden voor de driehoekstukconstraint en twee voor het labeldoel geteld; de fysieke inverse herstelt alle 162 markers. Dit is een producentgetuige voor de klassieke buitenlaagmetriek, niet voor de andere all-slice-, Full- of Oriented-contracten. Vier- en vijfdimensionale controles betreffen alleen de primitieve generatorcontracten. Veertien onderzoeksrichtingen zijn geregistreerd; de kandidaatkennisuitbreiding is nog niet canoniek geïmporteerd. Geen aangetoonde quantumversnelling, onafhankelijke review, nieuwe universele bovengrens of zoekprestatieverbetering.",
+      "status": "result"
     }
   ]
 }
