@@ -2662,6 +2662,15 @@
       "title": "Vijf hoekpaarklassen zonder extra gecombineerde ondergrenswinst",
       "summary": "Voor bereikbare vaste 3^5-standen tot Color en Labels zijn alle vijf geometrische thuisafstandsklassen van hoekparen onderzocht. Elke abstracte projectie bereikt 3.571.200 botsingsvrije toestanden en heeft diameter zeven buitenkwartslagen; samen 17.856.000 tabelwaarden. De maximale afstand over 496 hoekparen versterkt op 19 van 96 deterministische ontwikkelwoorden (95 unieke volledige standen) de kale antipodale paargrens, maar op geen enkel woord de bestaande combinatie van relatieve hoekschuld en antipodale projectie, zowel vóór als na pariteitsafronding. De producent rapporteert 96 volledige inversecontroles, 360 fysieke randcontroles en 178.560 paarrandcontroles. Geen nieuwe exactheidsgetuige of gemeten zoekwinst. Uitbreiding niet aanbevolen op basis van dit cohort; geen bewijs van globale dominantie. Exactheid geldt uitsluitend binnen de abstracte paarprojecties; geen universele bovengrens of primitief optimum. Onafhankelijke review open.",
       "status": "result"
+    },
+    {
+      "id": "a3-five-corner-collective-capacity-producer",
+      "date": "2026-12-02T07:15:47Z",
+      "track": "knowledge",
+      "wave": "A3-MBC",
+      "title": "Collectieve vijfhoekcapaciteit versterkt de ondergrens",
+      "summary": "Voor bereikbare vaste 3^5-standen tot Color en Labels levert de gezamenlijke relatieve hoekschuld over vijf hoekframes (of vier en een stationair referentieframe) een nieuwe buitenlaagondergrens: per kwartslag veranderen maximaal zes paartermen, elk met maximaal één. De producent rapporteert drie van 192 unieke ontwikkelstanden met strikte winst vóór pariteitsafronding en één na afronding ten opzichte van de bestaande gecombineerde hoek- en paargrens. Bij die stand stijgt de ruwe buitenlaagondergrens van 7 naar 8; met de geërfde pariteit van 7 naar 9 QTM, tegenover een bekende fysieke inverse van 11 QTM. Dit geeft conditioneel 9 ≤ d ≤ 11, geen primitief optimum. Zonder de pariteitspremisse blijft de ruwe verbetering geldig. Middenlaagkosten blijven afzonderlijk; overlappende buitenlaaggrenzen worden met een maximum gecombineerd. De producent rapporteert 192 inversecontroles, 360 fysieke randcontroles en 178.560 paarrandcontroles. De volledige zoekprovider is niet vergeleken; 237.336 subsetcontroles per evaluatie maken efficiëntere selectie noodzakelijk vóór inzet. Geen nieuwe universele bovengrens, zoekprestatieclaim of onafhankelijke review.",
+      "status": "result"
     }
   ]
 }
