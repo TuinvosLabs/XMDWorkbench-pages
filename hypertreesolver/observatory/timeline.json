@@ -2680,6 +2680,15 @@
       "title": "Exacte operatorbasis voor collectieve driedimensionale constraints",
       "summary": "Voor de klassieke vaste 3^3-kubus met twaalf gerichte buitenkwartslagen en zichtbaar labeldoel is de eerste niet-nulwaarde van de exacte niet-negatieve woordtelling gelijk aan de kortste afstand. De producent rapporteert overeenstemming met breedte-eerst zoeken voor alle 105.046 zichtbare standen tot en met diepte vijf, 42 projectiecontroles en 48 gesynchroniseerde splitsingscontroles. Een gezamenlijke constraint op drie hoekstukken heeft afstand 5 QTM terwijl de grootste afzonderlijke paarafstand 3 QTM is; voor deze getuige is ook de zichtbare labelafstand 5 QTM. Op lengte vijf worden 19 woorden voor de driehoekstukconstraint en twee voor het labeldoel geteld; de fysieke inverse herstelt alle 162 markers. Dit is een producentgetuige voor de klassieke buitenlaagmetriek, niet voor de andere all-slice-, Full- of Oriented-contracten. Vier- en vijfdimensionale controles betreffen alleen de primitieve generatorcontracten. Veertien onderzoeksrichtingen zijn geregistreerd; de kandidaatkennisuitbreiding is nog niet canoniek geïmporteerd. Geen aangetoonde quantumversnelling, onafhankelijke review, nieuwe universele bovengrens of zoekprestatieverbetering.",
       "status": "result"
+    },
+    {
+      "id": "a3-mbc-exact-capacity-selection-producer",
+      "date": "2026-12-03T07:44:56Z",
+      "track": "knowledge",
+      "wave": "A3-MBC-SELECT",
+      "title": "Exacte selectie versnelt de berekening van collectieve hoekcapaciteit",
+      "summary": "Voor bereikbare vaste 3^5-standen tot Color en Labels berekent een nieuwe branch-and-bound-methode dezelfde collectieve buitenlaagondergrens als volledige enumeratie van alle 237.336 vijfsubsets. Een veilige bovengrens op de resterende subsetscore maakt het mogelijk takken uit te sluiten; een afzonderlijke drempeltest bepaalt of de bestaande ruwe buitenlaaggrens kan worden verbeterd. De producent rapporteert 112 van 112 overeenstemmende maxima en getuigen (100 unieke fysieke ontwikkelstanden en 12 synthetische matrices), tegenover 26.581.632 volledig geëvalueerde subsets, en 333 van 333 correcte drempelbeslissingen. De drie eerdere getuigen behouden hun maximum; het bestaande conditionele afstandsinterval 9 ≤ d ≤ 11 QTM blijft ongewijzigd. Op dezelfde 100 fysieke matrices bedraagt de exploratieve mediane tijdreductie voor de exacte selectietaak 8,4% tegenover volledige enumeratie. De aparte drempeltaak bij de uit de referentie afgeleide drempel geeft 29,6% minder verstreken tijd, maar is geen gelijkwaardige maximumtaak. Dit zijn geen native metingen of volledige providerbenchmarks, en de drempel is niet afkomstig van de werkelijke provider. Geen sterkere ondergrens, nieuwe universele bovengrens, primitief optimum of bewezen end-to-end zoekwinst. Producentresultaat; onafhankelijke review open, geen aanbeveling voor directe inzet.",
+      "status": "result"
     }
   ]
 }
