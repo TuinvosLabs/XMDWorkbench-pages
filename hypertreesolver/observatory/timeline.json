@@ -2707,6 +2707,24 @@
       "title": "Exacte synchronisatie van deelconstraints met gedeelde suffix-identiteiten",
       "summary": "Voor bereikbare vaste 3^3-standen met twaalf gerichte buitenkwartslagen en een zoekhorizon tot 6 QTM koppelt de producent alle deelconstraints aan hetzelfde fysieke prefix en dezelfde suffix-identiteit. De doorsnede van geordende suffixlijsten geeft een exacte beslissing voor het gekozen projectiedoel en, bij succes, een kortste betaald woord binnen de horizon. Op de eerder onderzochte driehoekstukgetuige zijn bij horizon 3 alle losse paren haalbaar, maar is er geen gezamenlijk prefix met paarsgewijze ondersteuning. Bij horizon 4 zijn er twee paarsgewijs ondersteunde prefixeindstanden, maar geen gezamenlijke suffix voor alle drie de hoekstukken. Bij horizon 5 zijn er 73 paarsgewijs ondersteunde en 12 gezamenlijk ondersteunde prefixeindstanden; de exacte afstanden voor de driehoekstukconstraint, alle hoeken, Labels en Full zijn elk 5 QTM voor deze ene bron. Dit zijn aantallen verschillende eindstanden, geen woordtellingen. De producent rapporteert 220 van 220 overeenstemmende minimum- of uitsluitingsbeslissingen tegenover een andere zoekmethode met dezelfde generatoractie, over 19 verschillende bereikbare ontwikkelstanden en 22 horizoncombinaties: 201 positieve beslissingen met fysiek nagespeelde woorden en 19 uitsluitingen. Een aparte bereikbare controle met onzichtbare centrumoriëntaties heeft Labels-afstand 0, maar Full-afstand tussen 7 en 20 QTM; het volledige optimum is onbekend. Geen onafhankelijke review, blind cohort, prestatievoordeel, nieuwe universele bovengrens, 4D/5D-overdracht of quantumversnelling aangetoond. Producentresultaat; onafhankelijke review open.",
       "status": "result"
+    },
+    {
+      "id": "frm-01-hierarchical-catalytic-batching-producer",
+      "date": "2026-12-05T22:10:17Z",
+      "track": "solver",
+      "wave": "FRM-01",
+      "title": "Hiërarchische bundeling van katalytische commutatoren",
+      "summary": "Voor één ontworpen bereikbare 5D-bron op een 3^5-kubus met 180 betaalde primitieve kwartslagen zijn 40 disjuncte effecten van orde drie over 80 K4-sites gecombineerd. De afzonderlijke letterlijke constructie telt 4160 raw QTM; de gebundelde constructie 3248 raw QTM, een besparing van 912 binnen deze vergelijking. Beide woorden hebben dezelfde volledige getekende-markerwerking, inclusief alle 2430 markers. Voor de door deze 40 onafhankelijke effecten voortgebrachte deelgroep C3^40 levert de constructie een uniforme bovengrens van 3296 QTM. Dit is uitsluitend een deelgroepresultaat en een constructieve route op een vaste bron; geen primitief optimum, vergelijking met de sterkste volledige oplossingsportfolio of universele 5D-bovengrens. Producentresultaat; formele onafhankelijke review open.",
+      "status": "result"
+    },
+    {
+      "id": "frm-02-nested-catalytic-placement-producer",
+      "date": "2026-12-05T22:48:38Z",
+      "track": "solver",
+      "wave": "FRM-02",
+      "title": "Geneste compressie van katalytische plaatsingswoorden",
+      "summary": "Op dezelfde ontworpen 5D-bron en dezelfde 40 disjuncte effecten is een letterlijke constructie van 2360 raw QTM gereproduceerd, tegenover 3248 bij de eerste bundeling en 4160 bij afzonderlijke constructie. Dat is 888 QTM minder dan de eerste bundeling en 1800 minder dan de afzonderlijke constructie. De volledige werking en inverse zijn gecontroleerd op 2430 getekende markers. Een eindige bibliotheek van 109 recepten en 1326 lokale ternaire combinaties onderbouwt bovendien een uniforme constructieve bovengrens van 3008 QTM voor dezelfde deelgroep C3^40, tegenover 3296. De gekozen clustering is geen bewijs van een globaal optimum. Geen universele bovengrens voor 5D, volledige solverbenchmark, primitieve optimaliteit of overdracht uit 3D aangetoond. Producentresultaat; formele onafhankelijke review open.",
+      "status": "result"
     }
   ]
 }
