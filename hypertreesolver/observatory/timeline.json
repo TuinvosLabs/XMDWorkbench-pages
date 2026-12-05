@@ -2725,6 +2725,15 @@
       "title": "Geneste compressie van katalytische plaatsingswoorden",
       "summary": "Op dezelfde ontworpen 5D-bron en dezelfde 40 disjuncte effecten is een letterlijke constructie van 2360 raw QTM gereproduceerd, tegenover 3248 bij de eerste bundeling en 4160 bij afzonderlijke constructie. Dat is 888 QTM minder dan de eerste bundeling en 1800 minder dan de afzonderlijke constructie. De volledige werking en inverse zijn gecontroleerd op 2430 getekende markers. Een eindige bibliotheek van 109 recepten en 1326 lokale ternaire combinaties onderbouwt bovendien een uniforme constructieve bovengrens van 3008 QTM voor dezelfde deelgroep C3^40, tegenover 3296. De gekozen clustering is geen bewijs van een globaal optimum. Geen universele bovengrens voor 5D, volledige solverbenchmark, primitieve optimaliteit of overdracht uit 3D aangetoond. Producentresultaat; formele onafhankelijke review open.",
       "status": "result"
+    },
+    {
+      "id": "frm-03-collective-cross-shell-catalytic-synthesis-producer",
+      "date": "2026-12-05T23:18:13Z",
+      "track": "solver",
+      "wave": "FRM-03",
+      "title": "Collectieve katalytische synthese over drie schillen",
+      "summary": "Voor een nieuwe ontworpen bereikbare 5D-bron is de gezamenlijke constructie over drie schillen gereproduceerd: 208 naar 160 raw QTM op dezelfde bron, een besparing van 48 QTM (23,08%). De afzonderlijke effecten zijn disjunct, hebben orde drie en houden de posities vast; zij omvatten respectievelijk 4, 6 en 20 locaties. Alle 2430 getekende markers, de inverse en de eerste Color-, Labels- en Full-doelbereiking zijn gecontroleerd. Voor de drie onafhankelijke macro-effecten zijn alle 27 ternaire combinaties gereproduceerd, met een uniforme constructieve bovengrens van 184 QTM voor deze beperkte deelgroep C3^3, niet voor 30 onafhankelijke locaties. Geen universele bovengrens, primitieve optimaliteit of algemene solverbenchmark aangetoond. Producentresultaat; formele onafhankelijke review open.",
+      "status": "result"
     }
   ]
 }
