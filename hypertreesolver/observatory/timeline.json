@@ -2743,6 +2743,15 @@
       "title": "Universele producentkandidaat 14.434 QTM met collectieve kwartetten",
       "summary": "Voor elke bereikbare vaste 3^5-stand tot Color en Labels rapporteert de producent een constructieve bovengrens van 14.434 betaalde primitieve QTM. De nieuwe fysieke wortel van 72 QTM werkt uitsluitend op twee K4-locaties. De 737 lokale constructies en hun inverse, de 20 disjuncte kwartetten over alle 80 K4-locaties, de 14.740 getransporteerde constructies en de gemeenschappelijke overgangskernen zijn gereproduceerd. De twee eindige kostenrecursies over elk 331.776 toestanden en 21 lagen reproduceren de begin- en eindtabeldigests; 241.008 terminalcellen verbeteren ten opzichte van het kwartetmodel met uitsluitend paren. Met de geërfde plaatsing en gezamenlijke prefix volgt rekenkundig 14.434 QTM, tegenover 15.865 onafhankelijk bevestigd. Formele onafhankelijke review van de nieuwe universele bewijsstap blijft open; geen Full/Oriented-universaliteit, diameterclaim, primitieve optimaliteit of solverbenchmark.",
       "status": "result"
+    },
+    {
+      "id": "frm-05-cq-conjugacy-coset-window-shortening-producer",
+      "date": "2026-12-06T07:30:59Z",
+      "track": "solver",
+      "wave": "FRM-05-CQ",
+      "title": "Exacte conjugatieverkorting: collectieve cross-shell-route 118 QTM",
+      "summary": "Op dezelfde ontworpen vaste 3^5-bron als FRM-03 verkort een begrensde conjugatie-equivalente woordherschrijving de collectieve route van 160 naar 118 betaalde primitieve QTM (26,25%; afzonderlijke constructies 208 QTM). Op de vijf vaste testgevallen zijn de oorspronkelijke en nieuwe kosten respectievelijk 160/118, 68/62, 92/56, 48/48 en 72/72. De gewone woordherschrijving met dezelfde venstergrenzen geeft op deze vijf gevallen geen verbetering. De letterlijke constructies en 36 strikte herschrijvingen behouden de volledige fysieke operator op 2.430 signed markers; eerste Color, Labels en Full vallen op de nieuwe eindcursor. Alle 27 exponentcombinaties van de drie vaste disjuncte effecten van orde drie zijn gereproduceerd; hun beperkte constructieve bovengrens daalt van 184 naar 142 QTM. Producentresultaat; formele onafhankelijke review open. Geen universele bovengrenswijziging, primitieve optimaliteit of algemene solverbenchmark.",
+      "status": "result"
     }
   ]
 }
