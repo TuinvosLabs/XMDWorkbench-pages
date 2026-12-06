@@ -2734,6 +2734,15 @@
       "title": "Collectieve katalytische synthese over drie schillen",
       "summary": "Voor een nieuwe ontworpen bereikbare 5D-bron is de gezamenlijke constructie over drie schillen gereproduceerd: 208 naar 160 raw QTM op dezelfde bron, een besparing van 48 QTM (23,08%). De afzonderlijke effecten zijn disjunct, hebben orde drie en houden de posities vast; zij omvatten respectievelijk 4, 6 en 20 locaties. Alle 2430 getekende markers, de inverse en de eerste Color-, Labels- en Full-doelbereiking zijn gecontroleerd. Voor de drie onafhankelijke macro-effecten zijn alle 27 ternaire combinaties gereproduceerd, met een uniforme constructieve bovengrens van 184 QTM voor deze beperkte deelgroep C3^3, niet voor 30 onafhankelijke locaties. Geen universele bovengrens, primitieve optimaliteit of algemene solverbenchmark aangetoond. Producentresultaat; formele onafhankelijke review open.",
       "status": "result"
+    },
+    {
+      "id": "frm-04-quartet-bellman-14434-producer",
+      "date": "2026-12-06T00:15:31Z",
+      "track": "solver",
+      "wave": "FRM-04",
+      "title": "Universele producentkandidaat 14.434 QTM met collectieve kwartetten",
+      "summary": "Voor elke bereikbare vaste 3^5-stand tot Color en Labels rapporteert de producent een constructieve bovengrens van 14.434 betaalde primitieve QTM. De nieuwe fysieke wortel van 72 QTM werkt uitsluitend op twee K4-locaties. De 737 lokale constructies en hun inverse, de 20 disjuncte kwartetten over alle 80 K4-locaties, de 14.740 getransporteerde constructies en de gemeenschappelijke overgangskernen zijn gereproduceerd. De twee eindige kostenrecursies over elk 331.776 toestanden en 21 lagen reproduceren de begin- en eindtabeldigests; 241.008 terminalcellen verbeteren ten opzichte van het kwartetmodel met uitsluitend paren. Met de geërfde plaatsing en gezamenlijke prefix volgt rekenkundig 14.434 QTM, tegenover 15.865 onafhankelijk bevestigd. Formele onafhankelijke review van de nieuwe universele bewijsstap blijft open; geen Full/Oriented-universaliteit, diameterclaim, primitieve optimaliteit of solverbenchmark.",
+      "status": "result"
     }
   ]
 }
