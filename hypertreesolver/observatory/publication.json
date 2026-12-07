@@ -1,17 +1,17 @@
 {
   "schema": "observatory-publication/1",
   "version": "1.0",
-  "lastEvent": "2026-12-07T07:33:11Z",
-  "graphVersion": "v16",
-  "timelineCount": 213,
+  "lastEvent": "2026-12-07T15:05:46Z",
+  "graphVersion": "v17",
+  "timelineCount": 214,
   "graphCounts": {
-    "id": "v16",
-    "layer": 15,
-    "label": "Gereconcilieerde solver- en kennisprojectie",
-    "nodes": 665,
-    "relations": 612,
-    "sources": 167,
-    "date": "2026-11-28"
+    "id": "v17",
+    "layer": 16,
+    "label": "FRM-06 · plaatsing en zichtbare oriëntatie",
+    "nodes": 708,
+    "relations": 646,
+    "sources": 196,
+    "date": "2026-12-07"
   },
   "notice": "Publieke afgeleide onderzoeksweergave. Geen interne bronregisters of ruwe bewijzen. Wetenschappelijke resultaten zijn gebonden aan de getoonde onderzoekscontracten."
 }

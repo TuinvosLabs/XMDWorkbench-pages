@@ -2761,6 +2761,15 @@
       "title": "Hergebruik van katalysator bij gemengde tekens: deelgroepgrens 118 QTM",
       "summary": "Voor dezelfde vaste 3^5-deelgroep van drie onafhankelijke effecten van orde drie verkort omkering van de volgorde van commuterende positieve en negatieve batches het betaalde zetwoord door letterlijke annulering. Alle 12 gemengde tekencombinaties besparen 24 primitieve QTM; de overige 15 blijven gelijk. De som over de 27 vaste standen daalt van 2.604 naar 2.316 QTM en het maximum van 142 naar 118 QTM. Volledige fysieke operator- en inversevergelijkingen zijn gereproduceerd voor alle 27 standen. De geteste herlabeling, commuting-reductie en tweestapscomposities geven volgens de producent geen extra winst boven de eenvoudige batchomkering. Alleen eindequivalentie; tussenliggende checkpoints moeten opnieuw worden opgebouwd. Producentresultaat, onafhankelijke review open; geen universele bovengrenswijziging, primitieve optimaliteit of algemene solverbenchmark.",
       "status": "result"
+    },
+    {
+      "id": "frm-06-visible-candidate-accounting-and-route-verification",
+      "date": "2026-12-07T15:05:46Z",
+      "track": "joint",
+      "wave": "FRM-06",
+      "title": "Drie FRM-06-kostenrekeningen en zes zichtbare voorbeeldroutes geverifieerd",
+      "summary": "Voor de zichtbare doelen Color en Labels op de vaste, fysiek bereikbare 3⁵-puzzel zijn drie constructieve kostenrekeningen nagerekend op achtereenvolgens 6.654, 6.613 en 5.979 betaalde primitieve kwartslagen (QTM). Op dezelfde twee teststanden bereiken de bijbehorende voorbeeldroutes beide doelen voor het eerst na respectievelijk 4.983 en 5.165, 4.891 en 5.045, en 4.707 en 4.863 QTM. Alle zes routes zijn voorwaarts en achterwaarts gecontroleerd op 2.430 markers. De universele kostenrekeningen hebben producentstatus. De onafhankelijke beoordeling staat open. De graafprojectie bevat 43 nieuwe knopen en 34 nieuwe hyperrelaties.",
+      "status": "result"
     }
   ]
 }

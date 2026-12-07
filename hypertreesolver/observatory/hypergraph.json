@@ -144,6 +144,15 @@
       "relations": 612,
       "sources": 167,
       "date": "2026-11-28"
+    },
+    {
+      "id": "v17",
+      "layer": 16,
+      "label": "FRM-06 · plaatsing en zichtbare oriëntatie",
+      "nodes": 708,
+      "relations": 646,
+      "sources": 196,
+      "date": "2026-12-07"
     }
   ],
   "nodes": [
@@ -4800,6 +4809,307 @@
       "kind": "lemma",
       "layer": 15,
       "label": "Unie van catalogusuitsluitingen",
+      "named": true
+    },
+    {
+      "id": "N0666",
+      "kind": "dataset",
+      "layer": 16,
+      "label": "Atlas van plaatsingen op de hoge schillen",
+      "named": true
+    },
+    {
+      "id": "N0667",
+      "kind": "result",
+      "layer": 16,
+      "label": "Kosten van plaatsing na de lage fasen",
+      "named": true
+    },
+    {
+      "id": "N0668",
+      "kind": "lemma",
+      "layer": 16,
+      "label": "Voorwaarden voor zichtbare oriëntatie na plaatsing",
+      "named": true
+    },
+    {
+      "id": "N0669",
+      "kind": "result",
+      "layer": 16,
+      "label": "Gedeelde voorbereiding voor de oriëntatiefasen",
+      "named": true
+    },
+    {
+      "id": "N0670",
+      "kind": "result",
+      "layer": 16,
+      "label": "Kosten van de eerder beoordeelde vervolgconstructie",
+      "named": true
+    },
+    {
+      "id": "N0671",
+      "kind": "result",
+      "layer": 16,
+      "label": "Producentkandidaat met de eerste plaatsingsatlas",
+      "named": true
+    },
+    {
+      "id": "N0672",
+      "kind": "result",
+      "layer": 16,
+      "label": "Plaatsingsatlas met de eerder beoordeelde vervolgconstructie",
+      "named": true
+    },
+    {
+      "id": "N0673",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Twee standen met gelijke posities en verschillende oriëntaties",
+      "named": true
+    },
+    {
+      "id": "N0674",
+      "kind": "statement",
+      "layer": 16,
+      "label": "Driecycli in de alternerende groep",
+      "named": true
+    },
+    {
+      "id": "N0675",
+      "kind": "statement",
+      "layer": 16,
+      "label": "Lokale correcties met commutatoren",
+      "named": true
+    },
+    {
+      "id": "N0676",
+      "kind": "statement",
+      "layer": 16,
+      "label": "Korte woorden in permutatiegroepen",
+      "named": true
+    },
+    {
+      "id": "N0677",
+      "kind": "opportunity",
+      "layer": 16,
+      "label": "Onderzoeksvraag over een gedeelde opstelling",
+      "named": true
+    },
+    {
+      "id": "N0678",
+      "kind": "opportunity",
+      "layer": 16,
+      "label": "Onderzoeksvraag over lokale oriëntatiecorrecties",
+      "named": true
+    },
+    {
+      "id": "N0679",
+      "kind": "result",
+      "layer": 16,
+      "label": "Een gedeelde opstelling voor de plaatsingsfase",
+      "named": true
+    },
+    {
+      "id": "N0680",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Plaatsingsproef met 54 factoren",
+      "named": true
+    },
+    {
+      "id": "N0681",
+      "kind": "statement",
+      "layer": 16,
+      "label": "Gemiddelde kosten van één gezamenlijke keuze",
+      "named": true
+    },
+    {
+      "id": "N0682",
+      "kind": "dataset",
+      "layer": 16,
+      "label": "Catalogus van fysieke correcties op K4",
+      "named": true
+    },
+    {
+      "id": "N0683",
+      "kind": "result",
+      "layer": 16,
+      "label": "Oriëntatiecorrectie in K4-kwartetten",
+      "named": true
+    },
+    {
+      "id": "N0684",
+      "kind": "dataset",
+      "layer": 16,
+      "label": "Catalogus van lokale hoekcorrecties",
+      "named": true
+    },
+    {
+      "id": "N0685",
+      "kind": "result",
+      "layer": 16,
+      "label": "Herstel van hoekdrietallen met een hulphoek",
+      "named": true
+    },
+    {
+      "id": "N0686",
+      "kind": "result",
+      "layer": 16,
+      "label": "Kosten van de hoekfase na gezamenlijke voorbereiding",
+      "named": true
+    },
+    {
+      "id": "N0687",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Twee proeven met uitsluitend hoekcorrecties",
+      "named": true
+    },
+    {
+      "id": "N0688",
+      "kind": "result",
+      "layer": 16,
+      "label": "Zichtbare producentkandidaat van 6.654 QTM",
+      "named": true
+    },
+    {
+      "id": "N0689",
+      "kind": "result",
+      "layer": 16,
+      "label": "Alternatieve kostenrekening voor de hoekfase",
+      "named": true
+    },
+    {
+      "id": "N0690",
+      "kind": "unresolved",
+      "layer": 16,
+      "label": "Onafhankelijke beoordeling van de constructie",
+      "named": true
+    },
+    {
+      "id": "N0691",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Eerste volledige voorbeeldroute op stand A",
+      "named": true
+    },
+    {
+      "id": "N0692",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Eerste volledige voorbeeldroute op stand B",
+      "named": true
+    },
+    {
+      "id": "N0693",
+      "kind": "counterexample",
+      "layer": 16,
+      "label": "Zichtbaar opgelost met resterende verborgen oriëntaties",
+      "named": true
+    },
+    {
+      "id": "N0694",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Controle met vervanging van de laatste hoekfase",
+      "named": true
+    },
+    {
+      "id": "N0695",
+      "kind": "result",
+      "layer": 16,
+      "label": "Reikwijdte van routekosten en universele kosten",
+      "named": true
+    },
+    {
+      "id": "N0696",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Verkorte voorbeeldroute op stand A",
+      "named": true
+    },
+    {
+      "id": "N0697",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Verkorte voorbeeldroute op stand B",
+      "named": true
+    },
+    {
+      "id": "N0698",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Verbeterde voorbeeldroute van 4.891 QTM",
+      "named": true
+    },
+    {
+      "id": "N0699",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Verbeterde voorbeeldroute van 5.045 QTM",
+      "named": true
+    },
+    {
+      "id": "N0700",
+      "kind": "result",
+      "layer": 16,
+      "label": "Zichtbare producentkandidaat van 6.613 QTM",
+      "named": true
+    },
+    {
+      "id": "N0701",
+      "kind": "result",
+      "layer": 16,
+      "label": "Kostenrekening zonder gedeelde oriëntatievoorbereiding",
+      "named": true
+    },
+    {
+      "id": "N0702",
+      "kind": "result",
+      "layer": 16,
+      "label": "Aangescherpte kosten van de plaatsingsfase",
+      "named": true
+    },
+    {
+      "id": "N0703",
+      "kind": "result",
+      "layer": 16,
+      "label": "Selectie van drietallen op K3",
+      "named": true
+    },
+    {
+      "id": "N0704",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Vier vaste controleproeven voor de hoekfase",
+      "named": true
+    },
+    {
+      "id": "N0705",
+      "kind": "result",
+      "layer": 16,
+      "label": "Zichtbare producentkandidaat van 5.979 QTM",
+      "named": true
+    },
+    {
+      "id": "N0706",
+      "kind": "result",
+      "layer": 16,
+      "label": "Vervolgconstructie zonder oriëntatievoorbereiding",
+      "named": true
+    },
+    {
+      "id": "N0707",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Voorbeeldroute van 4.707 QTM op stand A",
+      "named": true
+    },
+    {
+      "id": "N0708",
+      "kind": "experiment",
+      "layer": 16,
+      "label": "Voorbeeldroute van 4.863 QTM op stand B",
       "named": true
     }
   ],
@@ -11966,6 +12276,441 @@
       ],
       "conclusions": [
         "N0665"
+      ]
+    },
+    {
+      "id": "H0613",
+      "kind": "association",
+      "layer": 16,
+      "premises": [
+        "N0209",
+        "N0107"
+      ],
+      "conclusions": [
+        "N0666"
+      ]
+    },
+    {
+      "id": "H0614",
+      "kind": "dependency",
+      "layer": 16,
+      "premises": [
+        "N0666",
+        "N0674"
+      ],
+      "conclusions": [
+        "N0667"
+      ]
+    },
+    {
+      "id": "H0615",
+      "kind": "dependency",
+      "layer": 16,
+      "premises": [
+        "N0667",
+        "N0668",
+        "N0669"
+      ],
+      "conclusions": [
+        "N0671"
+      ]
+    },
+    {
+      "id": "H0616",
+      "kind": "dependency",
+      "layer": 16,
+      "premises": [
+        "N0667",
+        "N0668",
+        "N0670"
+      ],
+      "conclusions": [
+        "N0672"
+      ]
+    },
+    {
+      "id": "H0617",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0673"
+      ],
+      "conclusions": [
+        "N0668"
+      ]
+    },
+    {
+      "id": "H0618",
+      "kind": "hypothesis",
+      "layer": 16,
+      "premises": [
+        "N0674",
+        "N0599",
+        "N0417",
+        "N0666"
+      ],
+      "conclusions": [
+        "N0677"
+      ]
+    },
+    {
+      "id": "H0619",
+      "kind": "hypothesis",
+      "layer": 16,
+      "premises": [
+        "N0675",
+        "N0676",
+        "N0264",
+        "N0215",
+        "N0666",
+        "N0668"
+      ],
+      "conclusions": [
+        "N0678"
+      ]
+    },
+    {
+      "id": "H0620",
+      "kind": "dependency",
+      "layer": 16,
+      "premises": [
+        "N0677",
+        "N0681",
+        "N0667",
+        "N0674"
+      ],
+      "conclusions": [
+        "N0679"
+      ]
+    },
+    {
+      "id": "H0621",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0679",
+        "N0673"
+      ],
+      "conclusions": [
+        "N0680"
+      ]
+    },
+    {
+      "id": "H0622",
+      "kind": "association",
+      "layer": 16,
+      "premises": [
+        "N0678",
+        "N0666",
+        "N0676"
+      ],
+      "conclusions": [
+        "N0682"
+      ]
+    },
+    {
+      "id": "H0623",
+      "kind": "dependency",
+      "layer": 16,
+      "premises": [
+        "N0682",
+        "N0668",
+        "N0669"
+      ],
+      "conclusions": [
+        "N0683"
+      ]
+    },
+    {
+      "id": "H0624",
+      "kind": "association",
+      "layer": 16,
+      "premises": [
+        "N0678",
+        "N0666",
+        "N0675"
+      ],
+      "conclusions": [
+        "N0684"
+      ]
+    },
+    {
+      "id": "H0625",
+      "kind": "dependency",
+      "layer": 16,
+      "premises": [
+        "N0684",
+        "N0668"
+      ],
+      "conclusions": [
+        "N0685"
+      ]
+    },
+    {
+      "id": "H0626",
+      "kind": "dependency",
+      "layer": 16,
+      "premises": [
+        "N0685",
+        "N0669",
+        "N0681"
+      ],
+      "conclusions": [
+        "N0686"
+      ]
+    },
+    {
+      "id": "H0627",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0673",
+        "N0686"
+      ],
+      "conclusions": [
+        "N0687"
+      ]
+    },
+    {
+      "id": "H0628",
+      "kind": "dependency",
+      "layer": 16,
+      "premises": [
+        "N0679",
+        "N0668",
+        "N0669",
+        "N0683",
+        "N0686",
+        "N0681"
+      ],
+      "conclusions": [
+        "N0688",
+        "N0689"
+      ]
+    },
+    {
+      "id": "H0629",
+      "kind": "unresolved",
+      "layer": 16,
+      "premises": [
+        "N0688",
+        "N0689",
+        "N0680",
+        "N0687"
+      ],
+      "conclusions": [
+        "N0690"
+      ]
+    },
+    {
+      "id": "H0630",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0673",
+        "N0667",
+        "N0683",
+        "N0687"
+      ],
+      "conclusions": [
+        "N0691"
+      ]
+    },
+    {
+      "id": "H0631",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0673",
+        "N0667",
+        "N0683",
+        "N0687"
+      ],
+      "conclusions": [
+        "N0692"
+      ]
+    },
+    {
+      "id": "H0632",
+      "kind": "falsifier",
+      "layer": 16,
+      "premises": [
+        "N0691",
+        "N0692"
+      ],
+      "conclusions": [
+        "N0693"
+      ]
+    },
+    {
+      "id": "H0633",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0691",
+        "N0692",
+        "N0694"
+      ],
+      "conclusions": [
+        "N0695"
+      ]
+    },
+    {
+      "id": "H0634",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0691",
+        "N0693"
+      ],
+      "conclusions": [
+        "N0696"
+      ]
+    },
+    {
+      "id": "H0635",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0692",
+        "N0693"
+      ],
+      "conclusions": [
+        "N0697"
+      ]
+    },
+    {
+      "id": "H0636",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0696"
+      ],
+      "conclusions": [
+        "N0698"
+      ]
+    },
+    {
+      "id": "H0637",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0697"
+      ],
+      "conclusions": [
+        "N0699"
+      ]
+    },
+    {
+      "id": "H0638",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0688",
+        "N0683",
+        "N0685",
+        "N0681"
+      ],
+      "conclusions": [
+        "N0700"
+      ]
+    },
+    {
+      "id": "H0639",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0679",
+        "N0683",
+        "N0685"
+      ],
+      "conclusions": [
+        "N0701"
+      ]
+    },
+    {
+      "id": "H0640",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0679"
+      ],
+      "conclusions": [
+        "N0702"
+      ]
+    },
+    {
+      "id": "H0641",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0681"
+      ],
+      "conclusions": [
+        "N0703"
+      ]
+    },
+    {
+      "id": "H0642",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0685"
+      ],
+      "conclusions": [
+        "N0704"
+      ]
+    },
+    {
+      "id": "H0643",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0700",
+        "N0702",
+        "N0703"
+      ],
+      "conclusions": [
+        "N0705"
+      ]
+    },
+    {
+      "id": "H0644",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0701",
+        "N0702",
+        "N0703"
+      ],
+      "conclusions": [
+        "N0706"
+      ]
+    },
+    {
+      "id": "H0645",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0698",
+        "N0703",
+        "N0704"
+      ],
+      "conclusions": [
+        "N0707"
+      ]
+    },
+    {
+      "id": "H0646",
+      "kind": "test",
+      "layer": 16,
+      "premises": [
+        "N0699",
+        "N0703",
+        "N0704"
+      ],
+      "conclusions": [
+        "N0708"
       ]
     }
   ],
