@@ -2770,6 +2770,15 @@
       "title": "Drie FRM-06-kostenrekeningen en zes zichtbare voorbeeldroutes geverifieerd",
       "summary": "Voor de zichtbare doelen Color en Labels op de vaste, fysiek bereikbare 3⁵-puzzel zijn drie constructieve kostenrekeningen nagerekend op achtereenvolgens 6.654, 6.613 en 5.979 betaalde primitieve kwartslagen (QTM). Op dezelfde twee teststanden bereiken de bijbehorende voorbeeldroutes beide doelen voor het eerst na respectievelijk 4.983 en 5.165, 4.891 en 5.045, en 4.707 en 4.863 QTM. Alle zes routes zijn voorwaarts en achterwaarts gecontroleerd op 2.430 markers. De universele kostenrekeningen hebben producentstatus. De onafhankelijke beoordeling staat open. De graafprojectie bevat 43 nieuwe knopen en 34 nieuwe hyperrelaties.",
       "status": "result"
+    },
+    {
+      "id": "frm-06-independent-review-requested",
+      "date": "2026-12-07T15:58:43Z",
+      "track": "joint",
+      "wave": "FRM-06",
+      "title": "Onafhankelijke beoordeling van drie FRM-06-kostenrekeningen aangevraagd",
+      "summary": "De drie constructieve producentkandidaten van 6.654, 6.613 en 5.979 QTM voor de zichtbare doelen Color en Labels op de vaste, fysiek bereikbare 3⁵-puzzel zijn afzonderlijk voor onafhankelijke beoordeling ingediend. De beoordeling betreft de universele dekking van de kostenrekeningen, faseovergangen, betaalde gedeelde prefix, afronding en de afzonderlijke fysieke voorbeeldroutes. Er is nog geen onafhankelijk oordeel; geen nieuwe bovengrens, volledige oplossingsclaim of primitieve optimaliteit.",
+      "status": "active"
     }
   ]
 }
