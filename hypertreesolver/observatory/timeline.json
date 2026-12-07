@@ -2779,6 +2779,15 @@
       "title": "Onafhankelijke beoordeling van drie FRM-06-kostenrekeningen aangevraagd",
       "summary": "De drie constructieve producentkandidaten van 6.654, 6.613 en 5.979 QTM voor de zichtbare doelen Color en Labels op de vaste, fysiek bereikbare 3⁵-puzzel zijn afzonderlijk voor onafhankelijke beoordeling ingediend. De beoordeling betreft de universele dekking van de kostenrekeningen, faseovergangen, betaalde gedeelde prefix, afronding en de afzonderlijke fysieke voorbeeldroutes. Er is nog geen onafhankelijk oordeel; geen nieuwe bovengrens, volledige oplossingsclaim of primitieve optimaliteit.",
       "status": "active"
+    },
+    {
+      "id": "frm-06-independent-first-review-rounding-objection",
+      "date": "2026-12-07T19:34:19Z",
+      "track": "joint",
+      "wave": "FRM-06",
+      "title": "Eerste onafhankelijke beoordeling van de FRM-06-kostenrekeningen",
+      "summary": "De eerste onafhankelijke beoordeling van de producentkandidaten 6.654, 6.613 en 5.979 QTM meldt een bezwaar tegen afronding en laat universele dekking en onafhankelijke fysieke replay open. De breuksommen zijn opnieuw gecontroleerd. Voor een geheel aantal betaalde kwartslagen is naar beneden afronden van een geldige rationale bovengrens wiskundig correct; de geldigheid van die bovengrens voor iedere bereikbare stand moet nog worden aangetoond. Het bezwaar is daarom geen zelfstandig bewijs van een fout in de constructie. Geen nieuwe geaccepteerde bovengrens; de onafhankelijke referentie van 15.865 QTM voor Color en Labels op de vaste fysiek bereikbare 3⁵-puzzel blijft gelden. De voorbeeldroutes behouden producentstatus.",
+      "status": "active"
     }
   ]
 }
