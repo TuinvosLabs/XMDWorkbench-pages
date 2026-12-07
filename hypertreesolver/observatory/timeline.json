@@ -2752,6 +2752,15 @@
       "title": "Exacte conjugatieverkorting: collectieve cross-shell-route 118 QTM",
       "summary": "Op dezelfde ontworpen vaste 3^5-bron als FRM-03 verkort een begrensde conjugatie-equivalente woordherschrijving de collectieve route van 160 naar 118 betaalde primitieve QTM (26,25%; afzonderlijke constructies 208 QTM). Op de vijf vaste testgevallen zijn de oorspronkelijke en nieuwe kosten respectievelijk 160/118, 68/62, 92/56, 48/48 en 72/72. De gewone woordherschrijving met dezelfde venstergrenzen geeft op deze vijf gevallen geen verbetering. De letterlijke constructies en 36 strikte herschrijvingen behouden de volledige fysieke operator op 2.430 signed markers; eerste Color, Labels en Full vallen op de nieuwe eindcursor. Alle 27 exponentcombinaties van de drie vaste disjuncte effecten van orde drie zijn gereproduceerd; hun beperkte constructieve bovengrens daalt van 184 naar 142 QTM. Producentresultaat; formele onafhankelijke review open. Geen universele bovengrenswijziging, primitieve optimaliteit of algemene solverbenchmark.",
       "status": "result"
+    },
+    {
+      "id": "frm-05-cs-mixed-sign-catalyst-recycling-producer",
+      "date": "2026-12-07T07:33:11Z",
+      "track": "solver",
+      "wave": "FRM-05-CS",
+      "title": "Hergebruik van katalysator bij gemengde tekens: deelgroepgrens 118 QTM",
+      "summary": "Voor dezelfde vaste 3^5-deelgroep van drie onafhankelijke effecten van orde drie verkort omkering van de volgorde van commuterende positieve en negatieve batches het betaalde zetwoord door letterlijke annulering. Alle 12 gemengde tekencombinaties besparen 24 primitieve QTM; de overige 15 blijven gelijk. De som over de 27 vaste standen daalt van 2.604 naar 2.316 QTM en het maximum van 142 naar 118 QTM. Volledige fysieke operator- en inversevergelijkingen zijn gereproduceerd voor alle 27 standen. De geteste herlabeling, commuting-reductie en tweestapscomposities geven volgens de producent geen extra winst boven de eenvoudige batchomkering. Alleen eindequivalentie; tussenliggende checkpoints moeten opnieuw worden opgebouwd. Producentresultaat, onafhankelijke review open; geen universele bovengrenswijziging, primitieve optimaliteit of algemene solverbenchmark.",
+      "status": "result"
     }
   ]
 }
