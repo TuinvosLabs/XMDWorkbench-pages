@@ -2797,6 +2797,15 @@
       "title": "Wiskundige onderbouwing van gehele QTM-kostengrenzen",
       "summary": "De producent heeft het afrondingsbezwaar beantwoord met een expliciet argument voor gehele routekosten bij een gemeenschappelijke, uitvoerbare keuzeruimte per vaste beginstand. De exacte kostenrekeningen voor 6.654, 6.613 en 5.979 QTM zijn opnieuw gecontroleerd. De afronding naar beneden is onder deze premisse geldig. De onafhankelijke beoordeling van de gezamenlijke fysieke dekking en de voorbeeldroutes blijft open; herbeoordeling van het afrondingsbezwaar is gevraagd. Geen nieuwe universele grens of primitieve optimaliteitsclaim. De onafhankelijk geaccepteerde referentie van 15.865 QTM voor Color en Labels op de vaste fysiek bereikbare 3⁵-puzzel blijft ongewijzigd.",
       "status": "active"
+    },
+    {
+      "id": "frm-06-k4-rank-envelope-producer-checkpoint",
+      "date": "2026-12-09T07:11:18Z",
+      "track": "solver",
+      "wave": "FRM-06",
+      "title": "FRM-06: nieuwe voorwaardelijke K4-kostenrekening",
+      "summary": "De producent rapporteert een verfijnde K4-kostenrekening op basis van symmetrie van de bestaande constructie voor Color en Labels op de vaste, fysiek bereikbare 3⁵-puzzel. De voorwaardelijke rationale bovengrens daalt met circa 0,379 QTM; de gehele kandidaatgrens wordt 5.978 in plaats van 5.979 betaalde primitieve kwartslagen. De breukrekening is nagerekend op basis van de gerapporteerde getallen. De nieuwe volledige tabelcontrole en het bijbehorende reproduceerbare bewijsbestand zijn nog niet onafhankelijk geverifieerd. De fysieke dekking, uitvoerbaarheid en onafhankelijke replay blijven open. Geen gemeten routeverbetering, nieuwe geaccepteerde universele grens of primitieve optimaliteitsclaim. De onafhankelijk geaccepteerde referentie van 15.865 QTM blijft ongewijzigd.",
+      "status": "active"
     }
   ]
 }
