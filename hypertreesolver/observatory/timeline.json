@@ -2815,6 +2815,15 @@
       "title": "FRM-06: gekoppelde paarrekening, geen nieuwe gehele grens",
       "summary": "De producent rapporteert een verfijning van de K4-kostenrekening voor Color en Labels op de vaste, fysiek bereikbare 3⁵-puzzel met gekoppelde paarfactoren. De gerapporteerde controle wijst erop dat de afzonderlijke marginale verdelingen niet als onafhankelijk mogen worden vermenigvuldigd: de gezamenlijke verdeling is nodig. De breukrekening van de gerapporteerde verfijning is nagerekend; de rationale bovengrens daalt slechts met 27/1.073.741.824 QTM en de voorwaardelijke gehele kandidaat blijft 5.978 betaalde primitieve kwartslagen. De aanvullende gerapporteerde ondergrens heeft uitsluitend betrekking op deze beperkte kostenrekenmethode, niet op de puzzel of een routeoptimum. De nieuwe volledige tabelcontrole en het bijbehorende reproduceerbare bewijsbestand zijn nog niet onafhankelijk geverifieerd. Geen nieuwe fysieke replay, geaccepteerde universele grens of primitieve optimaliteitsclaim. De onafhankelijk geaccepteerde referentie van 15.865 QTM blijft ongewijzigd.",
       "status": "active"
+    },
+    {
+      "id": "frm-06-k4-bounded-window-rewrite-producer-checkpoint",
+      "date": "2026-12-11T07:44:42Z",
+      "track": "solver",
+      "wave": "FRM-06",
+      "title": "FRM-06: lokale K4-woordverkorting op twee ontwikkelstanden",
+      "summary": "De producent rapporteert nieuwe concrete routeverkortingen voor Color en Labels op twee bekende ontwikkelstanden van de vaste, fysiek bereikbare 3⁵-puzzel. De K4-fase daalt van 1.504 naar 1.480 en van 1.562 naar 1.514 betaalde primitieve kwartslagen (QTM); de volledige voorbeeldroutes dalen daarmee van 4.707 naar 4.683 en van 4.863 naar 4.815 QTM. De eerdere routekosten zijn bronvast gecontroleerd en de gerapporteerde besparingen van 24 en 48 QTM zijn rekenkundig consistent. De producent meldt gelijkblijvende volledige K4-actie, behoud van vier fasecheckpoints, eerste gezamenlijk zichtbaar doelbereik op de laatste zet en inverse terugkeer. De nieuwe uitvoerbestanden en replay zijn niet onafhankelijk geverifieerd; de cijfers hebben producentstatus. Geen nieuwe universele grens, Full/Oriented-resultaat, generalisatie of primitieve optimaliteitsclaim. De voorwaardelijke kandidaat van 5.978 QTM en de onafhankelijk geaccepteerde referentie van 15.865 QTM blijven ongewijzigd.",
+      "status": "active"
     }
   ]
 }
