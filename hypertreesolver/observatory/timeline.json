@@ -2824,6 +2824,15 @@
       "title": "FRM-06: lokale K4-woordverkorting op twee ontwikkelstanden",
       "summary": "De producent rapporteert nieuwe concrete routeverkortingen voor Color en Labels op twee bekende ontwikkelstanden van de vaste, fysiek bereikbare 3⁵-puzzel. De K4-fase daalt van 1.504 naar 1.480 en van 1.562 naar 1.514 betaalde primitieve kwartslagen (QTM); de volledige voorbeeldroutes dalen daarmee van 4.707 naar 4.683 en van 4.863 naar 4.815 QTM. De eerdere routekosten zijn bronvast gecontroleerd en de gerapporteerde besparingen van 24 en 48 QTM zijn rekenkundig consistent. De producent meldt gelijkblijvende volledige K4-actie, behoud van vier fasecheckpoints, eerste gezamenlijk zichtbaar doelbereik op de laatste zet en inverse terugkeer. De nieuwe uitvoerbestanden en replay zijn niet onafhankelijk geverifieerd; de cijfers hebben producentstatus. Geen nieuwe universele grens, Full/Oriented-resultaat, generalisatie of primitieve optimaliteitsclaim. De voorwaardelijke kandidaat van 5.978 QTM en de onafhankelijk geaccepteerde referentie van 15.865 QTM blijven ongewijzigd.",
       "status": "active"
+    },
+    {
+      "id": "frm-06-phase-window-tiling-k2-parity-producer-checkpoint",
+      "date": "2026-12-12T07:18:22Z",
+      "track": "solver",
+      "wave": "FRM-06",
+      "title": "FRM-06: niet-overlappende woordverkorting en zetpariteit",
+      "summary": "De producent rapporteert een nieuwe lokale woordverkorting op dezelfde twee bekende ontwikkelstanden van de vaste, fysiek bereikbare 3⁵-puzzel voor Color en Labels. De voorbeeldroutes dalen van 4.683 naar 4.679 en van 4.815 naar 4.811 betaalde primitieve kwartslagen (QTM). Beide besparingen komen uit dezelfde gedeelde plaatsingsfase (1.921 naar 1.917 QTM), niet uit twee onafhankelijke verbeteringen. De fasetotalen en besparingen zijn rekenkundig consistent. Een pariteitsargument op de posities met twee niet-nulcoördinaten beperkt de zoekruimte voor exact equivalente woorden in deze generatorfamilie. Dynamische programmering selecteert niet-overlappende lokale vervangingen met minimale totale lengte binnen het gekozen vensteraanbod van een vast woord. Dit impliceert geen globale primitieve optimaliteit. De producent meldt behoud van fase-eindpunten, volledige operatoractie, inverse terugkeer en eerste gezamenlijk zichtbaar doelbereik op de laatste zet. De nieuwe uitvoerbestanden en fysieke replay zijn niet onafhankelijk geverifieerd; de cijfers behouden producentstatus. Geen nieuwe universele grens, Full/Oriented-resultaat of generalisatie. De voorwaardelijke kandidaat van 5.978 QTM en de onafhankelijk geaccepteerde referentie van 15.865 QTM blijven ongewijzigd.",
+      "status": "active"
     }
   ]
 }
