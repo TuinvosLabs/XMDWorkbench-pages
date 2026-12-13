@@ -1,9 +1,9 @@
 {
   "schema": "observatory-publication/1",
   "version": "1.0",
-  "lastEvent": "2026-12-12T07:18:22Z",
+  "lastEvent": "2026-12-13T07:49:55Z",
   "graphVersion": "v17",
-  "timelineCount": 221,
+  "timelineCount": 222,
   "graphCounts": {
     "id": "v17",
     "layer": 16,

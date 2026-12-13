@@ -2833,6 +2833,15 @@
       "title": "FRM-06: niet-overlappende woordverkorting en zetpariteit",
       "summary": "De producent rapporteert een nieuwe lokale woordverkorting op dezelfde twee bekende ontwikkelstanden van de vaste, fysiek bereikbare 3⁵-puzzel voor Color en Labels. De voorbeeldroutes dalen van 4.683 naar 4.679 en van 4.815 naar 4.811 betaalde primitieve kwartslagen (QTM). Beide besparingen komen uit dezelfde gedeelde plaatsingsfase (1.921 naar 1.917 QTM), niet uit twee onafhankelijke verbeteringen. De fasetotalen en besparingen zijn rekenkundig consistent. Een pariteitsargument op de posities met twee niet-nulcoördinaten beperkt de zoekruimte voor exact equivalente woorden in deze generatorfamilie. Dynamische programmering selecteert niet-overlappende lokale vervangingen met minimale totale lengte binnen het gekozen vensteraanbod van een vast woord. Dit impliceert geen globale primitieve optimaliteit. De producent meldt behoud van fase-eindpunten, volledige operatoractie, inverse terugkeer en eerste gezamenlijk zichtbaar doelbereik op de laatste zet. De nieuwe uitvoerbestanden en fysieke replay zijn niet onafhankelijk geverifieerd; de cijfers behouden producentstatus. Geen nieuwe universele grens, Full/Oriented-resultaat of generalisatie. De voorwaardelijke kandidaat van 5.978 QTM en de onafhankelijk geaccepteerde referentie van 15.865 QTM blijven ongewijzigd.",
       "status": "active"
+    },
+    {
+      "id": "frm-06-collective-catalytic-sandwich-producer-checkpoint",
+      "date": "2026-12-13T07:49:55Z",
+      "track": "solver",
+      "wave": "FRM-06",
+      "title": "FRM-06: collectieve annulering van geconjugeerde woorddelen",
+      "summary": "De producent rapporteert een nieuwe lokale woordverkorting op dezelfde twee bekende ontwikkelstanden van de vaste, fysiek bereikbare 3⁵-puzzel voor Color en Labels. De voorbeeldroutes dalen van 4.679 naar 4.677 en van 4.811 naar 4.809 betaalde primitieve kwartslagen (QTM). Beide besparingen komen uit één gedeelde plaatsingsfase (1.917 naar 1.915 QTM); de andere fasen blijven gelijk. De fasetotalen en besparingen zijn rekenkundig consistent. Collectieve annulering is mogelijk wanneer de volledige actie van het middelste woord commuteert met de omringende inverse woorddelen, ook als afzonderlijke zetten niet commuteren. Dit levert een ruimere lokale equivalentievoorwaarde op dan zet-voor-zet commutatie. De producent rapporteert behoud van volledige operatoractie, fase-eindpunten, inverse terugkeer en eerste gezamenlijk zichtbaar doelbereik op de laatste zet. De nieuwe uitvoerbestanden en fysieke replay zijn niet onafhankelijk geverifieerd; de cijfers behouden producentstatus. Geen nieuwe universele grens, Full/Oriented-resultaat of globale primitieve optimaliteit. De voorwaardelijke kandidaat van 5.978 QTM en de onafhankelijk geaccepteerde referentie van 15.865 QTM blijven ongewijzigd.",
+      "status": "active"
     }
   ]
 }
