@@ -2851,6 +2851,15 @@
       "title": "FRM-06: getransporteerde annulering en begrensde negatieve proef",
       "summary": "De algebraïsche voorwaarde voor het verwijderen van twee omringende woorddelen is uitgebreid: voor volledige operatoren a, b en c van opeenvolgende woorddelen blijft de totale actie gelijk aan b dan en slechts dan als c = b a⁻¹ b⁻¹. De inverse omhulling uit de vorige proef is een speciaal geval. Deze identiteit volgt rechtstreeks uit groepsalgebra. De producent meldt een afgeronde begrensde proef op dezelfde twee bekende ontwikkelstanden van de vaste, fysiek bereikbare 3⁵-puzzel voor Color en Labels. Van 3.461.040 onderzochte combinaties op zeven unieke fasewoorden voldeden 957 aan het projectiefilter; volgens de producent voldeed geen daarvan aan de volledige operatorvergelijking. De gedeelde plaatsingsfase is eenmaal geteld; de gerapporteerde deeltotalen sluiten rekenkundig aan. De nieuwe lokale receipt en fysieke replay zijn niet onafhankelijk geverifieerd. De voorbeeldroutes blijven 4.677 en 4.809 betaalde primitieve kwartslagen (QTM); de voorwaardelijke kandidaat van 5.978 QTM en de onafhankelijk geaccepteerde referentie van 15.865 QTM veranderen niet. Dit is een begrensd negatief producentresultaat voor de onderzochte woordvormen, geen bewijs van globale primitieve optimaliteit, universele grens of Full/Oriented-resultaat.",
       "status": "active"
+    },
+    {
+      "id": "frm-06-k3-dependency-safe-macro-scheduling-producer-checkpoint",
+      "date": "2026-12-15T07:56:42Z",
+      "track": "solver",
+      "wave": "FRM-06",
+      "title": "FRM-06: afhankelijkheidsveilige herschikking van K3-macro's",
+      "summary": "De producent rapporteert een nieuwe structurele woordverkorting op dezelfde twee bekende ontwikkelstanden van de vaste, fysiek bereikbare 3⁵-puzzel voor Color en Labels. Een gerichte acyclische graaf bewaart de oorspronkelijke volgorde van alle niet-commuterende macroparen. Iedere topologische ordening behoudt daardoor de volledige operatoractie: aangrenzende, onvergelijkbare macro's kunnen worden verwisseld omdat hun operatoren commuteren. Dit is een voldoende equivalentievoorwaarde, geen volledige karakterisering van equivalente woorden. De producent meldt voor de K3-fase een daling van 792 naar 782 en van 862 naar 854 betaalde primitieve kwartslagen (QTM); de volledige voorbeeldroutes dalen daarmee van 4.677 naar 4.667 en van 4.809 naar 4.801 QTM. De besparingen van 10 en 8 QTM zijn rekenkundig consistent. De producent rapporteert gelijkblijvende volledige operatoractie, behoud van fase-eindpunten, inverse terugkeer en eerste gezamenlijk zichtbaar doelbereik op de laatste zet. De nieuwe lokale receipt is niet in de bronrepository aangetroffen; de fysieke replay is niet onafhankelijk geverifieerd. De routecijfers zijn daarom uitsluitend een producentmelding, geen onafhankelijk geverifieerde meting. Geen nieuwe universele grens, Full/Oriented-resultaat, generalisatie naar nieuwe standen of globale primitieve optimaliteit. De voorwaardelijke kandidaat van 5.978 QTM en de onafhankelijk geaccepteerde referentie van 15.865 QTM blijven ongewijzigd.",
+      "status": "active"
     }
   ]
 }
