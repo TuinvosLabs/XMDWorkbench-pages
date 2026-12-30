@@ -3103,6 +3103,24 @@
       "title": "Compactere gezamenlijke dekking van vaste profielregels",
       "summary": "Voor de poging om de algemene multipliciteit bij 31 QTM van 36 naar 82 te verhogen, rapporteert de producent 3.216 profielvertegenwoordigers en 58.694 banen onder gezamenlijke symmetrie inclusief volgordewisseling. Een afzonderlijke directe computationele controle dekt alle 10.342.656 geordende profielparen met 1.745 van de 2.277 oorspronkelijke regels; de getuigenverzameling daalt van 186.714 naar 143.090. De vastgepinde controle-uitvoer ondersteunt een ondergrens van 1.736 regels via een pakking. De producent rapporteert daarnaast een exacte ondergrens van 1.745 via een gehele splitsingscontrole op een deelmatrix; script en afleiding zijn geregistreerd, de bewijsboom is niet onafhankelijk gereconstrueerd. De optimaliteit geldt uitsluitend voor de vaste familie van rechthoeken, niet voor fysieke QTM of alternatieve constructies. De volledige formele dekking en de algemene garantie van 82 blijven open.",
       "status": "active"
+    },
+    {
+      "id": "joint-first-turn-and-two-piece-scope-example",
+      "date": "2026-12-30T11:00:55Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gezamenlijke eerste draai en drie exacte voorbeeldprijzen",
+      "summary": "De producent leidt voor drie volledige laagwerkingen met uniforme lokale doelen af dat zonder een gemeenschappelijke eerste actieve vlakdraai op kortste pool- en oorsprongsporen minstens twee fysieke QTM boven de som van de drie lokale minima nodig zijn. Paargewijze overeenstemming volstaat niet: de vastgepinde controle vindt in 5D 46.008 van 7.077.888 geordende omkerende drietallen waarbij alle paren slagen maar de gezamenlijke keuze ontbreekt. Voor één concreet licht K1-profiel (4,0,0,0,0) en twee specifieke volledig gemarkeerde K2-stukken rapporteert de producent drie afzonderlijke minima: 4 QTM bij vrije kern, 7 QTM bij de voorgeschreven kern en 11 QTM bij dezelfde kern plus alle hoekdoelen. De afleiding en fysieke voorbeeldwoorden zijn geregistreerd; de nieuwe Lean-bewijzen en numerieke instanties wachten op controle. Geen algemene tweestukkenstelling, nieuwe universele grens of diameterclaim.",
+      "status": "active"
+    },
+    {
+      "id": "profile-cover-actual-pivot-prices-1421",
+      "date": "2026-12-30T11:37:07Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Ruimere profieldekking met alleen gebruikte tussenkaderprijzen",
+      "summary": "Door uitsluitend de werkelijk gebruikte tussenkaderprijzen te eisen en één gezamenlijke coördinatenwisseling per rij te behouden, rapporteert de producent volledige computationele dekking van dezelfde 10.342.656 geordende profielparen met 1.421 in plaats van 1.745 regels. De geregistreerde getuigen dalen van 143.090 naar 116.522 toepassingen, met 28.266 verschillende combinaties van constructiebasis en correctiepad. Een tweede vastgepinde controle bevestigt dekking van alle 58.694 symmetriebanen en onmisbaarheid van iedere regel binnen deze selectie. Dit is geen bewijs van een globaal minimum voor de ruimere constructie; het eerdere minimum betrof de strengere vaste familie. De besparing betreft bewijsgegevens, niet fysieke QTM. Drie nieuwe Lean-modules wachten op controle; de algemene garantie van 82 kernwerkingen bij 31 QTM blijft open.",
+      "status": "active"
     }
   ]
 }
