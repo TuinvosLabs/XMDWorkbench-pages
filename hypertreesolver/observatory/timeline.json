@@ -3166,6 +3166,15 @@
       "title": "Scherp verschil tussen afzonderlijke en gezamenlijke kosten",
       "summary": "Voor vijf willekeurige volledig georiënteerde relatieve K1-paren in de vaste vijf-dimensionale puzzel, vrije kern en een vast totaal aantal middenzetten M leidt de producent af dat het fysieke minimum N tussen L en L+8 QTM ligt, waarbij L de minimumprijs van drie afzonderlijke exacte-padvoorwaarden per as is, mits die vereenvoudigde toets haalbaar is. Bij M=0 geldt gelijkheid; bij M=10 bereikt een concreet voorbeeld het scherpe verschil 28 tegenover 20 QTM. Voor hetzelfde relatieve doel zijn 25 QTM bij vrije kern en 26 bij identieke kern afgeleid; de 28-QTM-getuige heeft eveneens identieke kern. De geregistreerde fysieke replay controleert alle 243 plaatsen, inclusief twee specifieke K2-doelen. De afleiding en computationele controle betreffen geen willekeurige extra K2-doelen, geen voorgeschreven afzonderlijke middentellers en geen algemene diameter. De drempel drie faalt in een zes-dimensionaal tegenvoorbeeld. Formele verificatie van de nieuwe bronnen blijft open.",
       "status": "active"
+    },
+    {
+      "id": "marked-block-order-and-body-axis-spread",
+      "date": "2026-12-30T14:36:51Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Volledige laagwerkingen en de prijs van spreiding",
+      "summary": "Voor vijf gelijke lichte relatieve K1-paardoelen in de vaste vijf-dimensionale puzzel definieert iedere volgorde van de vijf blokken een volledig relatief doel. Zes gekozen K2-markeringen onderscheiden alle 120 volgorden; minimaliteit van zes is niet aangetoond. Voor elk van deze specifieke doelen leidt de producent minima af van 25 QTM met vrije kern, 26 met identieke kern, 28 bij exact tien middenzetten en 30 bij exact tien middenzetten met minstens één middenzet op iedere lichaamsas. De laatste twee minima gelden ook met identieke kern. De geregistreerde afzonderlijke replay controleert 480 woorden op alle 2.430 getekende markeringen per woord, in totaal 1.166.400 vergelijkingen. De ondergrenzen gebruiken twee gewogen afstanden en pariteit; bij positieve middentellers op alle vijf lichaamsassen geldt N+M≥40. Lichaamsassen draaien mee en zijn niet hetzelfde als vaste wereldassen. De nieuwe Lean-bronnen zijn nog niet formeel gecontroleerd; geen willekeurige K2-opdracht, universele voorgeschreven kern of diameterclaim. De formeel bewezen zware grens en de garantie van 36 oneven kernwerkingen blijven ongewijzigd.",
+      "status": "active"
     }
   ]
 }
