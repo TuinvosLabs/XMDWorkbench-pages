@@ -2977,6 +2977,24 @@
       "title": "Minstens tien verschillende oneven kernwerkingen met exact 31 QTM",
       "summary": "Voor de vaste 3⁵-puzzel is binnen hetzelfde formele fysieke model bewezen dat voor ieder vijftal relatieve K1-paardoelen met elk lokaal minimum zes, iedere K2-startplaats en ieder gegenereerd volledig relatief doelkader van één K2-stuk minstens tien paarsgewijs verschillende kernwerkingen met oneven tekenpariteit bestaan. Voor elk van deze kernwerkingen afzonderlijk is de minimale fysieke woordlengte precies 31 QTM wanneer die kernwerking wordt vastgezet. De constructie gebruikt een gemeenschappelijke invoegcontext die de verschillende kernwerkingen behoudt, en een gezamenlijke overdracht naar iedere K2-startplaats. Het vrije-kernminimum van 30 QTM blijft geldig. De formele controle is geslaagd (88 modules, 683 stellingrapporten); onafhankelijke semantische beoordeling van het model blijft afzonderlijk. Tien is een bewezen ondergrens voor de multipliciteit, geen maximum of garantie voor een willekeurig vooraf gekozen oneven kern. Geen uitspraak over twee gemarkeerde K2-stukken, globale diameter of een nieuwe universele Color/Labels- of Full-bovengrens.",
       "status": "result"
+    },
+    {
+      "id": "free-core-twelve-odd-frames-exact-31-qtm",
+      "date": "2026-12-30T06:21:46Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Minstens twaalf verschillende oneven kernwerkingen met exact 31 QTM",
+      "summary": "Voor de vaste 3⁵-puzzel is binnen hetzelfde formele fysieke model de gegarandeerde multipliciteit verhoogd van tien naar minstens twaalf. Voor ieder vijftal relatieve K1-paardoelen met elk lokaal minimum zes, iedere K2-startplaats en ieder gegenereerd volledig relatief doelkader van één K2-stuk bestaan minstens twaalf paarsgewijs verschillende oneven kernwerkingen, elk met exacte minimale fysieke woordlengte 31 QTM bij vastzetten van die kernwerking. Het vrije-kernminimum blijft 30 QTM. Twee constructiefamilies met een gedeeld vervolg worden onderscheiden via hun kernwerking; de formele controle is geslaagd (102 modules, 740 stellingrapporten). Dit is een ondergrens voor de multipliciteit en geen garantie voor een willekeurig vooraf gekozen kern, een tweede gemarkeerd K2-stuk of een universele puzzeldiameter. Onafhankelijke semantische beoordeling van het model blijft afzonderlijk.",
+      "status": "result"
+    },
+    {
+      "id": "free-core-thirty-six-odd-frames-exact-31-qtm",
+      "date": "2026-12-30T06:50:07Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Minstens 36 verschillende oneven kernwerkingen met exact 31 QTM",
+      "summary": "Voor de vaste 3⁵-puzzel is de algemene garantie in Lean 4.37.1 bewezen: voor ieder vijftal relatieve K1-paardoelen met elk lokaal minimum zes, iedere K2-startplaats en ieder gegenereerd volledig relatief doelkader van één K2-stuk bestaan minstens 36 paarsgewijs verschillende oneven kernwerkingen. Voor elk van die kernwerkingen is afzonderlijk de minimale fysieke woordlengte exact 31 QTM. De twee eerder afzonderlijke geometrische en lokale voorwaarden zijn nu formeel ingevuld; de volledige controle is geslaagd (112 modules, 778 stellingrapporten). Het vrije-kernminimum blijft 30 QTM. Een verdere reductie naar families van 82 is als voorwaardelijke implicatie gecontroleerd, niet als onvoorwaardelijke garantie. De 36 zijn een bewezen ondergrens voor de multipliciteit, geen maximum of garantie voor een willekeurig vooraf gekozen kern. Geen uitspraak over twee onafhankelijk gekozen volledig gemarkeerde K2-stukken, globale diameter of een nieuwe universele Color/Labels- of Full-bovengrens. Onafhankelijke semantische beoordeling van het model blijft afzonderlijk.",
+      "status": "result"
     }
   ]
 }
