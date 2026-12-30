@@ -3364,6 +3364,33 @@
       "title": "Getekende K3-cyclus: twee coëfficiëntoplossingen en kortere fysieke getuige",
       "summary": "Voor een specifieke verborgen K3-correctiecyclus op 80 posities geeft een negatief tekenproduct precies twee coëfficiëntoplossingen bij een even vraag en geen bij een oneven vraag. De onverkorte prijs binnen de vaste catalogus van 16-zettenblokken is voor de goedkoopste oplossing hoogstens 1.280 QTM. Een concreet geval met 29 halve draaien bereikt die blokprijs; door herordening en inverse annulering ontstaat een fysiek woord van 1.216 QTM. Twee geregistreerde controles bevestigen dezelfde getekende werking op alle 2.430 markeringen, met de overige markeringen onveranderd. Dit is een afzonderlijke constructieve bovengrens voor die ene correctie, geen primitief optimum, algemene verbetering van de blokgrens of universele Full-afstand. De 43 nieuwe formele rapporten zijn nog niet geverifieerd.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-exact-spectrum-single-interruption",
+      "date": "2026-12-30T22:59:49Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Exacte lengtes voor lichte paren en uitbreiding door verweven correctieblokken",
+      "summary": "Voor vijf lichte relatieve K1-paren met vrije kern leidt de producent voor geordende relatieve doelen een noodzakelijk en voldoende lengtecriterium af: L ≥ M + 10, 3L + M ≥ 90 en gelijke pariteit van L en M. De fysieke en rekenkundige toetsen omvatten 5.520 woorden en 85.731 intervalvergelijkingen. In een beperkte verzameling van 12.940 combinaties van twee volledig gemarkeerde K2-beelden zijn 8.695 met een gemeenschappelijke blokvolgorde haalbaar. Van de overige 4.245 krijgen 1.004 een getuige van 25 QTM met 15 middenzetten, 1.366 een getuige van 30 QTM zonder middenzetten, met 493 in beide groepen. De vereniging voegt 1.877 combinaties toe; 2.368 blijven binnen deze onderzochte constructies onbeslist. Geen algemene uitspraak over voorgeschreven kernwerkingen, zware paren of Full-afstand. Nieuwe formele afleiding bij dit checkpoint nog ongeverifieerd.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-3514",
+      "date": "2026-12-30T23:36:34Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële formele controle: 43 nieuwe rapporten over de verborgen K3-cyclus",
+      "summary": "Een incrementele controle van 287 modules behandelt 286 modules succesvol, waarvan twee nieuw gecompileerd en 284 hergebruikt. De partiële bundel omvat 3.514 stellingrapporten, inclusief 43 nieuwe rapporten over de nummering en de abstracte getekende cyclus met uitsluitend toegestane axiomaprofielen. Eén module voor het exacte lengtespectrum faalt; alle acht rapporten van die module zijn uitgesloten, waaronder zes met een ongeoorloofde herstelaxioma-afhankelijkheid. De vorige volledig geslaagde bundel blijft 3.471 rapporten. De koppeling van de abstracte cyclus aan een willekeurige fysieke restvraag en gezamenlijke correcties blijft open. Geen schone hercompilatie of nieuwe volledig geslaagde bundel.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-six-seed-two-marked-cut-spectrum",
+      "date": "2026-12-30T23:45:22Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Zes basiswoorden voor het lengtespectrum van twee gemarkeerde K2-stukken",
+      "summary": "Voor vijf lichte relatieve K1-paren met vrije kern volstaan volgens de nieuwe afleiding zes basiswoorden met middenzettellingen 0, 3, 6, 9, 12 en 15 en lengtes 30, 29, 28, 27, 26 en 25 QTM om het gehele eerder afgeleide lengtespectrum voor een geschikt doelpredicaat te realiseren. De woorden mogen verschillende volledige relatieve werkingen hebben. Een concreet doel met twee volledig gemarkeerde K2-stukken heeft geen gemeenschappelijke aaneengesloten blokvolgorde, maar wordt door twee soorten onderbreking gerealiseerd. Een afzonderlijke simulatie rapporteert 62 fysieke woorden met 2.430 getekende markeringen per woord voor middenzettellingen 0 tot en met 30, telkens een minimale kandidaat en een twee zetten langere variant. De aanvullende familietelling reproduceert 1.877 extra combinaties en 2.368 onbesliste gevallen uit de beperkte verzameling. De algemene afleiding en 25 rapporten, inclusief de gerepareerde lengtemodule, wachten nog op formele compilatie. Geen klassebrede dekking van alle K2-doelen, voorgeschreven kernen of universele Full-afstand.",
+      "status": "active"
     }
   ]
 }
