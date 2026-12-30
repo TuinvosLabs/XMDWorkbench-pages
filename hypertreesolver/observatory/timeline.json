@@ -3121,6 +3121,24 @@
       "title": "Ruimere profieldekking met alleen gebruikte tussenkaderprijzen",
       "summary": "Door uitsluitend de werkelijk gebruikte tussenkaderprijzen te eisen en één gezamenlijke coördinatenwisseling per rij te behouden, rapporteert de producent volledige computationele dekking van dezelfde 10.342.656 geordende profielparen met 1.421 in plaats van 1.745 regels. De geregistreerde getuigen dalen van 143.090 naar 116.522 toepassingen, met 28.266 verschillende combinaties van constructiebasis en correctiepad. Een tweede vastgepinde controle bevestigt dekking van alle 58.694 symmetriebanen en onmisbaarheid van iedere regel binnen deze selectie. Dit is geen bewijs van een globaal minimum voor de ruimere constructie; het eerdere minimum betrof de strengere vaste familie. De besparing betreft bewijsgegevens, niet fysieke QTM. Drie nieuwe Lean-modules wachten op controle; de algemene garantie van 82 kernwerkingen bij 31 QTM blijft open.",
       "status": "active"
+    },
+    {
+      "id": "local-first-turn-tariff-and-disjoint-example",
+      "date": "2026-12-30T11:54:21Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gezamenlijke eerste-draaiprijs en scherp licht tweestukkendoel",
+      "summary": "Voor de drie laagminima onder de uniforme K1- en hoekmeting leidt de producent een gezamenlijke ondergrens af: de som S van de lokale minima plus twee QTM per laag die de best gedeelde eerste relevante draai (of de afwezigheid daarvan) niet toelaat. Een lege drievoudige doorsnede geeft S+2; paarsgewijs disjuncte keuzes geven S+4. Voor een nieuw specifiek licht K1-profiel met twee gekozen volledig gemarkeerde K2-stukken rapporteert de producent minima van 4 QTM bij vrije kern, 6 bij een specifieke voorgeschreven kern en 10 bij die kern plus de voorgeschreven hoekwerkingen. Een variant met twee overlappende buitenlaagkeuzes bereikt 8 bij S=6. Vastgepinde fysieke controles in 4D, 5D en 6D ondersteunen de voorbeelden; de afleiding en concrete instanties zijn nog niet in Lean geverifieerd. Andere doelen dan het eerdere voorbeeld; geen algemene tweestukkenstelling of nieuwe universele grens.",
+      "status": "active"
+    },
+    {
+      "id": "indexed-witness-book-and-joint-descent-partition",
+      "date": "2026-12-30T12:44:57Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Geïndexeerde getuigen en gezamenlijke reductie van profielparen",
+      "summary": "De producent rapporteert een eindige controle van 28.266 afzonderlijke getuigen, 116.522 toepassingen in 1.421 regels en gezamenlijke keuzes voor alle 58.694 symmetriebanen. Een negatieve controle toont waarom 82 verschillende getuigenindices met geldige prijzen niet voldoende zijn: een aangepaste rij heeft slechts 81 verschillende kernwerkingen. De geregistreerde partitie van 10.342.656 geordende profielparen reduceert de resterende bewijsdekking tot 135.066 gevallen: 75.930 via een kleinere tweede index, 442 via verwisseling en 58.694 directe keuzes. De volledige gezamenlijke generatoroverdracht en de concrete universele reductiepremissen zijn nog open. De nieuwe Lean-modules zijn niet gecompileerd; de algemene garantie van 82 kernwerkingen bij exact 31 QTM blijft open. Geen fysieke kostenreductie of nieuwe diameterclaim.",
+      "status": "active"
     }
   ]
 }
