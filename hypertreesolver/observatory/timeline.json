@@ -3337,6 +3337,33 @@
       "title": "Gezamenlijke radiale probe voor vier rangen",
       "summary": "Voor een vaste fysieke probe van 28 kwartslagen onderzoekt de producent 3.840 getekende ashernoemingen. Twee eindige controles classificeren 15.424 geordende paren van gelijke rang en registreren 933.120 getekende kaderbeelden. De maximale aantallen treffende hernoemingen per positie-doelpaar zijn 192, 56, 58 en 132 voor K2 tot en met K5. De gesommeerde bovengrens is 21.024 positietreffers. Een telargument geeft minstens 336 hernoemingen met hoogstens vijf positietreffers voor iedere rangbehoudende thuistoewijzing, onder de concrete actiekoppeling. Positietreffers tellen ook reeds opgeloste stukken en zeggen niets over resterende oriëntaties. De twee nieuwe formele modules met 40 verwachte rapporten zijn nog niet gecompileerd; het fysieke transportbewijs en de overige solververplichtingen staan open. Geen nieuwe universele afstandsgrens.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-outer-tail-and-expanded-minima",
+      "date": "2026-12-30T22:03:47Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Exacte lengtes vanaf tien buitenzetten en uitgebreid bereik van 26 QTM",
+      "summary": "Voor vijf lichte relatieve K1-paren geeft de producent L ≥ M + 10, met L het aantal fysieke kwartslagen en M het aantal middenzetten. Een verzadigde getuige geeft voor grotere M de lengtes M + 10 + 2j; bij behoud van het geordende relatieve doel én de voorgeschreven getekende kern is tevens dezelfde middenpariteit noodzakelijk. De constructieve telling van combinaties met onbeperkt minimum 26 QTM stijgt van 32.934 naar 33.809 (+875); 485 aanvullingen bij 14 middenzetten en 390 nieuwe combinaties na deduplicatie bij 16 middenzetten. De 7.968 getuigen met 16 middenzetten en de 485 aanvullingen zijn afzonderlijk fysiek gereplayd. Zes gemarkeerde K2-posities onderscheiden alle 120 geordende relatieve doelen binnen deze familie; alle 658.008 vijftallen falen. Geen volledigheid buiten de blokklasse, geen universele Full-grens. Acht formele rapporten waren bij dit checkpoint nog in verificatie.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-success-3471",
+      "date": "2026-12-30T22:08:21Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Incrementele formele controle van 3.471 rapporten geslaagd",
+      "summary": "Een succesvolle incrementele controle omvat 284 modules en 3.471 stellingrapporten. Twee gerepareerde modules leveren 27 nieuw gecontroleerde rapporten: 19 over radiale incidenties en 8 over het lengtespectrum vanaf tien buitenzetten. De overige 282 modules en 3.444 rapporten zijn hergebruikt, inclusief vijf eerder behandelde modules uit een gedeeltelijke controle. Geen falende of geblokkeerde modules; alle 27 nieuwe rapporten hebben toegestane axiomaprofielen. De fysieke replays en universele dekkingsverplichtingen blijven afzonderlijke onderzoeksvragen. Geen schone hercompilatie; eerdere bundels worden niet opgeteld.",
+      "status": "active"
+    },
+    {
+      "id": "hidden-k3-signed-cycle-block-cost-and-reduced-witness",
+      "date": "2026-12-30T22:49:51Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Getekende K3-cyclus: twee coëfficiëntoplossingen en kortere fysieke getuige",
+      "summary": "Voor een specifieke verborgen K3-correctiecyclus op 80 posities geeft een negatief tekenproduct precies twee coëfficiëntoplossingen bij een even vraag en geen bij een oneven vraag. De onverkorte prijs binnen de vaste catalogus van 16-zettenblokken is voor de goedkoopste oplossing hoogstens 1.280 QTM. Een concreet geval met 29 halve draaien bereikt die blokprijs; door herordening en inverse annulering ontstaat een fysiek woord van 1.216 QTM. Twee geregistreerde controles bevestigen dezelfde getekende werking op alle 2.430 markeringen, met de overige markeringen onveranderd. Dit is een afzonderlijke constructieve bovengrens voor die ene correctie, geen primitief optimum, algemene verbetering van de blokgrens of universele Full-afstand. De 43 nieuwe formele rapporten zijn nog niet geverifieerd.",
+      "status": "active"
     }
   ]
 }
