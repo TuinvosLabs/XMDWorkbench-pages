@@ -3067,6 +3067,24 @@
       "title": "Computationele dekking en grens van hergebruik van dezelfde lokale constructiefamilie",
       "summary": "De producent rapporteert fysieke replay van 1.312 elfzettenblokken over zestien doelcombinaties. Een aparte geprojecteerde telling geeft voor elk geval 12 kernwerkingen bij tien QTM en 82 bij elf QTM, met respectievelijk 14.515.200 en 5.109.350.400 geldige woorden. Van 41.990.400 geordende restparen voldoen slechts zestien aan alle veertien noodzakelijke kostenvoorwaarden van deze specifieke vaste constructiefamilie. Dat beperkt hergebruik met uitsluitend gewijzigde buitenpaden, maar sluit andere woorden of aswisselingen niet uit. De telling en fysieke replay zijn producentresultaten met vastgepinde uitvoeringslogs, niet onafhankelijk herhaald. Geen globale primitieve optimaliteit of nieuwe universele bovengrens.",
       "status": "active"
+    },
+    {
+      "id": "three-full-layer-actions-exact-cost-derivation",
+      "date": "2026-12-30T08:56:42Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Wiskundige afleiding voor de exacte kosten van drie volledig gemarkeerde laagwerkingen",
+      "summary": "De producent leidt voor dimensie d vanaf drie een exacte fysieke kostenformule af voor drie voorgeschreven proper signed laagwerkingen met hetzelfde normaalbeeld. Zonder normaalomkering is de prijs de som van de drie starre rotatieafstanden; bij omkering kan een toeslag van nul, twee of vier QTM nodig zijn, afhankelijk van de gedeelde negatieve cycli. De vastgepinde eindige controles bestrijken 3D, 4D en 5D; in 5D zijn 70.778.880 geordende drietallen via multipliciteiten ingedeeld. Vier concrete fysieke voorbeelden van 8, 2, 5 en 10 QTM zijn gerapporteerd. De afleiding en logs zijn gelezen, maar de berekening is niet onafhankelijk herhaald en de nieuwe Lean-modules wachten op controle. Volledige laagwerking is een ander contract dan gedeeltelijke markering; geen algemene puzzeldiameter of nieuwe Color/Labels-grens.",
+      "status": "active"
+    },
+    {
+      "id": "joint-axis-transport-one-pair-coverage-and-collision",
+      "date": "2026-12-30T09:42:25Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Computationele reductie van gezamenlijke kerndekking tot één aspaar",
+      "summary": "Voor de poging om de algemene multipliciteit bij 31 QTM van 36 naar 82 te verhogen, rapporteert de producent 36.864 gecontroleerde lokale correctiepaden, 20.448 keuzes van laatste buitenzet, 1.244.160 prijsvergelijkingen en 186.714 geselecteerde getuigen. De 2.277 regels dekken in de eindige toets 10.342.656 geordende profielparen, waarvan 1.111.020 een verwisseling van de normalevolgorde nodig hebben. Een concreet fysiek tegenvoorbeeld laat zien dat een eenzijdige aswisseling twee verschillende kernwerkingen kan laten samenvallen; dezelfde gezamenlijke wisseling bewaart het onderscheid. De bron reduceert twintig geordende asparen tot één resterende tabelopgave. De vier nieuwe Lean-modules en de volledige formele tabeldekking blijven open. De logs zijn vastgepind en gelezen, niet onafhankelijk opnieuw uitgevoerd. De bestaande algemene garantie van minstens 36 oneven kernen met minimum 31 QTM blijft ongewijzigd; geen nieuwe universele grens of primitieve optimaliteit.",
+      "status": "active"
     }
   ]
 }
