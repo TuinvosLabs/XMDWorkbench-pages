@@ -3319,6 +3319,24 @@
       "title": "Pariteitsprijs zonder verplichte spreiding",
       "summary": "Voor vijf lichte relatieve K1-paren leidt de producent voor fysieke woorden de ongelijkheid 3L+M≥90 en gelijke pariteit van lengte L en middenzetcount M af. Bij een specifiek doel met dezelfde voorgeschreven kern dalen de kosten bij twaalf middenzetten van 28 QTM met spreiding naar 26 QTM zonder spreiding. Twee tellingen binnen dezelfde lokale catalogus geven 7.030 combinaties van volgorde en kern bij twaalf middenzetten en 27.189 bij veertien, met 1.285 overlap. De unie van 32.934 combinaties heeft volgens de afleiding onbeperkt minimum 26 QTM; de 3.211 oneven combinaties met minimum 25 QTM zijn disjunct. Dit zijn geen aantallen verschillende fysieke toestanden. De producent registreert 453.990 replays en 1.103.195.700 markeringsvergelijkingen. De nieuwe Lean-bron is nog niet gecompileerd; geen algemene afstandsgrens of volledige dekking.",
       "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-success-3404",
+      "date": "2026-12-30T21:04:31Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Incrementele formele controle van 3.404 rapporten geslaagd",
+      "summary": "De nieuwe geslaagde incrementele bundel omvat 277 modules en 3.404 stellingrapporten. Zes modules en 54 afzonderlijk genoemde rapporten zijn nieuw gecontroleerd, waaronder 35 rapporten over radiale constructies en acht over de pariteitsprijs. De 271 eerder gecontroleerde modules en 3.350 rapporten zijn hergebruikt. Er zijn geen falende of geblokkeerde modules; alle nieuw getoonde axiomaprofielen zijn toegestaan. Een afzonderlijke controle van de uitvoer en bronbindingen is geregistreerd. Dit is geen schone hercompilatie; de fysieke koppeling, algemene dekkingsstellingen en volledige oplossingsgrenzen blijven afzonderlijke open vragen. De telling wordt niet bij eerdere bundels opgeteld.",
+      "status": "active"
+    },
+    {
+      "id": "common-radial-probe-signed-pair-incidence",
+      "date": "2026-12-30T21:44:21Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gezamenlijke radiale probe voor vier rangen",
+      "summary": "Voor een vaste fysieke probe van 28 kwartslagen onderzoekt de producent 3.840 getekende ashernoemingen. Twee eindige controles classificeren 15.424 geordende paren van gelijke rang en registreren 933.120 getekende kaderbeelden. De maximale aantallen treffende hernoemingen per positie-doelpaar zijn 192, 56, 58 en 132 voor K2 tot en met K5. De gesommeerde bovengrens is 21.024 positietreffers. Een telargument geeft minstens 336 hernoemingen met hoogstens vijf positietreffers voor iedere rangbehoudende thuistoewijzing, onder de concrete actiekoppeling. Positietreffers tellen ook reeds opgeloste stukken en zeggen niets over resterende oriëntaties. De twee nieuwe formele modules met 40 verwachte rapporten zijn nog niet gecompileerd; het fysieke transportbewijs en de overige solververplichtingen staan open. Geen nieuwe universele afstandsgrens.",
+      "status": "active"
     }
   ]
 }
