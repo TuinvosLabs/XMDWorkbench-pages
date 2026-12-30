@@ -3247,6 +3247,24 @@
       "title": "Van 60 naar 51 lokale certificaatinstanties en gedeelde producten",
       "summary": "Voor hetzelfde profiel (1,2,2,2,3), dezelfde 120 volledige relatieve doelen en 960 even-even kernwerkingen bij tien middenzetten en 30 fysieke QTM, registreert de producent een asafhankelijke catalogus met 51 lokale instanties in plaats van 60. De uitvoer controleert opnieuw 115.200 fysieke woorden en 139.968.000 positieve basisbeelden. Twaalf eenbezoekssleutels zijn noodzakelijk binnen de onderzochte catalogus; 51 is minimaal onder de voorwaarde van precies twaalf zulke sleutels, niet een algemeen bewezen catalogusminimum. Twaalf enkelvoudige representanten vervangen de oorspronkelijke sleuteltoetsen mits de terugkoppeling naar ieder doel behouden blijft. Een tegenvoorbeeld toont dat uitsluitend optienummers bijhouden onvoldoende is. Hergebruik van geordende deelproducten vermindert het aantal afzonderlijke samenvoegingen van 460.800 naar 134.125 bij de beste vaste boomvorm en naar 125.024 met adaptieve splitsing. Dat is een constructieve bovengrens voor certificaatomvang, geen optimaliteitsclaim voor splitsing, gemeten Lean-looptijd of lagere QTM. De drie nieuwe Lean-stellingen wachten op controle; de inventaris telt 256 modules en 3.147 verwachte rapporten.",
       "status": "active"
+    },
+    {
+      "id": "formal-distance-partial-verification-recovery",
+      "date": "2026-12-30T18:16:01Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gedeeltelijke formele verificatie bereikt 3.009 rapporten",
+      "summary": "De opvolgende incrementele Lean-controle registreert 2 nieuw gebouwde en 234 hergebruikte modules, samen 3.009 rapporten. Twee modules bevatten nog bewijsfouten en achttien afhankelijke modules zijn geblokkeerd, van in totaal 256. Twee eerdere bewijsfouten zijn daarmee hersteld; een volledige schone verificatie ontbreekt. De 3.009 rapporten zijn een partiële bundel, niet een toevoeging aan de eerder volledig gecontroleerde 852 rapporten. De algemene garantie van 82 verschillende oneven kernwerkingen bij 31 QTM blijft open.",
+      "status": "active"
+    },
+    {
+      "id": "axis-specific-local-replay-ordered-core-products",
+      "date": "2026-12-30T18:42:32Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Afzonderlijke lokale replay bevestigt asafhankelijke kernproducten",
+      "summary": "Voor de eerder gepubliceerde 30-QTM-constructie met vijf lichte relatieve K1-paren, tien middenzetten en profiel (1,2,2,2,3) rapporteert een afzonderlijke producentcontrole van de letterlijke lokale woorden 70 werkingen, 170.100 getekende markeringsvergelijkingen en 700 richtingstoetsen. Voor 51 toegestane as-optieparen en 19.008 toewijzingen reproduceert de matrixproductcontrole alle 960 even-even kernwerkingen voor elk van 120 volgorden. Omkering van de productvolgorde verandert 112.057 van de 115.200 geselecteerde uitkomsten. De controle gebruikt geen zoekmodule, maar is geen heruitvoering van alle volledige fysieke woorden en geen onafhankelijke peerbeoordeling. Drie aanvullende Lean-modules met 29 rapporten zijn voorbereid; de universele productdekking en volledige formele verificatie blijven open. Geen nieuwe QTM-grens.",
+      "status": "active"
     }
   ]
 }
