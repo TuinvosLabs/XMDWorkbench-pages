@@ -3013,6 +3013,33 @@
       "title": "Formeel bewezen bovengrenzen voor iedere voorgeschreven kern: 42 of 43 QTM",
       "summary": "Binnen het vaste fysieke model van de 3⁵-puzzel geldt voor ieder vijftal zware relatieve K1-paardoelen, iedere K2-startplaats, ieder toelaatbaar volledig relatief doelkader van één K2-stuk en ieder vooraf gekozen toelaatbaar kernkader een constructieve bovengrens van 42 fysieke QTM bij even kernpariteit en 43 bij oneven. Een starre correctie over alle lagen behoudt de relatieve werking; dezelfde pariteit beperkt de extra kosten tot twaalf kwartslagen. De formele controle in Lean 4.37.1 is geslaagd (119 modules, 807 stellingrapporten). Het vrije minimum 30 en het exacte minimum 31 voor minstens 36 doelafhankelijke oneven kernen blijven staan. De nieuwe grenzen zijn niet bewezen scherp; het afzonderlijke rekenresultaat 34/35 heeft nog geen algemene formele overdracht. Geen uitspraak over twee onafhankelijk gemarkeerde K2-stukken, een nieuwe universele Color/Labels- of Full-bovengrens of de volledige puzzeldiameter. Onafhankelijke semantische beoordeling blijft afzonderlijk.",
       "status": "result"
+    },
+    {
+      "id": "single-seed-parity-routing-12-13-qtm-candidate",
+      "date": "2026-12-30T07:52:27Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Algemene kandidaat voor kerncorrectie vanuit één startwoord: 12 of 13 extra QTM",
+      "summary": "Een nieuwe wiskundige afleiding voor de fysieke 3⁵-puzzel gebruikt één gezamenlijk startwoord van lengte L. Bij passende middenlaagpariteit is een vooraf gekozen toelaatbare kern bereikbaar met maximaal L+12 fysieke QTM; bij afwijkende pariteit en een niet-leeg startwoord met maximaal L+13. Hetzelfde woord behoudt alle relatieve doelen tegelijk. De producent rapporteert 437.400 markervergelijkingen en scherpe voorbeelden van totale lengte 13 en 14 bij een enkele buitenzet en volledige relatieve markering. Bij lege start en volledige relatieve identiteit kan 15 QTM nodig zijn. De acht nieuwe formele stellingrapporten wachten op verificatie; het scherpteargument staat buiten Lean. Geen scherpteclaim voor één K2-stuk, geen nieuwe universele puzzelgrens. De bestaande formele 42/43-grenzen blijven ongewijzigd.",
+      "status": "active"
+    },
+    {
+      "id": "concrete-82-distinct-eleven-qtm-blocks-lean",
+      "date": "2026-12-30T07:55:39Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Formeel gecontroleerd: 82 verschillende kernwerkingen voor één lokaal elfzettenblok",
+      "summary": "Een incrementele Lean 4.37.1-controle slaagt voor drie nieuwe modules en 29 nieuwe stellingrapporten, naast 119 eerder gecontroleerde en hergebruikte modules met 807 rapporten. Voor één concreet paar restopgaven op twee normalen zijn 82 fysieke woorden van elk elf QTM met onderling verschillende kernwerkingen en de vereiste vier lokale eindkaders formeel geconstrueerd. Een gezamenlijke aswisseling behoudt de samenhang van de lokale eindpunten en de kernwerking; afzonderlijke aswisselingen kunnen dit verbreken. De producent rapporteert fysieke replay van de 82 blokken. Dit betreft het lokale blok, niet de volledige 31-QTM-oplossing voor iedere zware opgave. De algemene garantie blijft minstens 36 doelafhankelijke oneven kernen met minimum 31; universele uitbreiding naar 82 en onafhankelijke semantische beoordeling blijven open.",
+      "status": "result"
+    },
+    {
+      "id": "concrete-two-normal-block-count-and-path-factoring",
+      "date": "2026-12-30T07:57:09Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Computationele telling en hergebruik van correctiepaden voor een concreet lokaal blok",
+      "summary": "Voor dezelfde twee vaste restopgaven op twee normalen telt de producent 14.515.200 woorden van tien fysieke QTM met 12 even kernwerkingen en 5.109.350.400 woorden van elf QTM met 82 oneven kernwerkingen. De tweede telling zonder afkappen bevestigt de woordtotalen en de gevonden 82 kernwerkingen komen overeen met de formeel gecontroleerde lokale familie. Hergebruik van correctiepaden vermindert de opgeslagen gegevens van 328 naar 22 paden en van 504 naar 37 opgeslagen letters, niet de fysieke bloklengte. Op zestien concrete combinaties worden 1.312 elfzettenblokken gerapporteerd. De telling en de uitbreiding naar die zestien combinaties zijn computationele producentresultaten, niet onafhankelijk opnieuw uitgevoerd of algemeen formeel bewezen. Geen conclusie over alle restopgaven, willekeurige assen, de totale puzzeldiameter of universele Color/Labels- of Full-grenzen.",
+      "status": "active"
     }
   ]
 }
