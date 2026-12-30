@@ -3085,6 +3085,24 @@
       "title": "Computationele reductie van gezamenlijke kerndekking tot één aspaar",
       "summary": "Voor de poging om de algemene multipliciteit bij 31 QTM van 36 naar 82 te verhogen, rapporteert de producent 36.864 gecontroleerde lokale correctiepaden, 20.448 keuzes van laatste buitenzet, 1.244.160 prijsvergelijkingen en 186.714 geselecteerde getuigen. De 2.277 regels dekken in de eindige toets 10.342.656 geordende profielparen, waarvan 1.111.020 een verwisseling van de normalevolgorde nodig hebben. Een concreet fysiek tegenvoorbeeld laat zien dat een eenzijdige aswisseling twee verschillende kernwerkingen kan laten samenvallen; dezelfde gezamenlijke wisseling bewaart het onderscheid. De bron reduceert twintig geordende asparen tot één resterende tabelopgave. De vier nieuwe Lean-modules en de volledige formele tabeldekking blijven open. De logs zijn vastgepind en gelezen, niet onafhankelijk opnieuw uitgevoerd. De bestaande algemene garantie van minstens 36 oneven kernen met minimum 31 QTM blijft ongewijzigd; geen nieuwe universele grens of primitieve optimaliteit.",
       "status": "active"
+    },
+    {
+      "id": "sparse-world-markers-preserve-full-layer-cost",
+      "date": "2026-12-30T10:04:53Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gelijke laagprijs met beperkte wereldmarkering",
+      "summary": "Voor drie voorgeschreven volledige laagwerkingen met een gemeenschappelijk normaalbeeld leidt de producent af dat dezelfde minimale fysieke woordlengte volgt uit alleen de oorspronkelijke K1-stukken en hoeken, met per stuk eindplaats en de beelden van d−2 positieve assen. In vijf dimensies volstaan daarmee 126 wereldmarkeringen, zonder aparte kernmeting; relatieve metingen vereisen een vastgelegde kern. Bij nul omkeringstoeslag volstaan 96 hoekmarkeringen plus de voorgeschreven kern. De geregistreerde toets omvat 80.640 lokale kadervergelijkingen in 5D en vijf fysieke woorden; twee tegenvoorbeelden laten zien dat het weglaten van een hele meetgroep in het algemeen de prijs verlaagt. De aantallen zijn voldoende, niet bewezen globaal minimaal. Producentafleiding buiten Lean; de nieuwe modules wachten op formele controle. Geen diameterclaim.",
+      "status": "active"
+    },
+    {
+      "id": "joint-profile-cover-reduced-fixed-family",
+      "date": "2026-12-30T10:43:11Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Compactere gezamenlijke dekking van vaste profielregels",
+      "summary": "Voor de poging om de algemene multipliciteit bij 31 QTM van 36 naar 82 te verhogen, rapporteert de producent 3.216 profielvertegenwoordigers en 58.694 banen onder gezamenlijke symmetrie inclusief volgordewisseling. Een afzonderlijke directe computationele controle dekt alle 10.342.656 geordende profielparen met 1.745 van de 2.277 oorspronkelijke regels; de getuigenverzameling daalt van 186.714 naar 143.090. De vastgepinde controle-uitvoer ondersteunt een ondergrens van 1.736 regels via een pakking. De producent rapporteert daarnaast een exacte ondergrens van 1.745 via een gehele splitsingscontrole op een deelmatrix; script en afleiding zijn geregistreerd, de bewijsboom is niet onafhankelijk gereconstrueerd. De optimaliteit geldt uitsluitend voor de vaste familie van rechthoeken, niet voor fysieke QTM of alternatieve constructies. De volledige formele dekking en de algemene garantie van 82 blijven open.",
+      "status": "active"
     }
   ]
 }
