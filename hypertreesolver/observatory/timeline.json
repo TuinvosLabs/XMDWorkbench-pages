@@ -3139,6 +3139,33 @@
       "title": "Geïndexeerde getuigen en gezamenlijke reductie van profielparen",
       "summary": "De producent rapporteert een eindige controle van 28.266 afzonderlijke getuigen, 116.522 toepassingen in 1.421 regels en gezamenlijke keuzes voor alle 58.694 symmetriebanen. Een negatieve controle toont waarom 82 verschillende getuigenindices met geldige prijzen niet voldoende zijn: een aangepaste rij heeft slechts 81 verschillende kernwerkingen. De geregistreerde partitie van 10.342.656 geordende profielparen reduceert de resterende bewijsdekking tot 135.066 gevallen: 75.930 via een kleinere tweede index, 442 via verwisseling en 58.694 directe keuzes. De volledige gezamenlijke generatoroverdracht en de concrete universele reductiepremissen zijn nog open. De nieuwe Lean-modules zijn niet gecompileerd; de algemene garantie van 82 kernwerkingen bij exact 31 QTM blijft open. Geen fysieke kostenreductie of nieuwe diameterclaim.",
       "status": "active"
+    },
+    {
+      "id": "joint-intermediate-frame-arbitrary-pole-profiles",
+      "date": "2026-12-30T12:58:47Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gezamenlijk tussenkader voor willekeurige poolprofielen",
+      "summary": "De producent leidt een equivalentie af tussen een lokaal fysiek laagprofiel en drie exacte paden via één gezamenlijk tussenkader. Van 36.864 geordende lokale kaderparen in vijf dimensies vereisen 432 voor de onderzochte sluitingsregel een langer niet-gedomineerd beginprofiel, zelfs als alle kortste profielen beschikbaar zijn. Een tegenvoorbeeld laat zien dat het verwisselen van vervlochten woorden op verschillende assen de poolbeelden kan behouden maar een K2-kader kan wijzigen. Voor één concreet licht relatief doel zijn de afgeleide fysieke minima 5 QTM bij vrije kern, 6 bij identieke kern en 7 bij een specifieke voorgeschreven kwartslagkern. De twee specifieke K2-doelen zijn behouden; geen garantie voor willekeurige K2-doelen. Producentafleiding en geregistreerde fysieke controle; formele verificatie van de nieuwe bronnen open.",
+      "status": "active"
+    },
+    {
+      "id": "complete-candidate-source-for-82-odd-core-effects",
+      "date": "2026-12-30T13:44:40Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Volledige kandidaatbron voor minstens 82 oneven kernwerkingen",
+      "summary": "De producent heeft de resterende dekkingsparameter in de kandidaatstelling voor minstens 82 verschillende oneven kernwerkingen met exact minimum 31 QTM vervangen door concrete certificaatbronnen. Twee geregistreerde controles bestrijken 3.216 stroken, 75.930 directe afdalingen, 442 afdalingen na verwisseling en 58.694 passende regelgevallen; zij delen de formele invoer. De 263.712 celcodes worden in beide controles met dezelfde inhoud gerapporteerd. De keuze verschilt in 11.660 van de 58.694 representanten van de eerdere route. Een negatieve controle verwerpt alle 135.066 positieve codes wanneer deze door nul worden vervangen. De nieuwe Lean-bronnen zijn nog niet formeel gecontroleerd. De bewezen garantie blijft minstens 36 oneven kernwerkingen per opgave met vijf zware relatieve K1-paardoelen en één volledig gemarkeerd K2-stuk. Geen verhoging van de formele garantie, geen willekeurige voorgeschreven kern of diameterclaim.",
+      "status": "active"
+    },
+    {
+      "id": "sharp-eight-qtm-gap-joint-five-pair-costs",
+      "date": "2026-12-30T13:56:52Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Scherp verschil tussen afzonderlijke en gezamenlijke kosten",
+      "summary": "Voor vijf willekeurige volledig georiënteerde relatieve K1-paren in de vaste vijf-dimensionale puzzel, vrije kern en een vast totaal aantal middenzetten M leidt de producent af dat het fysieke minimum N tussen L en L+8 QTM ligt, waarbij L de minimumprijs van drie afzonderlijke exacte-padvoorwaarden per as is, mits die vereenvoudigde toets haalbaar is. Bij M=0 geldt gelijkheid; bij M=10 bereikt een concreet voorbeeld het scherpe verschil 28 tegenover 20 QTM. Voor hetzelfde relatieve doel zijn 25 QTM bij vrije kern en 26 bij identieke kern afgeleid; de 28-QTM-getuige heeft eveneens identieke kern. De geregistreerde fysieke replay controleert alle 243 plaatsen, inclusief twee specifieke K2-doelen. De afleiding en computationele controle betreffen geen willekeurige extra K2-doelen, geen voorgeschreven afzonderlijke middentellers en geen algemene diameter. De drempel drie faalt in een zes-dimensionaal tegenvoorbeeld. Formele verificatie van de nieuwe bronnen blijft open.",
+      "status": "active"
     }
   ]
 }
