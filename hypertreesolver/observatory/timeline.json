@@ -3265,6 +3265,33 @@
       "title": "Afzonderlijke lokale replay bevestigt asafhankelijke kernproducten",
       "summary": "Voor de eerder gepubliceerde 30-QTM-constructie met vijf lichte relatieve K1-paren, tien middenzetten en profiel (1,2,2,2,3) rapporteert een afzonderlijke producentcontrole van de letterlijke lokale woorden 70 werkingen, 170.100 getekende markeringsvergelijkingen en 700 richtingstoetsen. Voor 51 toegestane as-optieparen en 19.008 toewijzingen reproduceert de matrixproductcontrole alle 960 even-even kernwerkingen voor elk van 120 volgorden. Omkering van de productvolgorde verandert 112.057 van de 115.200 geselecteerde uitkomsten. De controle gebruikt geen zoekmodule, maar is geen heruitvoering van alle volledige fysieke woorden en geen onafhankelijke peerbeoordeling. Drie aanvullende Lean-modules met 29 rapporten zijn voorbereid; de universele productdekking en volledige formele verificatie blijven open. Geen nieuwe QTM-grens.",
       "status": "active"
+    },
+    {
+      "id": "ordered-sign-family-certificate-compression",
+      "date": "2026-12-30T19:02:15Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Geordende tekenfamilies comprimeren de volledige constructiedekking",
+      "summary": "Binnen de vaste lokale kosten en ongetekende acties van de R63-catalogus, profiel (1,2,2,2,3), vijf lichte relatieve K1-paren, tien middenzetten en spreiding over vijf assen, rapporteert de producent een exact minimum van 14.686 groepen over 7.200 afzonderlijke combinaties van volgorde en even doelpermutatie: 6.940 hebben twee groepen nodig, 237 drie, twintig vier en drie vijf. Een gedeelde familieconstructie gebruikt 22.287 samenvoegingen; deze zijn niet rechtstreeks vergelijkbaar met de 125.024 afzonderlijke receptsamenvoegingen uit R63. De uitvoer registreert alle 115.200 woorden van 30 QTM en 279.936.000 getekende markeringsvergelijkingen. De reductie betreft certificaatrepresentatie binnen de catalogus, niet fysieke kosten of gemeten Lean-tijd. Formele universele instantiatie en onafhankelijke beoordeling blijven open.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-partial-verification-3171",
+      "date": "2026-12-30T19:44:09Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële formele controle bereikt 3.171 rapporten",
+      "summary": "Een afgeronde maar niet volledig geslaagde incrementele controle registreert 8 nieuw gebouwde en 250 hergebruikte modules, samen 3.171 rapporten. Drie modules falen en twee afhankelijke modules zijn geblokkeerd, van in totaal 263. De acht geslaagde modules leveren 62 nieuwe rapporten; de overige 3.109 rapporten zijn hergebruikt, niet opnieuw gecompileerd. De volledige bundel is niet schoon; de partiële telling vervangt geen eerdere volledig geverifieerde bundel en wordt daar niet bij opgeteld. Broncorrecties zijn voorbereid; de volgende volledige controle blijft open. Geen nieuwe formele afstandsgrens.",
+      "status": "active"
+    },
+    {
+      "id": "three-hard-sign-fibres-explicit-recipes",
+      "date": "2026-12-30T19:47:22Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Expliciete recepten voor drie moeilijke tekenfamilies",
+      "summary": "Voor de drie gevallen die in de R64-catalogus met profiel (1,2,2,2,3) minimaal vijf groepen vereisen, reproduceert een afzonderlijke producentcontrole alle zestien even tekenpatronen per geval. Uit 39 genormaliseerde lokale bouwstenen zijn 48 geordende recepten teruggelezen en op 116.640 getekende markeringen gecontroleerd. Alle 48 omgekeerde producten missen hun doel; een pariteitstoets omvat 5.760 generator-tekengevallen. Zes aanvullende Lean-modules met 109 verwachte rapporten zijn voorbereid. Dit betreft drie specifieke volgorde- en doelpermutatiegevallen van de bestaande 30-QTM-constructie, niet een universele kernstelling. Formele compilatie en volledige indexering blijven open.",
+      "status": "active"
     }
   ]
 }
