@@ -2995,6 +2995,24 @@
       "title": "Minstens 36 verschillende oneven kernwerkingen met exact 31 QTM",
       "summary": "Voor de vaste 3⁵-puzzel is de algemene garantie in Lean 4.37.1 bewezen: voor ieder vijftal relatieve K1-paardoelen met elk lokaal minimum zes, iedere K2-startplaats en ieder gegenereerd volledig relatief doelkader van één K2-stuk bestaan minstens 36 paarsgewijs verschillende oneven kernwerkingen. Voor elk van die kernwerkingen is afzonderlijk de minimale fysieke woordlengte exact 31 QTM. De twee eerder afzonderlijke geometrische en lokale voorwaarden zijn nu formeel ingevuld; de volledige controle is geslaagd (112 modules, 778 stellingrapporten). Het vrije-kernminimum blijft 30 QTM. Een verdere reductie naar families van 82 is als voorwaardelijke implicatie gecontroleerd, niet als onvoorwaardelijke garantie. De 36 zijn een bewezen ondergrens voor de multipliciteit, geen maximum of garantie voor een willekeurig vooraf gekozen kern. Geen uitspraak over twee onafhankelijk gekozen volledig gemarkeerde K2-stukken, globale diameter of een nieuwe universele Color/Labels- of Full-bovengrens. Onafhankelijke semantische beoordeling van het model blijft afzonderlijk.",
       "status": "result"
+    },
+    {
+      "id": "prescribed-core-34-35-qtm-computational-candidate",
+      "date": "2026-12-30T07:12:30Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Rekenkundige kandidaat voor alle voorgeschreven kernen: 34 of 35 QTM",
+      "summary": "Voor vijf zware relatieve K1-paardoelen en één volledig gemarkeerd K2-stuk met toelaatbaar relatief doel onderzoeken twee verschillende producentberekeningen de dekking van alle kernwerkingen. De ene controle vindt volledige dekking na symmetriereductie voor 265.680 profielparen, de andere voor alle 10.497.600 geordende profielparen. De gerapporteerde constructieve kandidaten zijn maximaal 34 fysieke QTM voor iedere even kern en 35 voor iedere oneven kern. In één concreet fysiek voorbeeld zijn alle 1.920 kernwerkingen gecontroleerd. De rekenresultaten steunen op dezelfde lokale generatoren en afstanden; de algemene formele overdracht staat open. Ook de berekende multipliciteit van minstens 82 bij 31 QTM is nog voorwaardelijk in Lean. Geen exact minimum voor iedere kern, geen volledige puzzeldiameter en geen onafhankelijk gereproduceerde berekening.",
+      "status": "active"
+    },
+    {
+      "id": "prescribed-core-parity-upper-bounds-42-43-qtm-lean",
+      "date": "2026-12-30T07:14:52Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Formeel bewezen bovengrenzen voor iedere voorgeschreven kern: 42 of 43 QTM",
+      "summary": "Binnen het vaste fysieke model van de 3⁵-puzzel geldt voor ieder vijftal zware relatieve K1-paardoelen, iedere K2-startplaats, ieder toelaatbaar volledig relatief doelkader van één K2-stuk en ieder vooraf gekozen toelaatbaar kernkader een constructieve bovengrens van 42 fysieke QTM bij even kernpariteit en 43 bij oneven. Een starre correctie over alle lagen behoudt de relatieve werking; dezelfde pariteit beperkt de extra kosten tot twaalf kwartslagen. De formele controle in Lean 4.37.1 is geslaagd (119 modules, 807 stellingrapporten). Het vrije minimum 30 en het exacte minimum 31 voor minstens 36 doelafhankelijke oneven kernen blijven staan. De nieuwe grenzen zijn niet bewezen scherp; het afzonderlijke rekenresultaat 34/35 heeft nog geen algemene formele overdracht. Geen uitspraak over twee onafhankelijk gemarkeerde K2-stukken, een nieuwe universele Color/Labels- of Full-bovengrens of de volledige puzzeldiameter. Onafhankelijke semantische beoordeling blijft afzonderlijk.",
+      "status": "result"
     }
   ]
 }
