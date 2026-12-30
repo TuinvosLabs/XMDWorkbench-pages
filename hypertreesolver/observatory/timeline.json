@@ -3193,6 +3193,33 @@
       "title": "Spreiding bij 30 QTM: evenwichtige en onevenwichtige profielen",
       "summary": "Voor de 120 geordende volledige relatieve doelen van vijf gelijke lichte K1-paren, exact tien middenzetten en minstens één middenzet op iedere gedecodeerde lichaamsnormaal, leidt de producent een minimum van 30 QTM af met vrije of identieke kern. Een uniform blok bereikt alle 120 doelen met identieke kern; de geregistreerde replay controleert 291.600 markeringen zonder afwijkingen. Bij gelijkheid zijn slechts drie gesorteerde middentellerprofielen mogelijk: (1,1,2,3,3), (1,2,2,2,3) en (2,2,2,2,2). Voor de stijgende blokvolgorde bestaan ook voor beide onevenwichtige profielen fysieke getuigen met identieke kern. Een afzonderlijke potentiële controle omvat 73.728 toestanden en 2.654.208 gerichte kanten. De bewijsbundel telt 251 modules en 3.110 verwachte rapporten; 125 modules met 852 eerder geverifieerde rapporten zijn als ongewijzigd geregistreerd, de overige 126 modules en 2.258 rapporten wachten op controle. Geen algemene voorgeschreven-kern-, onafhankelijk tweede K2-stuk- of diameterclaim. De nieuwe Lean-bronnen zijn nog niet formeel geverifieerd.",
       "status": "active"
+    },
+    {
+      "id": "ordered-minima-uniform-permutation-transfer",
+      "date": "2026-12-30T15:57:49Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Vier lokale recepten en uniforme overdracht naar 120 volgorden",
+      "summary": "Voor de 120 volledige relatieve doelen van vijf gelijke lichte K1-paren leidt de producent 25 QTM met vrije kern, 26 QTM met identieke kern of met de specifieke diagonale kern (+,-,-,-,-), en 28 QTM met exact tien middenzetten en vrije of identieke kern af. Vier lokale recepten en een gemeenschappelijke permutatiecorrectie vervangen afzonderlijke certificaten per volgorde. De geregistreerde uitvoer omvat 480 fysieke woorden en 1.166.400 markeringsvergelijkingen. Een abstract tegenvoorbeeld toont waarom de correctie onafhankelijk van de variant moet kunnen worden gekozen. De algemene overdrachtsregel is dimensieonafhankelijk, de concrete prijzen niet. Het bronregister telt 252 modules en 3.123 verwachte rapporten. De nieuwe Lean-stellingen wachten op controle; geen claim voor onafhankelijk gekozen K2-doelen, alle voorgeschreven kernen of de volledige diameter.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-verification-blocked",
+      "date": "2026-12-30T16:30:26Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Incrementele formele controle gestopt bij bewijsfout",
+      "summary": "De nieuwe incrementele Lean-controle van de bewijsbundel met 252 modules en 3.123 verwachte rapporten is niet succesvol afgerond. De uitvoer toont een concrete fout in de afleiding voor gecombineerde plaatsentellingen; een broncorrectie is beschikbaar maar nog niet succesvol gecontroleerd. De audit vermeldt 97 hergebruikte modules met 727 rapporten en vier afzonderlijk gecontroleerde modules met 39 rapporten. Deze partiële controles vormen geen nieuw volledig geverifieerd resultaat en mogen niet bij het eerdere totaal van 852 rapporten worden opgeteld. De algemene kandidaatstelling voor 82 kernwerkingen blijft open; er volgt geen wijziging van de eerder afzonderlijk geverifieerde resultaten.",
+      "status": "active"
+    },
+    {
+      "id": "ten-middle-seven-uniform-185-adaptive-cores",
+      "date": "2026-12-30T16:39:54Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Zeven vaste en 185 adaptieve kernkeuzes bij 28 QTM",
+      "summary": "Voor dezelfde 120 geordende volledige relatieve doelen van vijf lichte K1-paren en exact tien middenzetten leidt de producent een minimum van 28 QTM af voor zeven specifieke voorgeschreven kernen, inclusief de identieke kern en de diagonale kern (+,-,-,-,-). Een afzonderlijke eindige potentiaalcontrole registreert 1.327.104 gerichte overgangen en ondersteunt de fysieke ondergrens zonder blokvorm aan concurrerende woorden op te leggen. Binnen de constructie met één aaneengesloten lichaamsblok per normaal geven 5.640 toewijzingen zeven kernen met een vaste keuze voor alle volgorden, 185 kernen met een mogelijk andere keuze per volgorde, 775 tot 934 per afzonderlijke volgorde en 960 in de vereniging over volgorden. Het bronregister rapporteert 840 expliciete woorden met 2.041.200 markeringsvergelijkingen en 22.200 adaptieve woorden op 5.394.600 plaatsen. De 185 zijn een computationeel onderbouwde bereikbaarheids-ondergrens voor ieder doel, niet een algemene bovengrens of een garantie voor alle 960 bij ieder doel. De nieuwe twaalf Lean-stellingen wachten op controle; de inventaris telt 253 modules en 3.135 verwachte rapporten. Geen onafhankelijk geverifieerde nieuwe universele afstand.",
+      "status": "active"
     }
   ]
 }
