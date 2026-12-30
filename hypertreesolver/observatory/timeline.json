@@ -2968,6 +2968,15 @@
       "title": "Exact 30 QTM voor vijf zware K1-paardoelen en één volledig gemarkeerd K2-stuk",
       "summary": "Voor de vaste 3⁵-puzzel is een formeel bewijs in Lean 4.37.1 gecontroleerd: voor ieder vijftal relatieve K1-paardoelen met elk lokaal minimum zes, iedere K2-startplaats en ieder gegenereerd volledig relatief doelkader van één K2-stuk bedraagt de minimale fysieke woordlengte precies 30 QTM. Het woord kiest het eindkader van de kern vrij; een vooraf voorgeschreven kernkader is niet inbegrepen. De ondergrens en een uitvoerbaar woord van lengte 30 gelden onder hetzelfde contract van 180 gerichte fysieke laagkwartslagen op vaste wereldassen. Voor ditzelfde doel is ook het lengtespectrum bewezen: bij m middenlaagzetten zijn precies de lengten 30 + |m − 10| + 2k haalbaar voor gehele k ≥ 0. De volledige formele controle is geslaagd; onafhankelijke semantische beoordeling van het model blijft afzonderlijk. Dit is geen universele diameter, geen uitspraak over twee gemarkeerde K2-stukken of een willekeurig voorgeschreven kernkader, en geen nieuwe universele Color/Labels- of Full-bovengrens.",
       "status": "result"
+    },
+    {
+      "id": "free-core-ten-odd-frames-exact-31-qtm",
+      "date": "2026-12-30T05:45:48Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Minstens tien verschillende oneven kernwerkingen met exact 31 QTM",
+      "summary": "Voor de vaste 3⁵-puzzel is binnen hetzelfde formele fysieke model bewezen dat voor ieder vijftal relatieve K1-paardoelen met elk lokaal minimum zes, iedere K2-startplaats en ieder gegenereerd volledig relatief doelkader van één K2-stuk minstens tien paarsgewijs verschillende kernwerkingen met oneven tekenpariteit bestaan. Voor elk van deze kernwerkingen afzonderlijk is de minimale fysieke woordlengte precies 31 QTM wanneer die kernwerking wordt vastgezet. De constructie gebruikt een gemeenschappelijke invoegcontext die de verschillende kernwerkingen behoudt, en een gezamenlijke overdracht naar iedere K2-startplaats. Het vrije-kernminimum van 30 QTM blijft geldig. De formele controle is geslaagd (88 modules, 683 stellingrapporten); onafhankelijke semantische beoordeling van het model blijft afzonderlijk. Tien is een bewezen ondergrens voor de multipliciteit, geen maximum of garantie voor een willekeurig vooraf gekozen oneven kern. Geen uitspraak over twee gemarkeerde K2-stukken, globale diameter of een nieuwe universele Color/Labels- of Full-bovengrens.",
+      "status": "result"
     }
   ]
 }
