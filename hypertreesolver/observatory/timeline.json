@@ -3040,6 +3040,33 @@
       "title": "Computationele telling en hergebruik van correctiepaden voor een concreet lokaal blok",
       "summary": "Voor dezelfde twee vaste restopgaven op twee normalen telt de producent 14.515.200 woorden van tien fysieke QTM met 12 even kernwerkingen en 5.109.350.400 woorden van elf QTM met 82 oneven kernwerkingen. De tweede telling zonder afkappen bevestigt de woordtotalen en de gevonden 82 kernwerkingen komen overeen met de formeel gecontroleerde lokale familie. Hergebruik van correctiepaden vermindert de opgeslagen gegevens van 328 naar 22 paden en van 504 naar 37 opgeslagen letters, niet de fysieke bloklengte. Op zestien concrete combinaties worden 1.312 elfzettenblokken gerapporteerd. De telling en de uitbreiding naar die zestien combinaties zijn computationele producentresultaten, niet onafhankelijk opnieuw uitgevoerd of algemeen formeel bewezen. Geen conclusie over alle restopgaven, willekeurige assen, de totale puzzeldiameter of universele Color/Labels- of Full-grenzen.",
       "status": "active"
+    },
+    {
+      "id": "single-seed-parity-routing-12-13-qtm-lean",
+      "date": "2026-12-30T08:43:37Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Formeel bewezen: gezamenlijke kerncorrectie met maximaal 12 of 13 extra QTM",
+      "summary": "De eerder gerapporteerde overdracht vanuit één fysiek oplossingswoord is nu formeel gecontroleerd in Lean 4.37.1. Bij passende middenlaagpariteit volstaan maximaal twaalf extra fysieke QTM; bij afwijkende pariteit en een niet-leeg startwoord maximaal dertien. Eén vervangend woord behoudt alle relatieve doelen die door het startwoord worden bereikt. Voor vijf zware K1-paardoelen en één volledig gemarkeerd K2-stuk blijven de formele grenzen 42 en 43 QTM voor een voorgeschreven kern staan. De incrementele controle omvat drie nieuwe modules en zestien nieuwe stellingrapporten, met in totaal 125 modules en 852 rapporten inclusief hergebruik. De externe scherpteberekeningen zijn afzonderlijke producentresultaten. Geen algemene optimale toeslag, geen garantie van een gezamenlijk startwoord voor twee gemarkeerde K2-stukken en geen volledige puzzeldiameter. Onafhankelijke semantische beoordeling blijft open.",
+      "status": "result"
+    },
+    {
+      "id": "sixteen-local-targets-common-82-core-signatures-lean",
+      "date": "2026-12-30T08:43:37Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Formeel bewezen: dezelfde 82 kernwerkingen voor zestien lokale doelcombinaties",
+      "summary": "Voor zestien specifieke geordende combinaties van twee lokale restopgaven op twee vaste normalen bestaan formeel 82 woorden van elk elf fysieke QTM met verschillende kernwerkingen. Dezelfde familie van kernsignaturen blijft beschikbaar bij iedere van de zestien doelcombinaties; de buitenpaden mogen worden herverdeeld zolang hun gezamenlijke prijs en juiste eindkaders behouden blijven. De incrementele Lean-controle is geslaagd. De algemene garantie voor de zware K1-opgave met één gemarkeerd K2-stuk blijft minstens 36 oneven kernwerkingen met exact 31 QTM; een universele uitbreiding naar 82 is niet bewezen. Geen conclusie over willekeurige restopgaven of de puzzeldiameter.",
+      "status": "result"
+    },
+    {
+      "id": "fixed-pivot-bank-sixteen-case-coverage-audit",
+      "date": "2026-12-30T08:44:32Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Computationele dekking en grens van hergebruik van dezelfde lokale constructiefamilie",
+      "summary": "De producent rapporteert fysieke replay van 1.312 elfzettenblokken over zestien doelcombinaties. Een aparte geprojecteerde telling geeft voor elk geval 12 kernwerkingen bij tien QTM en 82 bij elf QTM, met respectievelijk 14.515.200 en 5.109.350.400 geldige woorden. Van 41.990.400 geordende restparen voldoen slechts zestien aan alle veertien noodzakelijke kostenvoorwaarden van deze specifieke vaste constructiefamilie. Dat beperkt hergebruik met uitsluitend gewijzigde buitenpaden, maar sluit andere woorden of aswisselingen niet uit. De telling en fysieke replay zijn producentresultaten met vastgepinde uitvoeringslogs, niet onafhankelijk herhaald. Geen globale primitieve optimaliteit of nieuwe universele bovengrens.",
+      "status": "active"
     }
   ]
 }
