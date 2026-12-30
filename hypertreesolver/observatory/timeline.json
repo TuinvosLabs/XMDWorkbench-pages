@@ -3292,6 +3292,33 @@
       "title": "Expliciete recepten voor drie moeilijke tekenfamilies",
       "summary": "Voor de drie gevallen die in de R64-catalogus met profiel (1,2,2,2,3) minimaal vijf groepen vereisen, reproduceert een afzonderlijke producentcontrole alle zestien even tekenpatronen per geval. Uit 39 genormaliseerde lokale bouwstenen zijn 48 geordende recepten teruggelezen en op 116.640 getekende markeringen gecontroleerd. Alle 48 omgekeerde producten missen hun doel; een pariteitstoets omvat 5.760 generator-tekengevallen. Zes aanvullende Lean-modules met 109 verwachte rapporten zijn voorbereid. Dit betreft drie specifieke volgorde- en doelpermutatiegevallen van de bestaande 30-QTM-constructie, niet een universele kernstelling. Formele compilatie en volledige indexering blijven open.",
       "status": "active"
+    },
+    {
+      "id": "middle-cap-parity-saturated-minima",
+      "date": "2026-12-30T19:56:20Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Eén constructie certificeert meerdere middenzetplafonds",
+      "summary": "Voor vijf lichte relatieve K1-paren en een voorgeschreven kern levert een spreidingsgetuige van lengte 40−m met m middenzetten het minimum bij exact m en bij plafonds m en m+1 met spreiding. Voor m=14 of 15 geldt de prijs ook zonder beide beperkingen. De producent registreert 230.400 combinaties van asvolgorde en getekende kern en 559.872.000 fysieke markeringsvergelijkingen. Bij 27.189 combinaties is 26 QTM en bij 3.211 is 25 QTM onbeperkt scherp volgens de afleiding; de overige 200.000 zijn niet als onbeperkt optimaal vastgesteld. De tweede telmethode reproduceert de beide eindpuntaantallen met dezelfde lokale catalogus. Geen algemene afstandsgrens of bewijs van volledige catalogusdekking.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-success-3350",
+      "date": "2026-12-30T20:41:23Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Volledige incrementele controle van 3.350 rapporten geslaagd",
+      "summary": "De afgeronde incrementele verificatie van 271 modules slaagt zonder falende of geblokkeerde modules. Drie modules en 29 rapporten zijn nieuw gecontroleerd; 268 modules en 3.321 rapporten zijn hergebruikt. Alle negen nieuwe verklaringen voor de middenzetplafonds zijn in de uitvoer bevestigd. Dit is een geslaagde incrementele bundel, geen nieuwe schone hercompilatie. De eindige universele dekking en formele toelating blijven afzonderlijke open vragen; de telling wordt niet bij eerdere bundels opgeteld.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-parity-price-relaxed-spread",
+      "date": "2026-12-30T20:55:59Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Pariteitsprijs zonder verplichte spreiding",
+      "summary": "Voor vijf lichte relatieve K1-paren leidt de producent voor fysieke woorden de ongelijkheid 3L+M≥90 en gelijke pariteit van lengte L en middenzetcount M af. Bij een specifiek doel met dezelfde voorgeschreven kern dalen de kosten bij twaalf middenzetten van 28 QTM met spreiding naar 26 QTM zonder spreiding. Twee tellingen binnen dezelfde lokale catalogus geven 7.030 combinaties van volgorde en kern bij twaalf middenzetten en 27.189 bij veertien, met 1.285 overlap. De unie van 32.934 combinaties heeft volgens de afleiding onbeperkt minimum 26 QTM; de 3.211 oneven combinaties met minimum 25 QTM zijn disjunct. Dit zijn geen aantallen verschillende fysieke toestanden. De producent registreert 453.990 replays en 1.103.195.700 markeringsvergelijkingen. De nieuwe Lean-bron is nog niet gecompileerd; geen algemene afstandsgrens of volledige dekking.",
+      "status": "active"
     }
   ]
 }
