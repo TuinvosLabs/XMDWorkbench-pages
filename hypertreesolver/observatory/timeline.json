@@ -3175,6 +3175,24 @@
       "title": "Volledige laagwerkingen en de prijs van spreiding",
       "summary": "Voor vijf gelijke lichte relatieve K1-paardoelen in de vaste vijf-dimensionale puzzel definieert iedere volgorde van de vijf blokken een volledig relatief doel. Zes gekozen K2-markeringen onderscheiden alle 120 volgorden; minimaliteit van zes is niet aangetoond. Voor elk van deze specifieke doelen leidt de producent minima af van 25 QTM met vrije kern, 26 met identieke kern, 28 bij exact tien middenzetten en 30 bij exact tien middenzetten met minstens één middenzet op iedere lichaamsas. De laatste twee minima gelden ook met identieke kern. De geregistreerde afzonderlijke replay controleert 480 woorden op alle 2.430 getekende markeringen per woord, in totaal 1.166.400 vergelijkingen. De ondergrenzen gebruiken twee gewogen afstanden en pariteit; bij positieve middentellers op alle vijf lichaamsassen geldt N+M≥40. Lichaamsassen draaien mee en zijn niet hetzelfde als vaste wereldassen. De nieuwe Lean-bronnen zijn nog niet formeel gecontroleerd; geen willekeurige K2-opdracht, universele voorgeschreven kern of diameterclaim. De formeel bewezen zware grens en de garantie van 36 oneven kernwerkingen blijven ongewijzigd.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-body-support-price",
+      "date": "2026-12-30T15:00:15Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Exacte spreidingsprijs voor een klasse lichte K1-paren",
+      "summary": "Voor vijf volledig georiënteerde lichte relatieve K1-paren met lokale afstanden (3,3,2) en zonder gemeenschappelijke eerste kortste stap leidt de producent bij vrije kern af: N(M,T)=max(30+M−4T,30+2T−M), met M het exacte aantal middenzetten en T het aantal gebruikte gedecodeerde lichaamsnormalen. Geldig voor M=T=0 of 1≤T≤min(5,M). Bij tien middenzetten zijn de minima voor één tot vijf gebruikte lichaamsnormalen respectievelijk 36, 32, 28, 28 en 30 QTM. De lokale toets onderscheidt 144 geschikte kaderparen uit 36.864 en controleert 552.960 afsnijdingsvergelijkingen. De geregistreerde fysieke proef bevat 287 replays, telkens 2.430 markeringsvergelijkingen, voor een specifiek herhaald paar. Bij één gebruikte lichaamsnormaal en identieke kern zijn even M en 30+M QTM nodig; bij M=10 is dat 40 QTM. De constructie behoudt voor een vooraf gekozen blokvolgorde het bijbehorende volledige relatieve doel. Onafhankelijk voorgeschreven K2-doelen zijn niet algemeen gedekt. Producentafleiding en geregistreerde computationele toets; geen nieuwe formele Lean-verificatie of diameterclaim.",
+      "status": "active"
+    },
+    {
+      "id": "spread-equality-balanced-and-unbalanced",
+      "date": "2026-12-30T15:42:57Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Spreiding bij 30 QTM: evenwichtige en onevenwichtige profielen",
+      "summary": "Voor de 120 geordende volledige relatieve doelen van vijf gelijke lichte K1-paren, exact tien middenzetten en minstens één middenzet op iedere gedecodeerde lichaamsnormaal, leidt de producent een minimum van 30 QTM af met vrije of identieke kern. Een uniform blok bereikt alle 120 doelen met identieke kern; de geregistreerde replay controleert 291.600 markeringen zonder afwijkingen. Bij gelijkheid zijn slechts drie gesorteerde middentellerprofielen mogelijk: (1,1,2,3,3), (1,2,2,2,3) en (2,2,2,2,2). Voor de stijgende blokvolgorde bestaan ook voor beide onevenwichtige profielen fysieke getuigen met identieke kern. Een afzonderlijke potentiële controle omvat 73.728 toestanden en 2.654.208 gerichte kanten. De bewijsbundel telt 251 modules en 3.110 verwachte rapporten; 125 modules met 852 eerder geverifieerde rapporten zijn als ongewijzigd geregistreerd, de overige 126 modules en 2.258 rapporten wachten op controle. Geen algemene voorgeschreven-kern-, onafhankelijk tweede K2-stuk- of diameterclaim. De nieuwe Lean-bronnen zijn nog niet formeel geverifieerd.",
+      "status": "active"
     }
   ]
 }
