@@ -3220,6 +3220,33 @@
       "title": "Zeven vaste en 185 adaptieve kernkeuzes bij 28 QTM",
       "summary": "Voor dezelfde 120 geordende volledige relatieve doelen van vijf lichte K1-paren en exact tien middenzetten leidt de producent een minimum van 28 QTM af voor zeven specifieke voorgeschreven kernen, inclusief de identieke kern en de diagonale kern (+,-,-,-,-). Een afzonderlijke eindige potentiaalcontrole registreert 1.327.104 gerichte overgangen en ondersteunt de fysieke ondergrens zonder blokvorm aan concurrerende woorden op te leggen. Binnen de constructie met één aaneengesloten lichaamsblok per normaal geven 5.640 toewijzingen zeven kernen met een vaste keuze voor alle volgorden, 185 kernen met een mogelijk andere keuze per volgorde, 775 tot 934 per afzonderlijke volgorde en 960 in de vereniging over volgorden. Het bronregister rapporteert 840 expliciete woorden met 2.041.200 markeringsvergelijkingen en 22.200 adaptieve woorden op 5.394.600 plaatsen. De 185 zijn een computationeel onderbouwde bereikbaarheids-ondergrens voor ieder doel, niet een algemene bovengrens of een garantie voor alle 960 bij ieder doel. De nieuwe twaalf Lean-stellingen wachten op controle; de inventaris telt 253 modules en 3.135 verwachte rapporten. Geen onafhankelijk geverifieerde nieuwe universele afstand.",
       "status": "active"
+    },
+    {
+      "id": "formal-distance-joint-counter-verification-blocked",
+      "date": "2026-12-30T17:37:14Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Nieuwe partiële formele controle: fout in de gezamenlijke tellers",
+      "summary": "De incrementele controle van 254 modules met 3.140 verwachte rapporten is opnieuw niet succesvol afgerond. De uitvoer registreert een concrete rekenkundige bewijsfout bij de som van vijf afzonderlijke tellers. Tien rapporten uit een afzonderlijke module zijn zonder ongewenste axioma-afhankelijkheid gerapporteerd; de audit vermeldt 101 hergebruikte modules met 766 rapporten en 151 nog niet gestarte modules met 2.359 rapporten. De eerder afgewezen plaatsentelling is in deze uitvoering niet bereikt. Een broncorrectie is beschikbaar maar een nieuwe volledig geslaagde controle ontbreekt. De partiële resultaten worden niet opgeteld bij de laatst geverifieerde 852 rapporten; de universele kandidaat voor 82 kernwerkingen blijft open.",
+      "status": "active"
+    },
+    {
+      "id": "ten-middle-single-spread-profile-coverage",
+      "date": "2026-12-30T17:46:37Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Eén bezoekprofiel dekt 120 doelen en 960 kernen bij 30 QTM",
+      "summary": "Voor vijf lichte relatieve K1-paren in vijf dimensies, exact tien middenzetten op gedecodeerde lichaamsnormalen en alle vijf normalen positief bezocht, rapporteert de producent volledige constructieve dekking met het gesorteerde profiel (1,2,2,2,3). Voor elk van de 120 geordende volledige relatieve doelen en elk van de 960 kernen met even aspermutatie en even tekenpariteit zijn 115.200 woorden van 30 fysieke QTM en 139.968.000 positieve basisbeelden in het bronmanifest geregistreerd. De keuze van as en recept mag per doel en kern verschillen. Een afzonderlijke eindige toets van de telregels registreert 13.824.000 vergelijkingen. Zonder verplichte spreiding blijven bij 28 QTM 80 geordende bezoekprofielen over; de drie gesorteerde typen dekken samen 104.717 doel-kerncombinaties in het aaneengesloten blokmodel. De resterende 10.483 zijn open voor verweven woorden van 28 QTM. Het gaat om computationele producentresultaten; de algemene formele dekking en onafhankelijke heruitvoering ontbreken. De inventaris telt 255 modules en 3.144 verwachte rapporten. Geen universele afstand of claim voor twee onafhankelijke K2-doelen.",
+      "status": "active"
+    },
+    {
+      "id": "axis-specific-spread-certificates-shared-products",
+      "date": "2026-12-30T17:58:26Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Van 60 naar 51 lokale certificaatinstanties en gedeelde producten",
+      "summary": "Voor hetzelfde profiel (1,2,2,2,3), dezelfde 120 volledige relatieve doelen en 960 even-even kernwerkingen bij tien middenzetten en 30 fysieke QTM, registreert de producent een asafhankelijke catalogus met 51 lokale instanties in plaats van 60. De uitvoer controleert opnieuw 115.200 fysieke woorden en 139.968.000 positieve basisbeelden. Twaalf eenbezoekssleutels zijn noodzakelijk binnen de onderzochte catalogus; 51 is minimaal onder de voorwaarde van precies twaalf zulke sleutels, niet een algemeen bewezen catalogusminimum. Twaalf enkelvoudige representanten vervangen de oorspronkelijke sleuteltoetsen mits de terugkoppeling naar ieder doel behouden blijft. Een tegenvoorbeeld toont dat uitsluitend optienummers bijhouden onvoldoende is. Hergebruik van geordende deelproducten vermindert het aantal afzonderlijke samenvoegingen van 460.800 naar 134.125 bij de beste vaste boomvorm en naar 125.024 met adaptieve splitsing. Dat is een constructieve bovengrens voor certificaatomvang, geen optimaliteitsclaim voor splitsing, gemeten Lean-looptijd of lagere QTM. De drie nieuwe Lean-stellingen wachten op controle; de inventaris telt 256 modules en 3.147 verwachte rapporten.",
+      "status": "active"
     }
   ]
 }
