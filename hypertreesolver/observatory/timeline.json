@@ -3688,6 +3688,33 @@
       "title": "Volledig geslaagde incrementele controle van 3.845 stellingrapporten",
       "summary": "De oorspronkelijke uitvoeringslog bevestigt alle 338 modules, vijf nieuw gecompileerd en 333 hergebruikt. Alle 38 nieuwe unieke rapporten over beeldhergebruik (9), gerichte multipliciteiten (11), gedeelde controle van één profielverdeling (3), minimale maskers (7) en asbasis (8) gebruiken uitsluitend toegestane Lean-axioma's. De 333 hergebruiksleutels komen overeen met de geldige modules uit de vorige partiële bundel. Beide controlevarianten voor dezelfde concrete verdeling slagen; deze telt één keer. Afzonderlijke tijdmetingen vormen geen snelheidsbewijs. De latere acht rapporten over vrije-maskerankers vallen buiten de bundel. De overige 29 profielverdelingen en positieve kostencurvegetuigen blijven open. Geen schone hercompilatie, nieuwe fysieke QTM-grens of universele Full-afstand.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-six-position-signed-projection",
+      "date": "2026-12-31T10:59:56Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Zes vaste posities onderscheiden de geordende tekenklassen",
+      "summary": "De eindige producentcontrole reconstrueert alle 3.840 profielcellen en 1.688 verplichte tickets. Voor alle dertig afzonderlijke verdelingen zijn alle 56 vijftallen en 28 zestallen van posities onderzocht. De beste vijftallen onderscheiden samen slechts 390 van de 585 verplichte geordende tekenklassen; per verdeling zijn precies vier zestallen voldoende. De representatie gebruikt daarmee 3.510 in plaats van 4.680 posities bij één projectie per klasse. Een tegenvoorbeeld met 24 verschillende ongewijzigde rijen en acht betaalde ankers weerlegt een toets die uitsluitend de identiteit gebruikt. De lokale labelondergrens voor willekeurige banken wacht nog op Lean; de concrete succesvolle stroom met acht volledige controles is eerder gecontroleerd. Het minimum geldt voor vaste posities en geordende tekenrelaties, niet voor adaptieve vragen, vrije positiepermutaties, gezamenlijk geheugen of fysieke QTM.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-3850",
+      "date": "2026-12-31T11:43:02Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 3.850 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 339 van 341 succesvol behandelde modules, één nieuw gecompileerd en 338 hergebruikt. Alle vijf nieuwe rapporten over referenties, klassen en dekking vanuit een lege lijst gebruiken uitsluitend toegestane Lean-axioma's; alle 338 hergebruiksleutels komen overeen met de vorige volledig geslaagde incrementele bundel. De module voor de algemene kostenondergrens faalt en de afhankelijke lokale labelmodule is geblokkeerd; negen verwachte rapporten zijn uitgesloten. De laatste volledig geslaagde incrementele bundel blijft 3.845 rapporten. Geen schone hercompilatie, volledige formele profielindex of nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-all-thirty-profile-streams-replayed",
+      "date": "2026-12-31T11:46:46Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Alle dertig profielverdelingen als bewijsbron en eindige replay",
+      "summary": "De producentcontrole van de letterlijke nieuwe bewijsbronnen valideert alle 3.840 cellen en 1.688 tickets, inclusief de oorspronkelijke banktoets voor iedere hergebruikverwijzing. Over dertig afzonderlijke verdelingen volstaan 571 volledige controles en 1.117 verwijzingen, tegenover 585 volledige controles zonder de toegestane herschikkingen. De 28 wijzigingen liggen in zeven verdelingen. In een tweede concrete vergelijking daalt het aantal volledige controles van 23 naar 21 bij 64 tickets; alle vijftien echte deelverzamelingen van de vier aanpassingen falen voor de aangepaste stroom. Beide stromen weerleggen uniciteit van tekenkeuzes tot complement. De volledige index en alle nieuwe formele getuigen wachten nog op Lean; de eerder geverifieerde verdeling telt eenmaal. De prijstak en het indexbewijs zijn gescheiden. De beoogde fysieke ondergrens van 30 geldt uitsluitend voor het specifieke lichtere doel met vastgelegde voorwaarden en minder dan tien middenzetten; positieve getuigen voor de kostencurve ontbreken. Geen nieuwe fysieke QTM-grens, tijdmeting of volledige kubusafstand.",
+      "status": "active"
     }
   ]
 }
