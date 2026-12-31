@@ -3769,6 +3769,33 @@
       "title": "Exact 349 gezamenlijke woordparen bij 1.192 beeldcontroles",
       "summary": "Een eindig geheelgetallig certificaat sluit voor dezelfde 623 vragen binnen de vaste korte en droge banken het eerdere interval van 296 tot 355. Bij maximaal 1.192 volledige beeldcontroles zijn 349 verschillende woordparen noodzakelijk en voldoende over alle toegestane maskers. De positieve toewijzing gebruikt 516 korte en 676 droge controles op respectievelijk 78 en 182 rijen. Drie gevallen sluiten 348 paren uit met gehele marges van 1, 2 en 73; een tweede lezer en afwijzing van corrupte certificaten worden gerapporteerd. De nieuwe algemene Lean-telling en de concrete instantiëring van de volledige alternatievenlijsten zijn nog niet formeel gecontroleerd. Zonder beeldlimiet blijft 296 gelden; de 19 vragen zonder droge treffer blijven buiten deze uitkomst. Certificaatkosten, geen nieuwe fysieke QTM-grens.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-three-leaf-price-proof-minimum",
+      "date": "2026-12-31T14:04:24Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Drie bladeren noodzakelijk en voldoende in het vaste prijsbewijsmodel",
+      "summary": "Voor dezelfde 623 gezamenlijke vragen zijn 2.583 geordende opties, 1.253 mogelijke woordparen en 2.031 beeldtoetsen gereconstrueerd. Drie eindige fractionele getuigen sluiten een enkelvoudige binaire splitsing met twee strikte additieve prijsbladeren uit voor alle 3.284 afzonderlijke keuzes. Bij 21 keuzes zijn beide takken onvoldoende. De eerdere constructie met drie bladeren is haalbaar. De scherpe bladgrens geldt uitsluitend voor splitsingen op afzonderlijke betaalde elementen en één niet-negatieve additieve prijs per blad zonder extra sneden; geen algemene bewijscomplexiteitsgrens. De concrete controle is computationeel, niet formeel geïnstantieerd. Het minimum van 349 paren bij maximaal 1.192 beeldtoetsen blijft behouden; geen fysieke QTM-winst.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-3995",
+      "date": "2026-12-31T14:37:01Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 3.995 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 357 van 358 succesvol behandelde modules, één nieuw gecompileerd en 356 hergebruikt. Vier nieuwe algemene stellingen voor de gezamenlijke prijsrekening gebruiken uitsluitend toegestane Lean-axioma's; alle 356 hergebruiksleutels komen overeen met de vorige geslaagde bundel. Eén nieuwe module faalt en alle negen verwachte rapporten daarvan zijn uitgesloten; geen geblokkeerde modules. De laatste volledig geslaagde incrementele controle blijft 3.991 rapporten. De concrete instantiëring van de volledige alternatievenlijsten blijft open. Geen schone hercompilatie of nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-derived-price-three-case-certificate",
+      "date": "2026-12-31T14:43:45Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Afgeleide paarprijzen behouden de drie scherpe uitsluitingsgevallen",
+      "summary": "De paarprijzen kunnen binnen het onderzochte certificaatmodel uit vraagprijzen en beeldgewichten worden afgeleid, in plaats van als afzonderlijke tabellen te worden aangeleverd. De producent en een afzonderlijke voorwaartse lezer rapporteren dezelfde drie gehele marges van 1, 2 en 73 voor de uitsluiting van 348 paren, met 13 afgewezen negatieve controles. De gezamenlijke keuze met volledige getekende beelden en correcte uitsluiting van ongeldige alternatieven blijft essentieel; een tegenvoorbeeld toont dat het weglaten daarvan de prijsrekening ongeldig maakt. Het externe minimum blijft 349 woordparen bij maximaal 1.192 beeldcontroles voor de 623 vaste vragen. De nieuwe algemene Lean-bronnen en concrete koppeling aan de fysieke catalogus zijn nog niet formeel gecontroleerd. Certificaatvereenvoudiging, geen nieuwe fysieke afstand.",
+      "status": "active"
     }
   ]
 }
