@@ -3643,6 +3643,24 @@
       "title": "Partiële incrementele controle van 3.798 stellingrapporten",
       "summary": "De oorspronkelijke uitvoeringslog bevestigt 330 van 333 succesvol behandelde modules, twee nieuw gecompileerd en 328 hergebruikt. Alle 13 nieuwe rapporten over rijtoetsen en profielinventarisatie gebruiken uitsluitend toegestane Lean-axioma's. Eén module voor de ticketindex faalt en twee afhankelijke modules zijn geblokkeerd; 15 rapporten uit deze bundel zijn uitgesloten. De laatste volledig geslaagde incrementele bundel blijft 3.609 rapporten. De volledige profielindex, de algemene fysieke uitsluiting en de later geschreven bronstellingen blijven open; geen schone hercompilatie of universele Full-afstand.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-shortest-scanner-mask-24",
+      "date": "2026-12-31T09:39:47Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Kortste scannermasker en 104 facultatieve schermposities",
+      "summary": "Voor één verdeling met 128 profielcellen reconstrueert een afzonderlijke producentcontrole dezelfde 24 tickets uit acht volledige controles en zestien hergebruikverwijzingen. Beide vaste ticketlijsten verwerpen alle 129 afzonderlijke maskerbitwissels inclusief de eerste positie buiten de rijbreedte. Met een passend extra direct ticket slagen alle 104 afzonderlijke schermposities en ook hun gezamenlijke toevoeging. De geschreven algemene afleiding minimaliseert ticketlijstlengte tot het aantal gemiste schermtoetsen en karakteriseert, gegeven een geslaagde scan en de beschikbaarheid van een ticket op iedere schermtreffer, de toegestane maskers. Een abstract tegenvoorbeeld zonder die beschikbaarheidsvoorwaarde weerlegt de onvoorwaardelijke variant; de eindige toets omvat 8.519.398 gevallen. De zeven nieuwe Lean-rapporten zijn nog niet geverifieerd. Geen uniek ticket, minimaal aantal volledige controles, fysieke QTM-grens of volledige profielindex.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-3807",
+      "date": "2026-12-31T09:43:52Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 3.807 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 333 van 336 succesvol behandelde modules, drie nieuw gecompileerd en 330 hergebruikt. Alle negen nieuwe rapporten over ticketindex, tekenkeuzes en één concrete profielverdeling gebruiken uitsluitend toegestane Lean-axioma's; de 330 hergebruikte sleutels stemmen overeen met de vorige partiële bundel. De module voor beeldhergebruik faalt en twee afhankelijke modules zijn geblokkeerd; 23 verwachte rapporten zijn uitgesloten. De laatste volledig geslaagde incrementele bundel blijft 3.609 rapporten. De vergelijking van de twee controlevarianten, de latere maskerstellingen en de volledige profielindex blijven open. Geen schone hercompilatie, gemeten versnelling of universele Full-afstand.",
+      "status": "active"
     }
   ]
 }
