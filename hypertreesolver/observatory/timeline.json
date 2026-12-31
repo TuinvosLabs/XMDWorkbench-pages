@@ -3625,6 +3625,24 @@
       "title": "Getekende routevergelijking: meerdere geldige tekenkeuzes",
       "summary": "Een afzonderlijke producentcontrole met pariteitsvergelijkingen en alle 32 tekenkeuzes stemt overeen op 687.104 vergelijkingen binnen de vaste profielmaskers en ankerpolitiek. De 585 volledige controles en 1.103 hergebruikverwijzingen blijven behouden. Na vastzetten van één asteken blijven bij 98 verwijzingen twee geldige tekenkeuzes over. In 21 gevallen laat de multipliciteitstoets samen 60 extra keuzes toe die de geordende beeldvergelijking afwijst. Een unieke tekenkeuze mag dus niet worden verondersteld; gelijkheid van geordende beelden blijft een voldoende hergebruikvoorwaarde. Dit betreft gereduceerde combinatorische controles, geen fysieke QTM-grens, looptijdmeting of volledige profielindex. Zes nieuwe Lean-rapporten zijn nog niet geverifieerd.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-directed-tally-reuse-571",
+      "date": "2026-12-31T08:58:07Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gerichte multipliciteiten verlagen volledige routecontroles naar 571",
+      "summary": "Binnen de vaste profielmaskers, een lege beginlijst per verdeling en dezelfde asfuncties per anker rapporteert de producent bij toegestane herschikking van monsterposities een scherp minimum van 571 volledige controles en 1.117 verwijzingen. De 2.152 snelle toetsen blijven behouden. Ten opzichte van de eerdere 585 volledige controles zijn minimaal 28 celwijzigingen nodig om dit minimum te bereiken; bij precies 28 wijzigingen en één permutatie per gewijzigde cel zijn vijf verschillende niet-triviale positiepermutaties minimaal. Ongeoriënteerde multipliciteiten zijn onvoldoende. De herschikking verandert geen fysieke zet of woordlengte. Elf nieuwe Lean-rapporten en de volledige profielindex blijven open; geen gemeten tijdwinst, fysieke QTM-grens of algemene optimaliteitsclaim.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-3798",
+      "date": "2026-12-31T08:58:19Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 3.798 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 330 van 333 succesvol behandelde modules, twee nieuw gecompileerd en 328 hergebruikt. Alle 13 nieuwe rapporten over rijtoetsen en profielinventarisatie gebruiken uitsluitend toegestane Lean-axioma's. Eén module voor de ticketindex faalt en twee afhankelijke modules zijn geblokkeerd; 15 rapporten uit deze bundel zijn uitgesloten. De laatste volledig geslaagde incrementele bundel blijft 3.609 rapporten. De volledige profielindex, de algemene fysieke uitsluiting en de later geschreven bronstellingen blijven open; geen schone hercompilatie of universele Full-afstand.",
+      "status": "active"
     }
   ]
 }
