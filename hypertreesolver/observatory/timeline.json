@@ -3436,6 +3436,42 @@
       "title": "Getekende halve middensporen bevestigen de identiteitsuitsluiting",
       "summary": "Een afzonderlijke eindige producenttoets koppelt geordende halve middensporen met dezelfde lokale keuzes en getekend kader. Bij de twee noodzakelijke profielen voor vijf lichte K1-paren en 28 QTM zijn er 1.232 en 111.456 passende combinaties zonder tekencontrole, maar nul met volledige tekencontrole. De 1.382 en 57.210 sleutels per richting zijn zoekrepresentaties, geen fysieke toestanden. Negatieve controles tonen dat het weglaten van de steunvoorwaarde foutieve treffers geeft. Dit ondersteunt de eerdere uitsluiting van identiteitskern bij zes of acht middenzetten; geen onafhankelijke peerreview of volledige fysieke dekking van aanvullende K2-eisen. De 19 nieuwe Lean-rapporten en de formalisering van de eindige uitsluiting staan nog open.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-shared-cap-interval-catalog-514",
+      "date": "2026-12-31T01:57:48Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gedeelde plafondbewijzen voor 514 twee-stuksvragen",
+      "summary": "Voor vijf lichte relatieve K1-paren, identiteitskern en twee volledig gemarkeerde K2-stukken dekt een eindige producentcontrole 1.696 vragen met een getuige van 30 QTM zonder middenzetten en 642 vragen met gepaarde getuigen van 28 QTM bij tien en 26 QTM bij twaalf middenzetten. De doorsnede telt 514 van de 4.245 catalogusvragen, waaronder 330 uit de eerdere selectie van 717 en alle 61 eerder uitgewerkte plafondtrappen. De overige 184 liggen buiten die selectie. De 241 verschillende geselecteerde woorden ondersteunen de drie kostenplafonds (0–9, 10–11 en vanaf 12) door dezelfde intervalregel en de eerdere afgeleide ondergrenzen. De dekking is beperkt tot de woordenbank; ontbreken van een getuige is geen onbereikbaarheidsbewijs. De eindige uitsluiting blijft buiten Lean; vier nieuwe rapporten wachten op controle bij dit checkpoint. Geen universele afstandsclaim.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-3550",
+      "date": "2026-12-31T02:05:09Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële formele controle: 3.550 stellingrapporten",
+      "summary": "Een incrementele controle van 293 modules behandelt 292 succesvol, met vier nieuw gecompileerde en 288 hergebruikte modules. De oorspronkelijke uitvoeringslog bevestigt 3.550 rapporten, waaronder 24 nieuwe geldige rapporten over onderbroken blokken, kernplafonds, vervangingsbanden en twee gemarkeerde stukken. Eén module voor de identiteitskern faalt; alle acht rapporten van die module zijn uitgesloten, waaronder vier met een ongeoorloofde herstelaxioma-afhankelijkheid. Geen geblokkeerde modules. Geen schone hercompilatie of volledig geslaagde bundel.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-3595",
+      "date": "2026-12-31T02:46:17Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Geslaagde incrementele formele controle van 3.595 rapporten",
+      "summary": "De opvolgende Lean-controle behandelt alle 298 modules succesvol, waarvan zes nieuw gecompileerd en 292 hergebruikt. De oorspronkelijke uitvoeringslog bevestigt 3.595 stellingrapporten, inclusief 45 nieuwe rapporten met uitsluitend toegestane Lean-axioma's. De vorige falende identiteitskernmodule is gerepareerd; ook de abstracte geordende middensporen en plafondintervalregel zijn gecontroleerd. Voor één specifiek doel met vijf lichte relatieve K1-paren en twee volledig gemarkeerde K2-stukken is het vrije minimum 25 QTM en het minimum bij identiteitskern 26 QTM, met precies de even lengtes vanaf 26. De getuige van 26 gebruikt veertien middenzetten. Geen schone hercompilatie, geen formele verificatie van alle eindige catalogusuitsluitingen of universele Full-afstand.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-ordered-plane-obstructions-28800",
+      "date": "2026-12-31T02:49:19Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Twee algebraïsche uitsluitingsregels dekken alle 28.800 zeslettersporen",
+      "summary": "Een afzonderlijke eindige controle onderzoekt de getekende middensporen voor vijf lichte relatieve K1-paren met identiteitskern. Bij zes middenletters met twee actieve normalen dekken een unieke kruising van een assenscheiding en twee gelijkgerichte draaien op een geïsoleerd vlak respectievelijk 23.760 en 5.040 van de 28.800 gelabelde geordende sporen. Een afzonderlijke recursie op getekende kaders vindt nul identiteitstreffers voor 154 zesletter- en 2.510 achtlettermultisets; symmetriereductie houdt respectievelijk één en 49 vertegenwoordigers over. Bij acht letters laten de eenvoudige multisetregels 1.290 gevallen open. Deze aantallen zijn gereduceerde zoekrepresentaties, geen fysieke toestanden. Negen nieuwe formele rapporten en de algemene koppeling aan de fysieke uitsluiting staan open. Geen universele afstandsclaim.",
+      "status": "active"
     }
   ]
 }
