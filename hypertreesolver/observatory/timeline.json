@@ -3499,6 +3499,33 @@
       "title": "Adaptieve getekende kolommen rationaliseren de achtletteruitsluiting",
       "summary": "Een externe eindige toets van achtlettersporen in het onderzochte profiel met identiteitskern geeft 37.068 geordende splitsingen; respectievelijk 34.036, 2.972 en 60 vereisen minimaal één, twee of drie getekende kolommen voor gescheiden halve beeldverzamelingen. De 60 moeilijke splitsingen komen uit 30 multisets. Van de 1.290 resterende multisets kan bij 870 iedere ordening ergens met één kolom worden uitgesloten; bij 420 volstaat één kolom niet voor elke ordening. De verschuifbare snede en vier nieuwe formele modules met 36 verwachte rapporten zijn nog niet gecompileerd. Gereduceerde combinatorische representaties, geen fysieke toestanden of universele afstandsclaim.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-world-exchange-642",
+      "date": "2026-12-31T03:56:46Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Eén fysiek woord ondersteunt twee middenzetplafonds",
+      "summary": "Voor een geschikte keuze van twee middenletters met tegengestelde geordende raakassen behoudt een omzetting de volledige eindwerking, inclusief de kern: twee minder middenzetten tegen twee extra betaalde kwartslagen. De externe toets rapporteert 198 omzettingen op 78 bronwoorden en 481.140 markeringsvergelijkingen. Voor 642 geselecteerde vragen met vijf lichte relatieve K1-paren, twee volledig gemarkeerde K2-beelden en identiteitskern worden de hoge plafondminima 28 en 26 QTM ondersteund; voor 623 is ook de eerdere lage trap beschikbaar. Een afzonderlijk eindig telmodel geeft 516 respectievelijk 523 minimale beeldtoetsen voor 623 en 642 vragen binnen de vaste woordbank, niet minimale fysieke QTM. Geen universele dekking of optelling van lokale optima.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-3647",
+      "date": "2026-12-31T04:38:25Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 3.647 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 304 van 305 succesvol behandelde modules, vier nieuw gecompileerd en 300 hergebruikt. Er zijn 38 nieuwe rapporten met uitsluitend toegestane Lean-axioma's over getelde sneden, de fysieke woordomzetting en de zesletteruitsluiting. Eén falende module met vier uitgesloten rapporten; geen geblokkeerde modules. De laatste volledig geslaagde incrementele bundel blijft 3.609 rapporten. Geen schone hercompilatie of formeel bewijs van alle positieve catalogusinstanties.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-balanced-signed-cuts-7528",
+      "date": "2026-12-31T04:43:56Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gebalanceerde sneden reduceren de achtletteruitsluiting",
+      "summary": "Een externe eindige controle reduceert 37.068 geordende splitsingen tot 14.944 gebalanceerde splitsingen en vervolgens 7.528 na keuze van richting, inclusief 112 gelijke helften. Bij 7.078 volstaat één getekende kolom en bij 450 zijn er twee nodig. Bij 4.209 gekozen projecties overlappen de beelden zonder tekens. De volledige formele dekking van de achtletteruitsluiting blijft open. De reeds incrementeel gecontroleerde zesletteruitsluiting ondersteunt voor de specifieke lichte doelen met identiteitskern een minimum van 30 QTM bij plafonds nul tot en met zeven, mits een droge getuige voor dezelfde doelvoorwaarden bestaat. Gereduceerde combinatorische representaties, geen volledige fysieke toestanden of universele afstand.",
+      "status": "active"
     }
   ]
 }
