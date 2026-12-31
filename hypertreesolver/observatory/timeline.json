@@ -3841,6 +3841,42 @@
       "title": "Volgordegevoeligheid van de sequentiële prijsafleiding aangetoond",
       "summary": "De eindige controle fixeert 623 geselecteerde vragen, 54 richtingskeuzes, 128 doelbeelden en 265 woorden. Met dezelfde prijzen blijven de drie controlesommen 18.067, 12.608 en 71.697 in de oorspronkelijke volgorde behouden. Oplopende volgorde in de beperkte bank geeft 17.969, 12.558 en 71.354; omgekeerde volgorde geeft 17.862, 12.514 en 71.034. Zelfs een beperkte verplaatsing van één vraag kan de uitsluitingsrekening verzwakken. Dit weerlegt volgorde-onafhankelijkheid bij vaste prijzen, niet het bestaan van andere prijsgetuigen. De drie nieuwe algemene Lean-modules zijn geschreven maar hun 19 rapporten nog niet geverifieerd; de concrete prijsinstantiëring en haalbaarheid van 354 blijven open. Geen claim over universele catalogusdekking, fysieke QTM-optimaliteit of volledige kubus.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-excluded-tests-exact-1194",
+      "date": "2026-12-31T16:57:35Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Exact 1.194 beeldcontroles nodig bij dubbele uitsluiting",
+      "summary": "Voor de vaste korte en droge certificaatbanken, 623 lichte vragen, identiteitskern en twee volledige K2-beelden per vraag is het eerdere open geval beslist. Zonder beide eerder aangewezen beeldcontroles is geen geldige selectie mogelijk bij hoogstens 1.192 controles, ongeacht het aantal woordparen. Vier eindige gehele uitsluitingsrekeningen sluiten ook 1.193 uit. Een volledig fysiek gecontroleerde bankselectie met 516 korte en 678 droge beeldcontroles en 387 woordparen toont dat 1.194 scherp is. Het minimale aantal woordparen bij 1.194 blijft open. Met alleen de eerste controle uitgesloten blijft 349 woordparen bij 1.192 scherp. De nieuwe algemene Lean-bron is nog niet geverifieerd. Dit betreft certificaatoptimaliteit binnen de vaste banken, geen nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-4039",
+      "date": "2026-12-31T17:25:34Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 4.039 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 362 van 364 succesvol behandelde modules, één nieuw gecompileerd en 361 hergebruikt. Zestien nieuwe unieke rapporten over fysieke woordreplay, volledige oriëntatie en een onjuist kader gebruiken uitsluitend toegestane Lean-axioma's; alle 361 hergebruiksleutels komen overeen met de vorige bundel. Eén module faalt en één is geblokkeerd; alle dertien verwachte rapporten daarvan zijn uitgesloten. De laatste volledig geslaagde incrementele controle blijft 4.023 rapporten. Geen schone hercompilatie of nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-fixed-owner-price-check",
+      "date": "2026-12-31T17:49:20Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Vaste prijsbijdragen afzonderlijk controleerbaar gemaakt",
+      "summary": "Voor de 623 vaste lichte vragen en dezelfde certificaatbanken zijn de eerder volgordegevoelig afgeleide bedragen nu vastgelegd als per-vraag bijdragen. De eindige terugleescontrole verifieert 1.246 rijlijsten, 2.603 rijvermeldingen en 7.748 gehele prijsongelijkheden, inclusief de vijf extra opties van de verruimde ondergrenstoets. Drie afzonderlijke foutinjecties worden gedetecteerd. Verificatie van vaste bijdragen kan in andere volgorde plaatsvinden; dit bewijst geen volgorde-onafhankelijkheid van de oorspronkelijke afleiding. De concrete formele controle van rij-insluiting en financiering voor alle vragen blijft open, evenals de veertien nieuwe Lean-rapporten. Geen universele catalogusdekking of nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-4052",
+      "date": "2026-12-31T17:55:36Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 4.052 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 364 van 368 succesvol behandelde modules, twee nieuw gecompileerd en 362 hergebruikt. De eerder falende algemene module voor volledige beeldtoetsing en de module voor de verruimde ondergrenstoets zijn geslaagd; alle dertien nieuwe unieke rapporten gebruiken uitsluitend toegestane Lean-axioma's. Alle 362 hergebruiksleutels komen overeen met de vorige partiële bundel. Eén volgende module voor de vaste vraagvolgorde faalt en drie afhankelijke modules zijn geblokkeerd; alle 24 verwachte rapporten daarvan zijn uitgesloten. De laatste volledig geslaagde incrementele controle blijft 4.023 rapporten. Geen schone hercompilatie of nieuwe fysieke QTM-grens.",
+      "status": "active"
     }
   ]
 }
