@@ -3742,6 +3742,33 @@
       "title": "Volledig geslaagde incrementele controle van 3.934 stellingrapporten",
       "summary": "De oorspronkelijke uitvoeringslog bevestigt 352 succesvol behandelde modules, 13 nieuw gecompileerd en 339 hergebruikt. Alle 84 nieuwe unieke rapporten gebruiken uitsluitend toegestane Lean-axioma's. De prijsafleiding is hersteld en de formele index bevat nu alle dertig profielverdelingen. De gecontroleerde ondergrens van 30 fysieke kwartslagen geldt voor de specifieke lichte doelen met vaste voorwaarden en minder dan tien middenzetten; de algemene spaarzame dekkingsstelling slaagt onder haar afzonderlijke positieve getuigenvoorwaarden. De concrete koppeling van de tweestuksvragen aan die voorwaarden is niet door deze bundel gecontroleerd. Geen schone hercompilatie, universele voorgeschreven kern of volledige kubusafstand.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-joint-bank-pairs-fixed-mask-355",
+      "date": "2026-12-31T13:01:19Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gedeelde woordparen bij gelijkblijvende beeldcontrole",
+      "summary": "Voor dezelfde 623 lichte vragen met identiteitskern daalt het scherpe minimum voor de afzonderlijk vastgelegde maskers van 379 naar 355 gezamenlijke woordparen na 21 vervangingen, met behoud van 1.192 volledige beeldcontroles. Zonder beeldlimiet zijn binnen de vaste banken 296 paren nodig en voldoende. Paarsgewijze overlap garandeert geen gemeenschappelijke rij voor drie vragen; ook gelijke posities zonder volledige getekende oriëntatie zijn onvoldoende. Twee concrete woorden delen dertien volledige beelden. De eindige controles zijn producer- en afzonderlijke lezersresultaten; de optimale selectie over alle maskers met dezelfde beeldprijs is op dit checkpoint nog open. Geen fysieke QTM-reductie.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-pass-3991",
+      "date": "2026-12-31T13:44:22Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Volledig geslaagde incrementele controle van 3.991 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 356 succesvol behandelde modules, vier nieuw gecompileerd en 352 hergebruikt. Alle 57 nieuwe unieke rapporten gebruiken uitsluitend toegestane Lean-axioma's; alle 352 hergebruiksleutels komen overeen met de vorige geslaagde bundel. De concrete tweestuksvraag en iedere selectie uit dertien vastgelegde volledige beelden hebben onder vijf lichte paardoelen en identiteitskern een formeel gecontroleerd exact minimum van 30 fysieke kwartslagen bij minder dan tien toegestane middenzetten, 28 bij tien of elf en 26 vanaf twaalf. De classificatie van de elf aanvullende plaatsen als K2 is afzonderlijk eindig gecontroleerd. De tegenproef bevestigt dat volledige beelden en kern zonder de pooldoelen onvoldoende zijn. Geen schone hercompilatie, universele voorgeschreven kern of volledige kubusafstand.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-two-bank-exact-349-at-1192",
+      "date": "2026-12-31T13:49:20Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Exact 349 gezamenlijke woordparen bij 1.192 beeldcontroles",
+      "summary": "Een eindig geheelgetallig certificaat sluit voor dezelfde 623 vragen binnen de vaste korte en droge banken het eerdere interval van 296 tot 355. Bij maximaal 1.192 volledige beeldcontroles zijn 349 verschillende woordparen noodzakelijk en voldoende over alle toegestane maskers. De positieve toewijzing gebruikt 516 korte en 676 droge controles op respectievelijk 78 en 182 rijen. Drie gevallen sluiten 348 paren uit met gehele marges van 1, 2 en 73; een tweede lezer en afwijzing van corrupte certificaten worden gerapporteerd. De nieuwe algemene Lean-telling en de concrete instantiëring van de volledige alternatievenlijsten zijn nog niet formeel gecontroleerd. Zonder beeldlimiet blijft 296 gelden; de 19 vragen zonder droge treffer blijven buiten deze uitkomst. Certificaatkosten, geen nieuwe fysieke QTM-grens.",
+      "status": "active"
     }
   ]
 }
