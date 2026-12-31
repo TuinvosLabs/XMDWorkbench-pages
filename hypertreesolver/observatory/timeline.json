@@ -3796,6 +3796,33 @@
       "title": "Afgeleide paarprijzen behouden de drie scherpe uitsluitingsgevallen",
       "summary": "De paarprijzen kunnen binnen het onderzochte certificaatmodel uit vraagprijzen en beeldgewichten worden afgeleid, in plaats van als afzonderlijke tabellen te worden aangeleverd. De producent en een afzonderlijke voorwaartse lezer rapporteren dezelfde drie gehele marges van 1, 2 en 73 voor de uitsluiting van 348 paren, met 13 afgewezen negatieve controles. De gezamenlijke keuze met volledige getekende beelden en correcte uitsluiting van ongeldige alternatieven blijft essentieel; een tegenvoorbeeld toont dat het weglaten daarvan de prijsrekening ongeldig maakt. Het externe minimum blijft 349 woordparen bij maximaal 1.192 beeldcontroles voor de 623 vaste vragen. De nieuwe algemene Lean-bronnen en concrete koppeling aan de fysieke catalogus zijn nog niet formeel gecontroleerd. Certificaatvereenvoudiging, geen nieuwe fysieke afstand.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-serial-price-order-and-exclusion-floor-354",
+      "date": "2026-12-31T15:05:37Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Eén gezamenlijke vraagvolgorde en een sterkere conditionele ondergrens",
+      "summary": "Voor de 623 vaste lichte vragen vervangt één vraagvolgorde de drie afzonderlijke vraagprijslijsten. De eindige voorwaartse toets reproduceert de drie gehele uitsluitingsmarges en het scherpe minimum van 349 woordparen bij maximaal 1.192 volledige beeldtoetsen. Zonder beide aangewezen droge toetsen zijn minstens 354 paren nodig; een oplossing met 354 is niet aangetoond. De positieve selectie met 349 gebruikt één van die twee toetsen. Een abstract tegenvoorbeeld toont dat sequentiële prijsafleiding zelfs over alle volgordes niet iedere gelijktijdige prijsoplossing kan terugvinden. Zes algemene Lean-rapporten wachten op dit checkpoint nog op verificatie; de concrete cataloguskoppeling blijft open. Certificaatkosten, geen nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-full-image-forward-inverse-option-check",
+      "date": "2026-12-31T15:40:18Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Voorwaartse en inverse beeldcontrole bevestigen alle gezamenlijke opties",
+      "summary": "Voor 623 gezamenlijk gedekte lichte vragen met 128 verschillende volledige doelbeelden bevestigen twee rekenrichtingen alle 33.920 rij-doeltoetsen en de 2.583 geordende opties; zeven corrupte bitvarianten worden afgewezen. Alleen eindplaatsen vergelijken levert bij 519 vragen 7.275 extra vraag-paarcombinaties op; 477 andere vragen lijken daardoor ten onrechte gezamenlijk gedekt. Ook het weglaten van één geldige optie kan de prijsrekening ongeldig maken. De controles gebruiken dezelfde catalogus en vaste woordbanken; zij bewijzen de volledigheid van de catalogus zelf niet. De 25 nieuwe Lean-rapporten en de concrete formele tabelkoppeling zijn nog open. Geen nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-pass-4023",
+      "date": "2026-12-31T15:46:34Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Volledig geslaagde incrementele controle van 4.023 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 361 succesvol behandelde modules, vier nieuw gecompileerd en 357 hergebruikt. Alle 28 nieuwe unieke rapporten gebruiken uitsluitend toegestane Lean-axioma's; alle 357 hergebruiksleutels komen overeen met de vorige partiële bundel. De eerder falende module voor de algemene prijsrekening is hersteld; ook de algemene stellingen voor voorafbetaling, afgeleide paarprijzen en sequentiële prijsafleiding zijn gecontroleerd. De concrete instantiëring van de volledige fysieke alternatievenlijsten blijft open. De later geschreven bronnen voor volledige beeldtoetsing vallen buiten deze bundel. Geen schone hercompilatie of nieuwe fysieke QTM-grens.",
+      "status": "active"
     }
   ]
 }
