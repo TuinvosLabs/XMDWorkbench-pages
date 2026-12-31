@@ -3553,6 +3553,33 @@
       "title": "Onafhankelijke halve volgordes en volledige dekking van de vaste celbank",
       "summary": "De eindige controle van 389 cellen omvat 140.352 volgordeparen, waaronder 1.872 in vier cellen met gelijke helften. Een afzonderlijk tegenvoorbeeld met 24 afwijzingen op de diagonaal maar vier overeenkomsten onder 576 onafhankelijke paren weerlegt de algemene verkorting tot gelijke volgordes; het voorbeeld is geen claim over een toegestaan fysiek profiel. Van 16.896 positietoewijzingen voldoen 2.600 aan de indexvoorwaarde; zonder omwisseling mist de opgeslagen volgorde er 1.264. Elke afzonderlijke celverwijdering laat een gat in deze vaste bank. Geen optimum over alternatieve tabellen, geen nieuwe fysieke QTM-grens. De nieuwe formele tabelconstructies wachten op compilatie.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-closed-axis-projection-9-rows",
+      "date": "2026-12-31T05:56:27Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gesloten asprojecties verkleinen de achtlettertoets",
+      "summary": "Voor negen van de 66 getekende vertegenwoordigers vervangen vijf gedeelde projectielijsten met 66 volgordevermeldingen de 30 maskercellen met 1.440 halve volgordevermeldingen. De eindige toets omvat 20.916 verschillende volledige volgordes. Voor de overige 57 rijen blijven 359 cellen; 277 worden korter, van 17.232 naar 10.653 halve volgordevermeldingen. Projectie vereist geslotenheid van de gekozen assen; een tegenvoorbeeld toont dat weglaten van kruisende letters een identiteit verkeerd kan classificeren. Beide halve volgordes blijven onafhankelijk. Elf nieuwe Lean-rapporten wachten op controle. Dit meet combinatorisch controlewerk, geen fysieke QTM of nieuwe universele afstand.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-signed-bank-66-short-profile-3840",
+      "date": "2026-12-31T06:44:56Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Bronconstructies voor 66 tabelrijen en gereduceerde profielindex",
+      "summary": "De producent heeft Lean-bronnen voor alle 66 tabelrijen geschreven: negen gesloten rijen, één uitgewerkte maskerafleiding en 56 resterende rijen. Een afzonderlijke eindige teruglezing bevestigt 712 gesloten projecties bij 356 cellen; de audit verwerpt 389 bitwijzigingen en vindt voor alle 37 opgeslagen dubbele maskers geen vaste enkelvoudige scheidingskolom. Alleen de profielmultipliciteiten worden genormaliseerd, niet de volgorde van fysieke acties. Van 51.840 profielrepresentaties blijven 3.840 over, waarvan 2.152 snelle uitsluitingen en 1.688 routes naar de bestaande 66 rijen. Eén routeproef slaagt extern met vier afgewezen negatieve controles. De 76 nieuwe formele rapporten en de algemene koppeling van de profielindex aan de tabel wachten op bewijscontrole; positieve getuigen en gezamenlijke beelddekking blijven afzonderlijk open. Geen nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-3676",
+      "date": "2026-12-31T06:55:45Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 3.676 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 309 van 315 succesvol behandelde modules, twee nieuw gecompileerd en 307 hergebruikt. Veertien nieuwe rapporten over achtletterprofielen en getekende representantentabellen gebruiken uitsluitend toegestane Lean-axioma's. Eén module voor volgordelidmaatschap faalt en vijf afhankelijke modules zijn geblokkeerd; 33 verwachte rapporten zijn niet meegeteld. De laatste volledig geslaagde incrementele bundel blijft 3.609 rapporten. De algemene profielindex en de concrete volledige achtletteruitsluiting zijn niet formeel afgerond. Geen schone hercompilatie.",
+      "status": "active"
     }
   ]
 }
