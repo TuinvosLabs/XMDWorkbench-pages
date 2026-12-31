@@ -3715,6 +3715,33 @@
       "title": "Alle dertig profielverdelingen als bewijsbron en eindige replay",
       "summary": "De producentcontrole van de letterlijke nieuwe bewijsbronnen valideert alle 3.840 cellen en 1.688 tickets, inclusief de oorspronkelijke banktoets voor iedere hergebruikverwijzing. Over dertig afzonderlijke verdelingen volstaan 571 volledige controles en 1.117 verwijzingen, tegenover 585 volledige controles zonder de toegestane herschikkingen. De 28 wijzigingen liggen in zeven verdelingen. In een tweede concrete vergelijking daalt het aantal volledige controles van 23 naar 21 bij 64 tickets; alle vijftien echte deelverzamelingen van de vier aanpassingen falen voor de aangepaste stroom. Beide stromen weerleggen uniciteit van tekenkeuzes tot complement. De volledige index en alle nieuwe formele getuigen wachten nog op Lean; de eerder geverifieerde verdeling telt eenmaal. De prijstak en het indexbewijs zijn gescheiden. De beoogde fysieke ondergrens van 30 geldt uitsluitend voor het specifieke lichtere doel met vastgelegde voorwaarden en minder dan tien middenzetten; positieve getuigen voor de kostencurve ontbreken. Geen nieuwe fysieke QTM-grens, tijdmeting of volledige kubusafstand.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-sparse-positive-image-cover-1192",
+      "date": "2026-12-31T12:01:46Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Minimum van 1.192 volledige beeldcontroles in twee vaste banken",
+      "summary": "Voor dezelfde 623 lichte identiteitsvragen zijn 516 korte en 676 droge volledige K2-beeldcontroles noodzakelijk en voldoende binnen de twee vastgelegde banken. De selectie gebruikt 260 rijen tegenover 265 beschikbare rijen; eerder waren 1.232 beeldcontroles nodig. Een gehele gewichtsrekening bewijst de ondergrens in beide takken. Afzonderlijke beelddekking per stuk kan slagen terwijl geen gemeenschappelijke rij resteert. Er zijn 76 geldige enkelvoudige vervangingen; de selectie is niet uniek. Dit is een minimum van certificaatcontroles binnen de vaste banken, geen nieuw fysiek QTM-minimum. De 19 vragen zonder droge treffer blijven open.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-joint-two-image-witness-and-pole-counterexample",
+      "date": "2026-12-31T12:40:22Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gezamenlijke getuigen voor één lichte tweestuksvraag",
+      "summary": "Een afzonderlijke eindige lezer bevestigt voor één lichte vraag met vaste identiteitskern een kort woord van 26 fysieke kwartslagen met twaalf middenzetten en een droog woord van 30 zonder middenzetten, beide met de vereiste twee volledige K2-beelden en alle K1-polen. De beide banken hebben elk precies één gezamenlijke rij voor deze vraag. Bij 30 van 56 enkelvoudige zetomkeringen blijven beide K2-beelden en de kern gelijk, maar alle 56 missen minstens één K1-doel. De concrete formele koppeling aan de kostentrap wacht nog op Lean; de positieve getuigen alleen bewijzen geen minimum. De overige 622 gezamenlijke vragen en de 19 zonder droge treffer blijven afzonderlijke verplichtingen.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-pass-3934",
+      "date": "2026-12-31T12:44:22Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Volledig geslaagde incrementele controle van 3.934 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 352 succesvol behandelde modules, 13 nieuw gecompileerd en 339 hergebruikt. Alle 84 nieuwe unieke rapporten gebruiken uitsluitend toegestane Lean-axioma's. De prijsafleiding is hersteld en de formele index bevat nu alle dertig profielverdelingen. De gecontroleerde ondergrens van 30 fysieke kwartslagen geldt voor de specifieke lichte doelen met vaste voorwaarden en minder dan tien middenzetten; de algemene spaarzame dekkingsstelling slaagt onder haar afzonderlijke positieve getuigenvoorwaarden. De concrete koppeling van de tweestuksvragen aan die voorwaarden is niet door deze bundel gecontroleerd. Geen schone hercompilatie, universele voorgeschreven kern of volledige kubusafstand.",
+      "status": "active"
     }
   ]
 }
