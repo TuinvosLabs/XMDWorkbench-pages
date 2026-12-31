@@ -3823,6 +3823,24 @@
       "title": "Volledig geslaagde incrementele controle van 4.023 stellingrapporten",
       "summary": "De oorspronkelijke uitvoeringslog bevestigt 361 succesvol behandelde modules, vier nieuw gecompileerd en 357 hergebruikt. Alle 28 nieuwe unieke rapporten gebruiken uitsluitend toegestane Lean-axioma's; alle 357 hergebruiksleutels komen overeen met de vorige partiële bundel. De eerder falende module voor de algemene prijsrekening is hersteld; ook de algemene stellingen voor voorafbetaling, afgeleide paarprijzen en sequentiële prijsafleiding zijn gecontroleerd. De concrete instantiëring van de volledige fysieke alternatievenlijsten blijft open. De later geschreven bronnen voor volledige beeldtoetsing vallen buiten deze bundel. Geen schone hercompilatie of nieuwe fysieke QTM-grens.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-sampled-direction-minima-56-54",
+      "date": "2026-12-31T16:01:12Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Scherpe richtingsselecties voor de gezamenlijke certificaatbanken",
+      "summary": "Voor de vaste lichte banken en 623 vragen zijn 56 getekende richtingskeuzes over 35 plaatsen minimaal om alle 2.583 gezamenlijke opties exact te behouden. Bij de drie vastgelegde prijs- en vraagbedragen volstaan minimaal 54 keuzes: vijf extra gezamenlijke opties zijn toegestaan zonder de drie gehele uitsluitingsrekeningen te verzwakken. Een afzonderlijke directe eindige controle rapporteert 14.310 markeruitvoeringen en 2.588 opties; de volledige positieve toewijzing blijft afzonderlijk gecontroleerd. De scherpe 349 woordparen bij maximaal 1.192 beeldcontroles blijft behouden; zonder beide aangewezen controles blijft 354 uitsluitend een ondergrens. Voor een ondergrens is een verruimde optieverzameling bruikbaar; voor een positieve fysieke getuige niet. Nieuwe algemene Lean-bron nog niet geverifieerd. Geen nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-fixed-order-price-sensitivity",
+      "date": "2026-12-31T16:46:12Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Volgordegevoeligheid van de sequentiële prijsafleiding aangetoond",
+      "summary": "De eindige controle fixeert 623 geselecteerde vragen, 54 richtingskeuzes, 128 doelbeelden en 265 woorden. Met dezelfde prijzen blijven de drie controlesommen 18.067, 12.608 en 71.697 in de oorspronkelijke volgorde behouden. Oplopende volgorde in de beperkte bank geeft 17.969, 12.558 en 71.354; omgekeerde volgorde geeft 17.862, 12.514 en 71.034. Zelfs een beperkte verplaatsing van één vraag kan de uitsluitingsrekening verzwakken. Dit weerlegt volgorde-onafhankelijkheid bij vaste prijzen, niet het bestaan van andere prijsgetuigen. De drie nieuwe algemene Lean-modules zijn geschreven maar hun 19 rapporten nog niet geverifieerd; de concrete prijsinstantiëring en haalbaarheid van 354 blijven open. Geen claim over universele catalogusdekking, fysieke QTM-optimaliteit of volledige kubus.",
+      "status": "active"
     }
   ]
 }
