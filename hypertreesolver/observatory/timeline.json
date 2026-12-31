@@ -3661,6 +3661,33 @@
       "title": "Partiële incrementele controle van 3.807 stellingrapporten",
       "summary": "De oorspronkelijke uitvoeringslog bevestigt 333 van 336 succesvol behandelde modules, drie nieuw gecompileerd en 330 hergebruikt. Alle negen nieuwe rapporten over ticketindex, tekenkeuzes en één concrete profielverdeling gebruiken uitsluitend toegestane Lean-axioma's; de 330 hergebruikte sleutels stemmen overeen met de vorige partiële bundel. De module voor beeldhergebruik faalt en twee afhankelijke modules zijn geblokkeerd; 23 verwachte rapporten zijn uitgesloten. De laatste volledig geslaagde incrementele bundel blijft 3.609 rapporten. De vergelijking van de twee controlevarianten, de latere maskerstellingen en de volledige profielindex blijven open. Geen schone hercompilatie, gemeten versnelling of universele Full-afstand.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-axis-basis-two-generators",
+      "date": "2026-12-31T09:55:47Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Twee basispermutaties voor de asomzettingen",
+      "summary": "De eindige producentcontrole van de huidige bewijsbank geeft 68 noodzakelijke afzonderlijke asfuncties, of 52 klassen wanneer inversie gratis is. Met identiteit, compositie en inversie zijn twee generatoren nodig en voldoende: twee verplichte niet-commuterende omzettingen sluiten één generator uit. Van 2.628 onderzochte paren zijn er 1.065 haalbaar. De optimale keuze binnen dit model geeft maximale interne codelengte zes en totale lengte 4.688 voor 1.688 directe tickets, of 1.600 letters voor 571 volledige ankers. Alle 1.117 hergebruikverwijzingen en 28 wijzigingen blijven compatibel. De vergelijking zonder inversegarantie heeft een tegenvoorbeeld. Acht nieuwe algemene Lean-rapporten wachten op deze onderzoeksdatum nog op verificatie. Dit is een interne certificaatrepresentatie, geen fysieke QTM-metriek of gemeten snelheid.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-free-mask-anchor-minima-585-571",
+      "date": "2026-12-31T10:43:43Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Minima voor volledige controles blijven gelden bij vrije maskers",
+      "summary": "Een externe eindige controle van 3.840 profielcellen in 30 afzonderlijke verdelingen bevestigt dat alle 1.688 gemiste schermtoetsen ook de snelle toets missen. Geen facultatieve cel deelt binnen haar verdeling een verplichte getekende beeldklasse. Bij een lege beginlijst per verdeling blijven 585 volledige controles nodig en voldoende met vaste positievolgorde, of 571 met toegestane positiepermutaties; de bestaande vaste-maskergetuigen bereiken beide minima. Voor één concrete verdeling zijn acht getekende klassen nodig; ongericht tellen geeft ten onrechte drie. Een vooraf gevuld register kan nieuwe kosten vermijden en valt buiten de lege-lijstondergrens. Acht aanvullende algemene Lean-rapporten zijn geschreven maar nog niet geverifieerd; concrete formele labelinstanties blijven open. Geen fysieke QTM-grens, gedeeld register tussen verdelingen of gemeten versnelling.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-pass-3845",
+      "date": "2026-12-31T10:54:33Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Volledig geslaagde incrementele controle van 3.845 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt alle 338 modules, vijf nieuw gecompileerd en 333 hergebruikt. Alle 38 nieuwe unieke rapporten over beeldhergebruik (9), gerichte multipliciteiten (11), gedeelde controle van één profielverdeling (3), minimale maskers (7) en asbasis (8) gebruiken uitsluitend toegestane Lean-axioma's. De 333 hergebruiksleutels komen overeen met de geldige modules uit de vorige partiële bundel. Beide controlevarianten voor dezelfde concrete verdeling slagen; deze telt één keer. Afzonderlijke tijdmetingen vormen geen snelheidsbewijs. De latere acht rapporten over vrije-maskerankers vallen buiten de bundel. De overige 29 profielverdelingen en positieve kostencurvegetuigen blijven open. Geen schone hercompilatie, nieuwe fysieke QTM-grens of universele Full-afstand.",
+      "status": "active"
     }
   ]
 }
