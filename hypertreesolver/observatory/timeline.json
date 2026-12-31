@@ -3616,6 +3616,15 @@
       "title": "Hergebruik van getekende beelden reduceert volledige routecontroles tot 585",
       "summary": "Voor de vaste restmaskers, per verdeling een lege beginlijst, geordende posities en dezelfde aspermutatie per anker rapporteert de producent 585 volledige routecontroles plus 1.103 exacte beeldvergelijkingen in plaats van 1.688 volledige controles. Alle 2.152 snelle toetsen blijven behouden. Een componententelling geeft binnen deze vaste familie een scherp minimum van 585 volledige controles; geslotenheid en de gerichte posities zijn essentieel. De reductie van 65,34 procent meet alleen het aantal volledige controles, geen gemeten looptijd of fysieke QTM. De negen nieuwe Lean-rapporten en de volledige profielindex blijven open.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-sign-choice-nonuniqueness-1103",
+      "date": "2026-12-31T08:43:22Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Getekende routevergelijking: meerdere geldige tekenkeuzes",
+      "summary": "Een afzonderlijke producentcontrole met pariteitsvergelijkingen en alle 32 tekenkeuzes stemt overeen op 687.104 vergelijkingen binnen de vaste profielmaskers en ankerpolitiek. De 585 volledige controles en 1.103 hergebruikverwijzingen blijven behouden. Na vastzetten van één asteken blijven bij 98 verwijzingen twee geldige tekenkeuzes over. In 21 gevallen laat de multipliciteitstoets samen 60 extra keuzes toe die de geordende beeldvergelijking afwijst. Een unieke tekenkeuze mag dus niet worden verondersteld; gelijkheid van geordende beelden blijft een voldoende hergebruikvoorwaarde. Dit betreft gereduceerde combinatorische controles, geen fysieke QTM-grens, looptijdmeting of volledige profielindex. Zes nieuwe Lean-rapporten zijn nog niet geverifieerd.",
+      "status": "active"
     }
   ]
 }
