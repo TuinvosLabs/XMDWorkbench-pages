@@ -3418,6 +3418,24 @@
       "title": "Identiteitskern bereikt voor alle 717 geselecteerde twee-stuksvragen",
       "summary": "Voor dezelfde 717 geselecteerde vragen uit R72 vindt de producent nu voor elke vraag een fysiek woord van 25 QTM met vrije kern, 26 QTM met identiteitskern en 30 QTM met identiteitskern zonder middenzetten. Een afzonderlijke lezer zonder zoekcode controleert 2.151 getuigen, 714 verschillende woorden en zeven afgewezen negatieve tests. De resterende 53 vragen binnen deze selectie zijn daarmee afgedekt. Voor deze doelcontracten bereiken de getuigen de eerder afgeleide ondergrenzen. De 26-QTM-woorden gebruiken in de geselecteerde getuigen 12, 14 of 16 middenzetten bij respectievelijk 151, 146 en 420 vragen; geen exclusieve indeling. De overige 3.528 vragen uit de catalogus zijn niet uitgesloten. De nieuwe formele bron is nog niet gecompileerd; de berekende dekking is geen 717 afzonderlijk geformaliseerde instanties, dekking van elke voorgeschreven kern of universele Full-afstand.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-identity-core-cap-staircase-61",
+      "date": "2026-12-31T00:58:37Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Identiteitskern ontbreekt bij twee korte middensporen",
+      "summary": "Voor vijf lichte relatieve K1-paren bereikt de producent bij precies 28 QTM en zes middenzetten 543 van 960 even kernwerkingen; bij acht middenzetten 959 van 960. De identiteit ontbreekt in beide eindige tellingen. Voor 61 van de 717 eerder geselecteerde twee-stuksvragen bevestigen fysieke getuigen, gecombineerd met de afgeleide ondergrenzen, de minimumlengten 30, 28 en 26 QTM bij middenzetplafonds 0–9, 10–11 en vanaf 12. De omzetting van 26 naar 28 behoudt de volledige getekende werking; het droge woord van 30 behoudt het doelpredicaat. De overige 656 vragen zijn niet uitgesloten. Vijf nieuwe Lean-rapporten wachten op controle; de eindige uitsluiting is nog niet formeel bewezen. Geen Full- of universele afstandsclaim.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-signed-half-join-identity-exclusion",
+      "date": "2026-12-31T01:48:46Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Getekende halve middensporen bevestigen de identiteitsuitsluiting",
+      "summary": "Een afzonderlijke eindige producenttoets koppelt geordende halve middensporen met dezelfde lokale keuzes en getekend kader. Bij de twee noodzakelijke profielen voor vijf lichte K1-paren en 28 QTM zijn er 1.232 en 111.456 passende combinaties zonder tekencontrole, maar nul met volledige tekencontrole. De 1.382 en 57.210 sleutels per richting zijn zoekrepresentaties, geen fysieke toestanden. Negatieve controles tonen dat het weglaten van de steunvoorwaarde foutieve treffers geeft. Dit ondersteunt de eerdere uitsluiting van identiteitskern bij zes of acht middenzetten; geen onafhankelijke peerreview of volledige fysieke dekking van aanvullende K2-eisen. De 19 nieuwe Lean-rapporten en de formalisering van de eindige uitsluiting staan nog open.",
+      "status": "active"
     }
   ]
 }
