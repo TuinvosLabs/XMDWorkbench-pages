@@ -3472,6 +3472,33 @@
       "title": "Twee algebraïsche uitsluitingsregels dekken alle 28.800 zeslettersporen",
       "summary": "Een afzonderlijke eindige controle onderzoekt de getekende middensporen voor vijf lichte relatieve K1-paren met identiteitskern. Bij zes middenletters met twee actieve normalen dekken een unieke kruising van een assenscheiding en twee gelijkgerichte draaien op een geïsoleerd vlak respectievelijk 23.760 en 5.040 van de 28.800 gelabelde geordende sporen. Een afzonderlijke recursie op getekende kaders vindt nul identiteitstreffers voor 154 zesletter- en 2.510 achtlettermultisets; symmetriereductie houdt respectievelijk één en 49 vertegenwoordigers over. Bij acht letters laten de eenvoudige multisetregels 1.290 gevallen open. Deze aantallen zijn gereduceerde zoekrepresentaties, geen fysieke toestanden. Negen nieuwe formele rapporten en de algemene koppeling aan de fysieke uitsluiting staan open. Geen universele afstandsclaim.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-shared-cap-union-623",
+      "date": "2026-12-31T02:55:55Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gedeelde plafonddekking uitgebreid naar 623 doelvragen",
+      "summary": "Voor vijf lichte relatieve K1-paren met identiteitskern en twee volledig gemarkeerde K2-beelden zijn binnen een catalogus van 4.245 vragen 623 volledige plafondtrappen ondersteund: 514 behouden en 109 nieuw. De fysieke getuigen kosten 30 QTM zonder middenzetten, 28 QTM met tien en 26 QTM met twaalf middenzetten. De eindige controle registreert 260 geselecteerde rijen, 78 woordparen, 522 en 710 afzonderlijke K2-beeldtests en 189.540 directe markeringsvergelijkingen. De lage minima steunen op de eerdere externe uitsluiting; 19 van de 642 gepaarde vragen missen een droge getuige in deze bank, geen onmogelijkheid. Geen universele afstandsclaim.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-3609",
+      "date": "2026-12-31T03:37:58Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Geslaagde incrementele formele controle van 3.609 rapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 300 succesvol behandelde modules, twee nieuw gecompileerd en 298 hergebruikt, en 3.609 stellingrapporten. Alle 14 nieuwe rapporten over algebraïsche vlakuitsluiting en gedeelde plafondvoorwaarden gebruiken uitsluitend toegestane Lean-axioma's. Dit is geen schone hercompilatie; de volledige eindige uitsluiting en positieve catalogusinstanties zijn niet formeel bewezen. Geen universele Full-afstand.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-adaptive-signed-column-cuts-37068",
+      "date": "2026-12-31T03:46:15Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Adaptieve getekende kolommen rationaliseren de achtletteruitsluiting",
+      "summary": "Een externe eindige toets van achtlettersporen in het onderzochte profiel met identiteitskern geeft 37.068 geordende splitsingen; respectievelijk 34.036, 2.972 en 60 vereisen minimaal één, twee of drie getekende kolommen voor gescheiden halve beeldverzamelingen. De 60 moeilijke splitsingen komen uit 30 multisets. Van de 1.290 resterende multisets kan bij 870 iedere ordening ergens met één kolom worden uitgesloten; bij 420 volstaat één kolom niet voor elke ordening. De verschuifbare snede en vier nieuwe formele modules met 36 verwachte rapporten zijn nog niet gecompileerd. Gereduceerde combinatorische representaties, geen fysieke toestanden of universele afstandsclaim.",
+      "status": "active"
     }
   ]
 }
