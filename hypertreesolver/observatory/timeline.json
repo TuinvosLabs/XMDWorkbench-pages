@@ -3526,6 +3526,33 @@
       "title": "Gebalanceerde sneden reduceren de achtletteruitsluiting",
       "summary": "Een externe eindige controle reduceert 37.068 geordende splitsingen tot 14.944 gebalanceerde splitsingen en vervolgens 7.528 na keuze van richting, inclusief 112 gelijke helften. Bij 7.078 volstaat één getekende kolom en bij 450 zijn er twee nodig. Bij 4.209 gekozen projecties overlappen de beelden zonder tekens. De volledige formele dekking van de achtletteruitsluiting blijft open. De reeds incrementeel gecontroleerde zesletteruitsluiting ondersteunt voor de specifieke lichte doelen met identiteitskern een minimum van 30 QTM bij plafonds nul tot en met zeven, mits een droge getuige voor dezelfde doelvoorwaarden bestaat. Gereduceerde combinatorische representaties, geen volledige fysieke toestanden of universele afstand.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-signed-orbit-table-389",
+      "date": "2026-12-31T05:01:08Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Getekende symmetrie reduceert de achtlettertabel tot 389 cellen",
+      "summary": "Voor de 1.290 resterende multisets van acht geordende raakvlakken levert alleen ashernummering 580 klassen; consistente tekenwisseling reduceert dit tot 66 klassen. De afzonderlijke eindige controle vindt geen identiteitsproduct in 492.996 verschillende volgordes van de 66 vertegenwoordigers. Binnen de gekozen toetsvorm zijn 389 cellen minimaal bij maximaal twee getekende kolommen (352 enkel, 37 dubbel), tegenover 7.528 eerder geselecteerde splitsingen. Zonder kolomlimiet volstaan 386 cellen. Dit zijn gereduceerde combinatorische representaties en een begrensd tabeloptimum, geen fysieke QTM-optimaliteit. De concrete profielindex, tabelinstanties en volledige formele achtletteruitsluiting blijven open.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-3662",
+      "date": "2026-12-31T05:34:12Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 3.662 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 307 van 309 succesvol behandelde modules, drie nieuw gecompileerd en 304 hergebruikt. Vijftien nieuwe rapporten over getekende vensters, projectie en gebalanceerde sneden gebruiken uitsluitend toegestane Lean-axioma's. Eén module faalt (zes uitgesloten rapporten) en één afhankelijke module is geblokkeerd. De laatste volledig geslaagde incrementele bundel blijft 3.609 rapporten. Geen schone hercompilatie of volledige formele achtletteruitsluiting.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-independent-half-orders-bank-389",
+      "date": "2026-12-31T05:39:15Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Onafhankelijke halve volgordes en volledige dekking van de vaste celbank",
+      "summary": "De eindige controle van 389 cellen omvat 140.352 volgordeparen, waaronder 1.872 in vier cellen met gelijke helften. Een afzonderlijk tegenvoorbeeld met 24 afwijzingen op de diagonaal maar vier overeenkomsten onder 576 onafhankelijke paren weerlegt de algemene verkorting tot gelijke volgordes; het voorbeeld is geen claim over een toegestaan fysiek profiel. Van 16.896 positietoewijzingen voldoen 2.600 aan de indexvoorwaarde; zonder omwisseling mist de opgeslagen volgorde er 1.264. Elke afzonderlijke celverwijdering laat een gat in deze vaste bank. Geen optimum over alternatieve tabellen, geen nieuwe fysieke QTM-grens. De nieuwe formele tabelconstructies wachten op compilatie.",
+      "status": "active"
     }
   ]
 }
