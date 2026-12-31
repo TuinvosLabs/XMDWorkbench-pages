@@ -3580,6 +3580,42 @@
       "title": "Partiële incrementele controle van 3.676 stellingrapporten",
       "summary": "De oorspronkelijke uitvoeringslog bevestigt 309 van 315 succesvol behandelde modules, twee nieuw gecompileerd en 307 hergebruikt. Veertien nieuwe rapporten over achtletterprofielen en getekende representantentabellen gebruiken uitsluitend toegestane Lean-axioma's. Eén module voor volgordelidmaatschap faalt en vijf afhankelijke modules zijn geblokkeerd; 33 verwachte rapporten zijn niet meegeteld. De laatste volledig geslaagde incrementele bundel blijft 3.609 rapporten. De algemene profielindex en de concrete volledige achtletteruitsluiting zijn niet formeel afgerond. Geen schone hercompilatie.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-additive-product-cover-34",
+      "date": "2026-12-31T07:02:11Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gedeelde additieve rijtoetsen reduceren de profielcontrole",
+      "summary": "De eindige producentcontrole van 3.840 genormaliseerde profielen vindt 1.944 uitsluitingen via sneden, 208 via gerichte dubbele aanrakingen en 1.688 resterende routes. Dertien enkelvoudige toetsen zijn noodzakelijk en voldoende binnen de vaste onderzochte toetsfamilie. Voor volledige onafhankelijke cartesische producten met één vaste oorspronkelijke toets per product zijn 34 producten voldoende en noodzakelijk om de 2.152 snelle profielen te dekken. Eén geslaagd anker en constante rijbijdragen volstaan; bij gecorreleerde keuzes geldt de noodzakelijkheid niet. De fysieke zetvolgorde blijft behouden. De formele rijtoets en volledige profielindex zijn nog open. Geen algemene predicaatoptimaliteit, looptijdwinst of nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-3785",
+      "date": "2026-12-31T07:43:30Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 3.785 stellingrapporten",
+      "summary": "De oorspronkelijke uitvoeringslog bevestigt 328 van 329 succesvol behandelde modules, 19 nieuw gecompileerd en 309 hergebruikt. Alle 109 nieuwe rapporten gebruiken uitsluitend toegestane Lean-axioma's; de eerder falende volgordemodule en vijf afhankelijke modules zijn hersteld. De 66 tabelrijen zijn incrementeel gecontroleerd. De nieuwe rijtoetsmodule faalt; acht rapporten zijn uitgesloten, geen modules geblokkeerd. De laatste volledig geslaagde incrementele bundel blijft 3.609 rapporten. De concrete volledige profielindex en fysieke achtletteruitsluiting blijven open; geen schone hercompilatie.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-signed-profile-routes-1688-grid",
+      "date": "2026-12-31T07:44:42Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Getekende profielroutes naar 30 verdelingen",
+      "summary": "Een afzonderlijke producentcontrole reconstrueert de 34 producten en 30 restmaskers. De 3.136 productlidmaatschappen dekken na ontdubbeling 2.152 snelle profielen; voor alle 1.688 overige posities zijn getekende routes naar de 66 tabelrijen gecontroleerd. De 1.290 verschillende resterende multisets kiezen elk precies één rij, maar meerdere getekende omzettingen kunnen geldig zijn. Vier beschadigde tickets zijn afgewezen. Een proefverdeling bevat 104 snelle controles en 24 routes. De nieuwe formele gridbronnen en bewijsdekking van alle 30 maal 128 cellen blijven open. Geen nieuwe fysieke QTM-grens of volledige indexstelling.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-ordered-image-reuse-585",
+      "date": "2026-12-31T08:02:50Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Hergebruik van getekende beelden reduceert volledige routecontroles tot 585",
+      "summary": "Voor de vaste restmaskers, per verdeling een lege beginlijst, geordende posities en dezelfde aspermutatie per anker rapporteert de producent 585 volledige routecontroles plus 1.103 exacte beeldvergelijkingen in plaats van 1.688 volledige controles. Alle 2.152 snelle toetsen blijven behouden. Een componententelling geeft binnen deze vaste familie een scherp minimum van 585 volledige controles; geslotenheid en de gerichte posities zijn essentieel. De reductie van 65,34 procent meet alleen het aantal volledige controles, geen gemeten looptijd of fysieke QTM. De negen nieuwe Lean-rapporten en de volledige profielindex blijven open.",
+      "status": "active"
     }
   ]
 }
