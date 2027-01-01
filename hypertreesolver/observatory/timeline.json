@@ -4147,6 +4147,33 @@
       "title": "Incrementele Lean-bundel: 4.655 rapporten en concrete getuigen",
       "summary": "De incrementele bundel van 472 modules is volledig geslaagd: twaalf nieuw gecompileerd en 460 hergebruikt. Alle 460 hergebruiksleutels sluiten aan op de voorgaande succesvolle bundel. De 109 unieke nieuwe stellingrapporten gebruiken uitsluitend toegestane axioma's en brengen het totaal op 4.655. Er zijn geen mislukte of geblokkeerde modules. De concrete naburige bovengrensgetuigen voor de vaste 623 vragen en de oorspronkelijke afzonderlijke uitsluiting met vijf schrappingen zijn nu formeel gecontroleerd binnen het gegeven tabelcontract. De daarna ontwikkelde drie modules met twintig rapporten en de gezamenlijke eindige eliminatie blijven buiten deze bundel. Geen schone eindverificatie, nieuwe fysieke QTM-grens of primitieve optimaliteit.",
       "status": "result"
+    },
+    {
+      "id": "light-pair-shared-witness-885",
+      "date": "2027-01-01T09:57:53Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Eén gezamenlijke getuige voor beide richtingen",
+      "summary": "Binnen de vaste bank van 623 vragen elimineert een wederzijdse toets met dezelfde getuige 24 extra opties ten opzichte van de eerdere gezamenlijke controle: van 2.543 opties resteren er 885 in plaats van 909. Voor alle 1.658 schrappingen is eindig gecontroleerd dat een eerdere afhankelijkheid of restbetaling de schrapping rechtvaardigt. Er zijn 433 vragen met één optie, 263 afzonderlijk noodzakelijke paren en 1.085 noodzakelijke beeldtoetsen onder de betreffende voorwaarden. Een tegenvoorbeeld toont dat afzonderlijke existentiële getuigen voor beide richtingen onvoldoende zijn. De voorgestelde scherpe aanschafdrempel bij maximaal 349 paren is 1.192 toetsen zonder extra eis en 1.193 bij verplichte aanschaf van een specifieke toets, met een extern gecontroleerde bovengrensgetuige. De twaalf nieuwe Lean-rapporten en de formele ondergrens blijven open. Geen sufficiëntie van de gereduceerde bank of fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-hp47-partial-4669",
+      "date": "2027-01-01T10:35:53Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële Lean-verificatie: 4.669 bruikbare rapporten",
+      "summary": "Van 476 modules zijn 472 hergebruikt en twee nieuw geslaagd. De veertien nieuwe unieke stellingrapporten gebruiken uitsluitend toegestane axioma's en brengen het totaal op 4.669 bruikbare rapporten. Eén module mislukte door een gereserveerde naam; alle rapporten uit die module zijn uitgesloten en één afhankelijke module bleef geblokkeerd. Een bronreparatie is beschikbaar maar nog niet geverifieerd. De laatste volledig geslaagde incrementele bundel blijft 472 modules met 4.655 rapporten. De wederzijdse toets en de daarvan afhankelijke scherpe gebruiksdrempel blijven formeel open. Geen schone eindverificatie of nieuwe fysieke grens.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-four-actual-users-1193",
+      "date": "2027-01-01T10:39:18Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Vier gelijktijdige gebruikers van één beeldtoets",
+      "summary": "Een externe controle van de vaste bank met 623 vragen identificeert vier mogelijke gebruikers onder 35 vragen met de betreffende plaats. Alle vier kunnen gelijktijdig worden bediend met 349 woordparen en 1.193 beeldtoetsen. Alle 623 paarverwijzingen en 2.492 geordende toetsverwijzingen zijn gecontroleerd. De negen directe varianten met alleen vier gewijzigde vragen overschrijden minstens één limiet; vijf wijzigingen zijn minimaal ten opzichte van de specifieke herstelde referentietoewijzing, niet voor willekeurige beginlijsten. Ook alle zeven niet-lege deelverzamelingen van drie gebruikers zijn extern gecontroleerd. Negentien nieuwe rapporten over gebruik en de scherpe drempel wachten op Lean, evenals achttien eerdere rapporten voor de gerepareerde en afhankelijke modules. Het formele bewijs van de ondergrens hangt nog af van de geblokkeerde wederzijdse toets. Geen algemene optimaliteit, fysieke QTM-reductie of nieuwe universele grens.",
+      "status": "active"
     }
   ]
 }
