@@ -4273,6 +4273,15 @@
       "status": "active",
       "title": "Herkomstcontrole bevestigt formele deelketen voor minstens 82 oneven kernwerkingen",
       "summary": "De herkomstcontrole van de eerder beschreven kandidaatstelling voor de vaste 3^5-geometrie volgt 182 benodigde modules terug naar een geslaagd deel van een eerdere incrementele Lean-controle: 89 nieuw gebouwde modules met 1.993 stellingrapporten en 93 hergebruikte modules met 725 rapporten. Het oorspronkelijke stellingrapport en de overeenkomende latere hergebruiksregistratie zijn aangetroffen. Binnen dit contract bestaan voor elke combinatie van vijf zware relatieve K1-paardoelen met lokaal minimum zes en één volledig gemarkeerd K2-stuk met willekeurige beginplaats en toelaatbaar volledig relatief eindkader minstens 82 verschillende doelafhankelijke oneven kernwerkingen, elk met exact minimum 31 fysieke QTM. De kernfamilie wordt na de doelkeuze bepaald; dit is geen garantie voor iedere vooraf voorgeschreven kern, twee stukken of de gehele kubus. Het betreft een gereconcilieerde incrementele deelketen, geen nieuwe schone eindverificatie of onafhankelijke wetenschappelijke beoordeling."
+    },
+    {
+      "id": "formal-distance-hp51-complete-4999",
+      "date": "2027-01-01T14:55:12Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Concrete prijscertificaten en compacte dekkingsregels formeel gecontroleerd",
+      "summary": "De incrementele Lean-controle is geslaagd voor alle 515 modules: 485 hergebruikte modules met 4.765 rapporten en 30 nieuw gebouwde modules met 234 unieke stellingrapporten, samen 4.999. Alle 234 nieuwe rapporten komen overeen met de verwachte stellingen en gebruiken uitsluitend toegestane axioma's. De concrete prijsafleiding voor het exacte gebruikspatroongebied bij maximaal 349 woordparen, inclusief de uitsluiting van dekking door slechts twee vaste selecties bij maximaal 1.193 beeldtoetsen per selectie, is gecontroleerd. De drie constructieve selecties, de equivalentie met zeven volledige patrooncontroles en drie lokale controles, en de karakterisering met achttien lokale gebruiksmogelijkheden onder de betreffende voorwaarden zijn eveneens formeel gecontroleerd. De latere onderzoeksuitbreidingen vallen buiten deze bundel. Dit is een geslaagde incrementele controle, geen schone eindverificatie, algemene fysieke QTM-reductie of onafhankelijke wetenschappelijke beoordeling."
     }
   ]
 }
