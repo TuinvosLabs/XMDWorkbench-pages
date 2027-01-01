@@ -4399,6 +4399,24 @@
       "status": "active",
       "title": "Exacte aanvulkosten uit nog ontbrekende getuigenblokken",
       "summary": "De begrensde producenttoets reduceert de drie vaste paarbewijzen tot 350 disjuncte getuigenblokken: 595 van de 623 vragen liggen in precies één blok, 28 buiten alle blokken. Voor een bestaande lijst volstaat op de eindig getoetste bank één toevoeging per nog niet geraakt blok. Drie losse tekorten kunnen daardoor samen slechts twee toevoegingen vereisen. Bij 350 verschillende geldige beginrijen ligt het scherpe bereik van de noodzakelijke aanvullingen tussen 0 en 255; bij 595 tussen 0 en 28. Herhalingen van irrelevante rijen geven geen verbetering. Van 106 kandidaatbedieningen bij gewijzigde middelen zijn tien nieuwe betaalde bedieningen op negen vragen gevonden; zes zijn relevant voor de resterende overdracht. Een overlaptegenvoorbeeld toont waarom de algemene telregel disjunctheid vereist. De beide toetsen delen brongegevens en decoder. De elf nieuwe Lean-stellingen zijn nog open, evenals de negentien uit de voorgaande onderzoeksronde. De formele overdracht naar de derde selectie bij willekeurige beginlijsten vergt nog de volledige voorwaarde voor gewijzigde bedieningen. De tickethelften en volledige dekking blijven afzonderlijke eisen. Geen fysieke QTM-grens, algemene optimaliteitsclaim of gemeten versnelling."
+    },
+    {
+      "id": "formal-distance-universal-service-transfer-145",
+      "date": "2027-01-01T19:44:04Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Beschikbare bediening is geen afgedwongen paar",
+      "summary": "De eindige getekende-markercontrole van alle 623 vragen onderzoekt iedere betaalde bediening bij de drie vaste selecties. Van 106 kandidaten zijn tien gewijzigde bedieningen vastgesteld, waarvan zes relevant voor de overdracht. Alle 594 rijen van 349 gebruikte getuigenblokken zijn op iedere bediening van de derde selectie gecontroleerd; de 1.047 paarverplichtingen reduceren tot 350 disjuncte minimale getuigenblokken. Een tegenproef verwisselt één rij in een lijst van 350 verschillende rijen: de tweede selectie blijft volledig gedekt en ieder paar van de eerste selectie wordt ergens aangeboden, maar de eerste en derde selectie missen elk een afdwingende getuige voor hetzelfde paar. Dit weerlegt de verzwakte overdrachtsregel, niet de regel met universele afdwinging. De bron bevat een afleiding van de exacte aanvulkosten voor willekeurige beginlijsten, ook met herhalingen, maar alle zeventien nieuwe Lean-stellingen wachten nog op verificatie. Ticketverplichtingen, volledige vraagdekking en fysieke QTM blijven afzonderlijke eisen."
+    },
+    {
+      "id": "formal-distance-hp56-partial-5174",
+      "date": "2027-01-01T19:45:58Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formele verificatie onderbroken bij beslisbaarheid",
+      "summary": "De incrementele controle HP56 omvat 539 modules. 536 eerder geslaagde modules en 5.174 bruikbare stellingrapporten blijven behouden. Geen nieuwe module slaagde: één module mislukte door een ontbrekende beslisbaarheidsinstantie en twee afhankelijke modules zijn geblokkeerd. Alle tien rapporten uit de mislukte module zijn uitgesloten, ook de rapporten die na foutreparatie door de compiler verschenen. De bronreparatie behoudt de oorspronkelijke stelling en wacht op formele verificatie. HP55 blijft de laatste volledig geslaagde incrementele bundel. De nieuwe R145-stellingen vallen buiten deze uitvoering. Geen wijziging van de fysieke QTM-grenzen of de eerder bewezen minimale getuigenlijst."
     }
   ]
 }
