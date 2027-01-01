@@ -3877,6 +3877,24 @@
       "title": "Partiële incrementele controle van 4.052 stellingrapporten",
       "summary": "De oorspronkelijke uitvoeringslog bevestigt 364 van 368 succesvol behandelde modules, twee nieuw gecompileerd en 362 hergebruikt. De eerder falende algemene module voor volledige beeldtoetsing en de module voor de verruimde ondergrenstoets zijn geslaagd; alle dertien nieuwe unieke rapporten gebruiken uitsluitend toegestane Lean-axioma's. Alle 362 hergebruiksleutels komen overeen met de vorige partiële bundel. Eén volgende module voor de vaste vraagvolgorde faalt en drie afhankelijke modules zijn geblokkeerd; alle 24 verwachte rapporten daarvan zijn uitgesloten. De laatste volledig geslaagde incrementele controle blijft 4.023 rapporten. Geen schone hercompilatie of nieuwe fysieke QTM-grens.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-word-shared-probe-minima-7927-7886",
+      "date": "2026-12-31T18:01:24Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gedeelde woordwaarnemingen: scherpe minima binnen twee vaste contracten",
+      "summary": "Voor de vaste korte en droge certificaatbanken, 623 lichte vragen en 54 toegestane richtingswaarnemingen per woord zijn minimaal 7.927 markeruitvoeringen nodig om alle oorspronkelijke rijlijsten exact te behouden. Met de oorspronkelijke vaste prijzen mogen 210 extra gezamenlijke opties worden toegelaten; dan volstaan exact 7.886 markeruitvoeringen, verdeeld over 2.346 en 5.540. De eindige controle leest alle voorspelde uitkomsten terug en toetst 165.095 rijbeslissingen. De verruimde optieverzameling is uitsluitend geschikt voor de ondergrenstoets, niet als vervanging van volledige fysieke beelden voor een positieve getuige. De formele controle van de nieuwe numerieke instanties blijft open. Geen nieuwe fysieke QTM-grens, universele catalogusdekking of volledige kubusoplossing.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-fixed-price-independent-replay-7886",
+      "date": "2027-01-01T01:44:11Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Afzonderlijke terugleescontrole bevestigt minimum van 7.886 waarnemingen",
+      "summary": "Een tweede eindige lezer reconstrueert de fysieke plaats- en kaderwerking rechtstreeks uit de vastgelegde formele tabellen, zonder de eerdere zoekcode. Voor dezelfde 623 vragen, vaste woordbanken, richtingskeuzes en prijzen controleert hij 2.798 gezamenlijke opties en 8.376 toepasselijke prijsongelijkheden. Alle 7.886 afzonderlijke weglatingen veroorzaken een onvoldoende betaald paar. Afzonderlijke onmisbaarheid alleen sluit vervanging niet uit; disjuncte vereisten en gecontroleerde gevalssplitsingen leveren aanvullend de scherpe ondergrens van 7.886 binnen dit vaste model. Andere prijzen, richtingen en kosteneenheden vallen buiten de uitspraak. Nieuwe algemene en concrete Lean-bewijsverplichtingen zijn nog niet geverifieerd. Geen nieuwe fysieke QTM-grens of onafhankelijke wetenschappelijke acceptatie.",
+      "status": "active"
     }
   ]
 }
