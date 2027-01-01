@@ -4309,6 +4309,24 @@
       "status": "active",
       "title": "Adaptieve constructie nog niet volledig formeel geverifieerd",
       "summary": "De incrementele controle van 516 modules eindigde partieel: alle 515 eerder bruikbare modules met 4.999 rapporten zijn hergebruikt, één nieuwe module is mislukt en geen modules zijn geblokkeerd. Alle 515 hergebruiksleutels sluiten aan op de voorgaande succesvolle bundel. De nieuwe module bevat vereenvoudigingsfouten in de concrete constructie; twee gerapporteerde stellingen gebruiken een onvoltooide bewijsstap. Geen van de 14 rapporten uit deze module wordt als bruikbaar geteld. De laatste volledig geslaagde incrementele bundel blijft 515 modules en 4.999 rapporten. De latere elf stellingen vallen buiten deze controle. Geen nieuwe fysieke afstandsgrens of onafhankelijke wetenschappelijke beoordeling."
+    },
+    {
+      "id": "formal-distance-single-ticket-coverage-138",
+      "date": "2027-01-01T16:04:11Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Eén onderscheidende beeldtoets volstaat zonder drie aanvullende certificaten",
+      "summary": "Voor de drie specifieke bestaande selecties van elk 349 woordparen en 1.193 beeldtoetsen, uitsluitend verwijdering en behoud van dekking van alle 623 rijen per selectie, geeft een nieuwe afleiding op papier een equivalentie tussen dekking van alle veertien toegelaten patronen, een bevestigend antwoord op één gekozen patroonvraag en aanwezigheid van één onderscheidende toets in de eerste selectie. De drie aanvullende certificaatpremissen uit de eerdere afleiding zijn daarvoor niet meer nodig. Twee universeel gedwongen woordparen en zeven lokale filters volstaan voor de benodigde lokale getuigen. De begrensde producenttoets bevestigt de verdeling van acht, vier en twee patronen en toont dat bij controle van alleen de vier betrokken rijen een noodzakelijke andere rij verloren kan gaan, ook wanneer de onderscheidende toets behouden blijft. Volledige rijdekking blijft daarom een premisse. De toets deelt de eerdere decoder; de twaalf nieuwe Lean-rapporten zijn nog open. Geen herstelbewijs voor alle woordparen, generalisatie naar vervanging van middelen, fysieke QTM-reductie of gemeten versnelling."
+    },
+    {
+      "id": "formal-distance-first-selection-resource-retention-139",
+      "date": "2027-01-01T16:46:52Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Herstel van middelen in de eerste selectie via projectie zonder onderscheidende toets",
+      "summary": "Onder dezelfde beperking tot verwijdering uit drie vaste selecties met volledige dekking van alle 623 rijen per selectie, levert de eerste selectie een projectie op 1.192 oorspronkelijke beeldtoetsen zonder de onderscheidende toets. Daarmee geeft de afleiding op papier behoud van alle 349 oorspronkelijke woordparen en alle overige beeldtoetsen. Voor selectie twee en drie is alleen het algemene behoud van alle beeldtoetsen afgeleid; het formele herstel van hun woordparen blijft open. De eindige producentcontrole vergelijkt 33.920 getekende eindpunt-woordcombinaties vóór betalingsfiltering en vindt overeenkomst voor alle 1.869 rij-optieverzamelingen met de eerdere berekening in omgekeerde evaluatievolgorde. Zonder gebruik van de onderscheidende toets zijn respectievelijk 623, 621 en 622 rijen bedienbaar; voor alle 349 woordparen per selectie zijn in de eindige toets noodzakelijke rijgetuigen gevonden. Beide berekeningen delen de decoder. De zeven nieuwe Lean-stellingen vallen buiten de reeds aangevraagde controle van 37 eerdere rapporten, die op dit checkpoint nog geen resultaat heeft. De afleiding gaat over lidmaatschap van middelen, niet lengte bij duplicaten. Geen nieuwe fysieke QTM-grens, algemene optimaliteit of onafhankelijke wetenschappelijke beoordeling."
     }
   ]
 }
