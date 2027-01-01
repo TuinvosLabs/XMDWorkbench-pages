@@ -4048,6 +4048,33 @@
       "title": "Volledige incrementele Lean-bundel: 4.501 rapporten",
       "summary": "Na herstel van de eerdere bewijsfout zijn alle 452 modules van deze vastgelegde bundel succesvol behandeld: 39 nieuw gecompileerd en 413 hergebruikt. De 4.225 hergebruikte rapporten sluiten aan bij de voorgaande partiële controle; 276 nieuwe rapporten brengen het totaal op 4.501, zonder mislukte of geblokkeerde modules. De bundel omvat de eerdere bronverplichtingen tot en met het checkpoint over de noodzakelijke beeldtoets; de daarna toegevoegde compacte certificaten met zeven rapporten vallen er niet onder. Formele stellingcontrole is geen certificering van alle concrete externe tellingen, geen nieuwe fysieke afstandsgrens en geen bewijs van algemene puzzeloptimaliteit.",
       "status": "result"
+    },
+    {
+      "id": "light-pair-allowance-sparse-108",
+      "date": "2027-01-01T07:03:55Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Scherp hergebruikcriterium en beperkte prijstoets",
+      "summary": "Voor de vaste bank van 623 vragen en de eerdere 50 schrappingen zijn 139.183 levende optiegevallen eindig gecontroleerd. De beperkte controle selecteert 108 van 31.150 combinaties van vraag en schrapping en 447 opties met positieve eis. Vier toepassingen van twee afzonderlijke prijzen volstaan als aanvulling. De beide routes delen de invoerreconstructie en bevestigen alle 50 strikte overschrijdingen. Een tegenvoorbeeld sluit versoepeling met één prijseenheid uit. De algemene rekenregel is in zes nieuwe Lean-stellingen uitgewerkt; op dit checkpoint nog niet gecompileerd. Concrete uitsluitingsbewijzen en selectievoorwaarden blijven open. Geen gemeten versnelling, fysieke QTM-reductie of mondiale minimaliteit.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-hp44-complete-4514",
+      "date": "2027-01-01T07:49:20Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Incrementele Lean-bundel: 4.514 rapporten",
+      "summary": "De vastgelegde bundel van 455 modules is volledig succesvol behandeld: drie nieuw gecompileerd en 452 hergebruikt. Dertien unieke nieuwe stellingrapporten voor de algemene eliminatieregels, voorwaardelijke uitsluiting en het hergebruikcriterium brengen het totaal op 4.514. Alle hergebruiksleutels sluiten aan op de voorgaande succesvolle bundel van 4.501 rapporten. Geen mislukte of geblokkeerde modules. Dit is een incrementele controle, geen schone eindverificatie van de concrete certificaten; de later geschreven bronmodules vallen erbuiten. Geen nieuwe fysieke afstandsgrens.",
+      "status": "result"
+    },
+    {
+      "id": "light-pair-single-seed-padding-1399",
+      "date": "2027-01-01T07:50:17Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Afzonderlijke noodzakelijkheidstoets en gehalveerde optiebank",
+      "summary": "Voor de vaste 623 vragen, maximaal 349 woordparen en 1.192 beeldtoetsen, ondersteunt een eindige replay op 2.788 opties de afzonderlijke uitsluiting van aanwezigheid van de eerste toets zonder de tweede: twee gelijktijdige schrappingen met een strikte marge van één. De tegenproeven begrenzen die afleiding. Bij aanwezigheid van beide toetsen beperkt een aparte boekhoudkundige bovengrens de ongebruikte bijdrage tot drie eenheden; 1.399 van 2.798 opties en 653 van 1.383 verschillende paren blijven over, met alle vragen nog bediend. Op de beperkte bank resteren 24 van de eerdere 48 schrappingen. De vier nieuwe Lean-modules met 21 rapporten zijn nog open; de oorspronkelijke tweede concrete uitsluitingsvoorwaarde is niet formeel gesloten. Geen fysieke QTM-aanscherping of algemene puzzeloptimaliteit.",
+      "status": "active"
     }
   ]
 }
