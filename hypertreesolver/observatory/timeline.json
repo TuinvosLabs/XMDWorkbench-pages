@@ -3895,6 +3895,42 @@
       "title": "Afzonderlijke terugleescontrole bevestigt minimum van 7.886 waarnemingen",
       "summary": "Een tweede eindige lezer reconstrueert de fysieke plaats- en kaderwerking rechtstreeks uit de vastgelegde formele tabellen, zonder de eerdere zoekcode. Voor dezelfde 623 vragen, vaste woordbanken, richtingskeuzes en prijzen controleert hij 2.798 gezamenlijke opties en 8.376 toepasselijke prijsongelijkheden. Alle 7.886 afzonderlijke weglatingen veroorzaken een onvoldoende betaald paar. Afzonderlijke onmisbaarheid alleen sluit vervanging niet uit; disjuncte vereisten en gecontroleerde gevalssplitsingen leveren aanvullend de scherpe ondergrens van 7.886 binnen dit vaste model. Andere prijzen, richtingen en kosteneenheden vallen buiten de uitspraak. Nieuwe algemene en concrete Lean-bewijsverplichtingen zijn nog niet geverifieerd. Geen nieuwe fysieke QTM-grens of onafhankelijke wetenschappelijke acceptatie.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-capped-prefix-price-scan",
+      "date": "2027-01-01T02:03:42Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Gelijke prijscontrole met één begrensde doorgang",
+      "summary": "De vaste woordbanken, gezamenlijke opties, drie prijsvoorwaarden en twee uitzonderingen blijven ongewijzigd. Een afleiding telt de eerste eenheden per record in één doorgang: ook een record van een andere eigenaar verbruikt de beschikbare prefixlengte. Een tegenvoorbeeld sluit eerst filteren en daarna begrenzen uit. De externe toets vergelijkt 2.798 gezamenlijke opties, 8.376 toepasselijke prijsongelijkheden en 23.328 synthetische gevallen. Voor de 622 overige vragen daalt het aantal recordbezoeken in het expliciete telmodel van 2.843.881 naar 395.158. Dit is geen gemeten tijdwinst, vermindering van markerwaarnemingen of fysieke QTM. De zes nieuwe Lean-rapporten staan op dit checkpoint nog open.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-4076",
+      "date": "2027-01-01T02:12:08Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 4.076 stellingrapporten",
+      "summary": "De eerdere blokkade bij de vaste vraagvolgorde en de afhankelijke fysieke beeldtoetsen is hersteld. Van 373 modules zijn er 368 succesvol behandeld, vier nieuw en 364 hergebruikt. De 24 nieuwe bruikbare stellingrapporten gebruiken uitsluitend toegestane Lean-axioma's. Eén volgende module faalt en vier afhankelijke modules blijven geblokkeerd; de volledige uitvoer van de mislukte module is uitgesloten. Dit is geen schone hercompilatie of nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-pass-4104",
+      "date": "2027-01-01T02:42:05Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Incrementele formele controle volledig geslaagd: 4.104 rapporten",
+      "summary": "Alle 378 modules in deze bundel zijn succesvol behandeld, tien nieuw en 368 hergebruikt. De laatst falende module en haar afhankelijkheden zijn hersteld. Alle 28 nieuwe unieke stellingrapporten gebruiken uitsluitend toegestane Lean-axioma's; dit omvat de zes rapporten over de gelijkwaardige begrensde prijsdoorgang en de drie afzonderlijke numerieke meetproeven. Alle 368 hergebruiksleutels sluiten aan op de voorgaande geldige deelbundel. Geen schone hercompilatie; de resterende concrete bewijsverplichtingen zijn niet automatisch afgehandeld. Geen nieuwe fysieke QTM-grens of onafhankelijke wetenschappelijke acceptatie.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-zero-demand-32-of-623",
+      "date": "2027-01-01T02:44:00Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "32 van 623 vragen hebben uitsluitend nulbedragen",
+      "summary": "Binnen de vaste lichte certificaatbanken zijn bij 32 vragen alle drie prijsvoorwaarden triviaal voldaan; dit betreft 528 van 2.798 gezamenlijke opties. De overige 591 vragen bevatten een positief bedrag. Een eindige tegenvoorbeeldtoets maakt duidelijk dat alleen de eerste kolom bekijken onjuist is. Voor willekeurige parenlijsten binnen de rijgrenzen is één vaste optie een tegenvoorbeeld bij alle 591 positieve vragen; die optie komt niet in de werkelijke verruimde producten voor. Dit bewijst dus niet dat elke afzonderlijke controle van de werkelijke producten noodzakelijk is. De oorspronkelijke aankoopvoorwaarde, volledige rij-insluiting en alle markerwaarnemingen blijven behouden. De vijftien nieuwe Lean-rapporten staan nog open. Geen fysieke tweestukkenafstand, universele catalogusdekking of nieuwe QTM-grens.",
+      "status": "active"
     }
   ]
 }
