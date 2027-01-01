@@ -3985,6 +3985,33 @@
       "title": "Resterende woord- en prijstabellen volledig uitgewerkt voor formele controle",
       "summary": "De bronuitwerking groepeert 73 korte en 182 overige woordrijen in 65 vensters en 588 actieve prijsvragen in 28 groepen. De afzonderlijke eindige controles reproduceren alle 7.886 ingevulde woordwaarnemingen en toetsen 2.230 opties met 6.677 toepasselijke prijsongelijkheden. Alle 1.176 proefmutaties van de vrageninventaris worden gedetecteerd; weglaten van paarbijdragen geeft 1.578 tekortgevallen. De 52 nieuwe Lean-modules met 324 aangevraagde rapporten zijn nog niet gecompileerd. De beoogde gevolgtrekking blijft een implicatie voor een selectie op alle 623 vaste vragen met maximaal 1.192 tests: minstens 349 paren en een van twee specifieke tests. Geen bestaan van zo'n selectie, nieuwe fysieke afstandsgrens of algemene optimaliteit.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-positive-domain-fixed-67108864",
+      "date": "2027-01-01T05:03:23Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Positieve prijsvragen en 67.108.864 toewijzingen op één vaste selectie",
+      "summary": "Voor de vaste lichte certificaatbanken kan de directe controle worden beperkt tot vragen met een positief bedrag in de daadwerkelijk toepasselijke prijskolom. De drie kolommen bevatten respectievelijk 569, 570 en 561 van de 623 vragen. Dit geeft 6.134 in plaats van 6.797 toepasselijke prijsvergelijkingen. Een tegenproef toont dat vrije kolomkeuze onjuist is. Op één reeds bekende selectie van 349 woordparen en 1.192 beeldtoetsen hebben 597 vragen precies één betaalbare optie en 26 precies twee. Dat levert 67.108.864 toewijzingen op; geen herverdeling binnen deze selectie maakt een van de middelen overbodig. De volledige richtingstoets geeft op die selectie dezelfde opties. Zeven nieuwe Lean-rapporten staan nog open. Geen telling van alle selecties, gemeten tijdwinst, fysieke QTM-grens of algemene optimaliteit.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-fixed-selection-deletions-1541",
+      "date": "2027-01-01T05:49:41Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Alle 1.541 enkelvoudige weglatingen op de vaste selectie gecontroleerd",
+      "summary": "Een eindige gevoeligheidstoets verwijdert afzonderlijk elk van de 349 woordparen en 1.192 beeldtoetsen uit dezelfde vaste selectie voor 623 vragen. Na elke weglating ontbreekt dekking van minstens één vraag met een positief bedrag in de dan toepasselijke prijskolom. De 349 paren hebben afzonderlijke noodzakelijke vraaggetuigen; bij de toetsverwijderingen mogen getuigen samenvallen. Het opnieuw bepalen van de prijskolom is wezenlijk. Dit geldt voor de onderzochte vaste selectie, ook binnen de verruimde optiebank. De algemene formele afleiding wacht op Lean-controle. Geen fysieke QTM-reductie of universele optimaliteit.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-selection-component-9663676416",
+      "date": "2027-01-01T05:49:41Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "9.663.676.416 selecties binnen één verbonden familie",
+      "summary": "Twee eindige telmethoden met gedeelde invoertabellen onderzoeken alle 623 vaste vragen met vijf lichte relatieve paren, identiteitskern, twee voorgeschreven beelden per vraag en dezelfde vaste woordbanken. Bij 349 woordparen en 1.192 beeldtoetsen levert het wijzigen van uitsluitend de paren 337 vaste paren plus twaalf onafhankelijke binaire keuzes op: 4.096 paarverzamelingen. De bijbehorende familie bevat 2.359.296 toetsverzamelingen. De twee eindige insluitingscontroles geven een verbonden familie van precies 9.663.676.416 verschillende selecties wanneer per stap slechts één van beide verzamelingen verandert en de dekking en grenzen behouden blijven. Een gelijktijdige wissel van beide verzamelingen levert nog een geldige selectie buiten deze familie; het totale aantal is dus minstens 9.663.676.417 en blijft open. De telling betreft verzamelingen, niet toewijzingen, fysieke puzzelstanden of QTM. Achttien nieuwe Lean-rapporten voor dit checkpoint zijn nog niet geverifieerd; de concrete telling is buiten Lean uitgevoerd.",
+      "status": "active"
     }
   ]
 }
