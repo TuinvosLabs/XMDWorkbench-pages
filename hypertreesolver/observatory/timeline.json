@@ -4417,6 +4417,24 @@
       "status": "active",
       "title": "Formele verificatie onderbroken bij beslisbaarheid",
       "summary": "De incrementele controle HP56 omvat 539 modules. 536 eerder geslaagde modules en 5.174 bruikbare stellingrapporten blijven behouden. Geen nieuwe module slaagde: één module mislukte door een ontbrekende beslisbaarheidsinstantie en twee afhankelijke modules zijn geblokkeerd. Alle tien rapporten uit de mislukte module zijn uitgesloten, ook de rapporten die na foutreparatie door de compiler verschenen. De bronreparatie behoudt de oorspronkelijke stelling en wacht op formele verificatie. HP55 blijft de laatste volledig geslaagde incrementele bundel. De nieuwe R145-stellingen vallen buiten deze uitvoering. Geen wijziging van de fysieke QTM-grenzen of de eerder bewezen minimale getuigenlijst."
+    },
+    {
+      "id": "formal-distance-fixed-adaptive-row-cost-146",
+      "date": "2027-01-01T20:00:28Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Vaste en adaptieve aanvullingen hebben verschillende minima",
+      "summary": "Voor de drie vaste selecties A, B en C zijn de minimale vooraf gekozen aanvullingen respectievelijk 2, 3 en 5 rijen; na inzage in een geldige beginlijst bedragen de slechtste-gevalminima 1, 2 en 4. De eindige toets gebruikt zes extremale beginlijsten van 349 rijen en drie uitsluitingen, in plaats van 44 deelverzamelingstoetsen. Voor C bestaan 24 optimale vaste verzamelingen zonder volgorde. Twee tegengestelde beginlijsten voor A weerleggen het verwisselen van de keuzevolgorde: elk is met één rij herstelbaar, maar geen vaste enkele rij herstelt beide. De algemene regel vereist niet-lege, onderling disjuncte steunverzamelingen voor de afzonderlijk vermijdbare doelen. De algemene Lean-afleiding en concrete A-toepassing wachten op verificatie; B en C zijn uitsluitend eindig getoetst. Kosten tellen toegevoegde rijen, niet fysieke QTM; volledige vraagdekking en ticketverplichtingen blijven afzonderlijk."
+    },
+    {
+      "id": "formal-distance-one-membership-probe-147",
+      "date": "2027-01-01T20:41:41Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Eén lidmaatschapstest volstaat voor adaptieve aanvulling",
+      "summary": "Voor de tweede vaste selectie zijn precies twee specifieke rij-indices geschikt om met één lidmaatschapstest te kiezen tussen twee vooraf bepaalde aanvullingen van elk hoogstens twee rijen. Zonder inzage zijn minimaal drie rijen nodig. De eindige controle vergelijkt alle 623 betaalde bedieningsverzamelingen, zes mogelijke doorsneden en 48 aanvullingen; de actiecode is afzonderlijk geschreven maar deelt de invoerdecodering. Twee beginlijsten van 349 rijen met dezelfde overige elementen vereisen verschillende minimale aanvullingen en sluiten iedere andere enkele lidmaatschapstest uit binnen dit model. Elf nieuwe Lean-stellingen wachten nog op verificatie en vallen buiten de reeds aangevraagde formele controle. Geen nieuwe fysieke QTM-grens, algemene puzzeloptimaliteit of gemeten tijdwinst."
     }
   ]
 }
