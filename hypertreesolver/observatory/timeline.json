@@ -3949,6 +3949,42 @@
       "title": "Twaalf noodzakelijke paarbijdragen blijven bestaan bij volledige richtingstoets",
       "summary": "Voor één grote resterende vraag in de vaste lichte certificaatbanken bevestigt de eindige prijscontrole 32 gezamenlijke opties. Bij ongewijzigde afzonderlijke testbijdragen zijn voor twaalf opties elk twee aanvullende paareenheden nodig in de tweede prijsvoorwaarde; één eenheid is onvoldoende. De overige twintig vereisen geen aanvullende paareenheden in deze voorwaarde. Een afzonderlijke volledige richtingstoets over beide woordbanken voert 5.300 markervergelijkingen uit en vindt precies dezelfde 32 opties, inclusief alle twaalf kritieke paren. De prijscontrole omvat 160 afzonderlijke variaties van de paarbijdrage. Dit is een noodzakelijkheid binnen een vaste universele prijstoets, niet een eis dat een concrete aankoop alle twaalf paren tegelijk kiest. De voorgestelde formele overdracht en verdere reductie van de resterende bewijsverplichtingen zijn nog niet door Lean bevestigd. Geen nieuwe fysieke QTM-grens, volledige kubusoplossing of onafhankelijke wetenschappelijke acceptatie.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-first-hit-fallback-143497",
+      "date": "2027-01-01T03:55:23Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Verkorte prijstoets met exacte terugval",
+      "summary": "Een eindige differentiële controle op dezelfde 589 actieve vragen, 2.237 gezamenlijke opties en 6.698 toepasselijke prijsongelijkheden vergelijkt 33.490 afzonderlijke bijdragen. De eerdere doorgang telt 177.550 iteraties; de verkorte doorgang telt 143.497 gedecodeerde niet-lege records. Een onvoldoende schatting moet terugvallen op de volledige toets. Tegenproeven met herhaalde bijdragen en een ongunstige volgorde laten zien waarom weglaten van die terugval niet algemeen correct is. Binnen deze vaste tabellen vereisen precies twee ongelijkheden diepte 24 in plaats van 23. De acht nieuwe Lean-rapporten zijn nog open. De twee tellers hebben verschillende definities; geen gemeten tijdwinst, fysieke QTM-reductie of universele optimaliteit.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-precheck-stopped-before-build",
+      "date": "2027-01-01T04:10:09Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Formele controle gestopt vóór de modulebouw",
+      "summary": "Een nieuwe formele verificatiebundel stopte tijdens de voorbereiding door een fout in de verwerking van broncommentaar. Er zijn geen nieuwe module- of stellingresultaten uit deze uitvoering. De eerder volledig geslaagde incrementele bundel van 4.104 rapporten blijft geldig. Dit is geen weerlegging van de wiskundige stellingen.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-incremental-partial-4117",
+      "date": "2027-01-01T04:48:18Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Partiële incrementele controle van 4.117 stellingrapporten",
+      "summary": "Na herstel van de voorbereiding zijn 387 van 395 modules succesvol behandeld: negen nieuw gecompileerd en 378 hergebruikt. Dertien nieuwe bruikbare stellingrapporten komen boven op de eerdere 4.104. Twee modules falen en zes afhankelijke modules blijven geblokkeerd; de volledige rapportuitvoer van de mislukte modules is uitgesloten. De nieuwe rapporten omvatten onder meer de uitbreiding met nulbedragen, een algemene ondergrensimplicatie en een criterium voor de vaste prijsrekening. De laatste volledig geslaagde incrementele bundel blijft 4.104 rapporten. Geen schone hercompilatie, afgeronde eindstelling of nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-residual-catalog-588-pending",
+      "date": "2027-01-01T04:50:00Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Resterende woord- en prijstabellen volledig uitgewerkt voor formele controle",
+      "summary": "De bronuitwerking groepeert 73 korte en 182 overige woordrijen in 65 vensters en 588 actieve prijsvragen in 28 groepen. De afzonderlijke eindige controles reproduceren alle 7.886 ingevulde woordwaarnemingen en toetsen 2.230 opties met 6.677 toepasselijke prijsongelijkheden. Alle 1.176 proefmutaties van de vrageninventaris worden gedetecteerd; weglaten van paarbijdragen geeft 1.578 tekortgevallen. De 52 nieuwe Lean-modules met 324 aangevraagde rapporten zijn nog niet gecompileerd. De beoogde gevolgtrekking blijft een implicatie voor een selectie op alle 623 vaste vragen met maximaal 1.192 tests: minstens 349 paren en een van twee specifieke tests. Geen bestaan van zo'n selectie, nieuwe fysieke afstandsgrens of algemene optimaliteit.",
+      "status": "active"
     }
   ]
 }
