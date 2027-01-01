@@ -4390,6 +4390,15 @@
       "status": "active",
       "title": "Formeel minimum van 350 getuigenrijen voor drie vaste paarbewijzen",
       "summary": "De volledige incrementele Lean-bundel is geslaagd voor 536 modules: 521 hergebruikte modules met 5.053 rapporten en vijftien nieuw gebouwde modules met 121 unieke stellingrapporten met uitsluitend toegestane axioma's, samen 5.174. De gedeelde getuigenpremisse is nu formeel ingevuld; de constructieve lijst van 350 rijen dekt alle drie de vaste paarverplichtingen en iedere lijst die alle drie dekt heeft minstens 350 rijen. De voldoende overdracht naar de eerste selectie met drie aanvullende rijen is eveneens formeel gecontroleerd. De nieuwe exacte overdrachten en afzonderlijke noodzakelijkheid uit de volgende onderzoeksronde vallen buiten deze bundel. Het minimum betreft uitsluitend de vaste paarverplichtingen, niet de tickethelften, de volledige fysieke puzzel, een QTM-afstand of een gemeten versnelling. Geen schone eindverificatie of onafhankelijke wetenschappelijke beoordeling."
+    },
+    {
+      "id": "formal-distance-residual-panel-cost-144",
+      "date": "2027-01-01T18:58:42Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Exacte aanvulkosten uit nog ontbrekende getuigenblokken",
+      "summary": "De begrensde producenttoets reduceert de drie vaste paarbewijzen tot 350 disjuncte getuigenblokken: 595 van de 623 vragen liggen in precies één blok, 28 buiten alle blokken. Voor een bestaande lijst volstaat op de eindig getoetste bank één toevoeging per nog niet geraakt blok. Drie losse tekorten kunnen daardoor samen slechts twee toevoegingen vereisen. Bij 350 verschillende geldige beginrijen ligt het scherpe bereik van de noodzakelijke aanvullingen tussen 0 en 255; bij 595 tussen 0 en 28. Herhalingen van irrelevante rijen geven geen verbetering. Van 106 kandidaatbedieningen bij gewijzigde middelen zijn tien nieuwe betaalde bedieningen op negen vragen gevonden; zes zijn relevant voor de resterende overdracht. Een overlaptegenvoorbeeld toont waarom de algemene telregel disjunctheid vereist. De beide toetsen delen brongegevens en decoder. De elf nieuwe Lean-stellingen zijn nog open, evenals de negentien uit de voorgaande onderzoeksronde. De formele overdracht naar de derde selectie bij willekeurige beginlijsten vergt nog de volledige voorwaarde voor gewijzigde bedieningen. De tickethelften en volledige dekking blijven afzonderlijke eisen. Geen fysieke QTM-grens, algemene optimaliteitsclaim of gemeten versnelling."
     }
   ]
 }
