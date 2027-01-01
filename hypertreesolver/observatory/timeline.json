@@ -4435,6 +4435,33 @@
       "status": "active",
       "title": "Eén lidmaatschapstest volstaat voor adaptieve aanvulling",
       "summary": "Voor de tweede vaste selectie zijn precies twee specifieke rij-indices geschikt om met één lidmaatschapstest te kiezen tussen twee vooraf bepaalde aanvullingen van elk hoogstens twee rijen. Zonder inzage zijn minimaal drie rijen nodig. De eindige controle vergelijkt alle 623 betaalde bedieningsverzamelingen, zes mogelijke doorsneden en 48 aanvullingen; de actiecode is afzonderlijk geschreven maar deelt de invoerdecodering. Twee beginlijsten van 349 rijen met dezelfde overige elementen vereisen verschillende minimale aanvullingen en sluiten iedere andere enkele lidmaatschapstest uit binnen dit model. Elf nieuwe Lean-stellingen wachten nog op verificatie en vallen buiten de reeds aangevraagde formele controle. Geen nieuwe fysieke QTM-grens, algemene puzzeloptimaliteit of gemeten tijdwinst."
+    },
+    {
+      "id": "formal-distance-exact-membership-cost-148",
+      "date": "2027-01-01T21:01:06Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Exacte aanvullingsprijs vereist 2, 3 of 14 lidmaatschapstests",
+      "summary": "Voor de drie vaste selecties A, B en C zijn respectievelijk 2, 3 en 14 lidmaatschapstests nodig om de exacte minimale aanvullingsprijs te bepalen, ook bij deterministisch adaptief kiezen van de volgende test. Dezelfde aantallen volstaan voor vaste tests van volledigheid en toegelaten aanvullingen. Bij B blijft één test genoeg voor een gegarandeerde aanvulling van hoogstens twee rijen; dat geeft niet noodzakelijk de exacte prijs. De verkorte omgekeerde overdracht voor C gebruikt 23 grensrijen, 26 getuigen en acht aanvullende schermen; de vijf restblokken bevatten samen 14 mogelijke getuigen. In 524.288 kleine modellen komt het algemene criterium overeen met de eindige toets. De abstracte equivalentie vereist behoud onder toevoegen en bereikte minima voor de stap naar exacte prijs; de numerieke scherpte en vijf nieuwe Lean-stellingen zijn nog niet formeel geverifieerd. De twee fysieke tabellen delen de invoerreconstructie. Kosten zijn rijen en lidmaatschapstests, geen QTM."
+    },
+    {
+      "id": "formal-distance-hp57-complete-5227",
+      "date": "2027-01-01T21:20:30Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formele verificatie hersteld: 5.227 bruikbare rapporten",
+      "summary": "HP57 is volledig incrementeel geslaagd voor 543 modules: zeven nieuw gebouwde modules met 53 unieke stellingrapporten en 536 hergebruikte modules met 5.174 rapporten uit HP55, samen 5.227. De 536 hergebruikssleutels komen overeen met de vorige geslaagde uitvoering. Alle nieuwe rapporten gebruiken uitsluitend toegestane Lean-axioma's; geen fouten. De herstelde afleiding uit HP56, afzonderlijke noodzakelijkheid en omgekeerde overdracht, exacte aanvullingskosten onder de gestelde voorwaarden en de algemene regel voor vaste versus adaptieve aanvulling zijn binnen deze bundel formeel gecontroleerd. De latere lidmaatschapstestmodules vallen buiten de bundel. Dit is een incrementele controle, geen schone herbouw of onafhankelijke wetenschappelijke eindbeoordeling. Geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-critical-list-c-149",
+      "date": "2027-01-01T21:46:59Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Eén kritieke C-lijst onderscheidt alle veertien noodzakelijke tests",
+      "summary": "De eindige controle met twee kaderrepresentaties vergelijkt 1.246 betaalde bedieningsverzamelingen voor de eerste en derde vaste selectie. Twintig bedieningen verdwijnen op zeventien rijen binnen de gekozen grens van 23. Van de 16.384 mogelijke doorsneden van de veertien relevante rij-indices zijn 12.288 geldig voor C; de exacte aanvullingsprijs is 0, 1, 2, 3 of 4 voor respectievelijk 1.785, 5.617, 4.357, 527 en 2 doorsneden. Eén kritieke lijst van 350 rijen kost drie aanvullende rijen: elk van twee verwijderingen verhoogt de prijs naar vier, elk van twaalf toevoegingen verlaagt haar naar twee. Een exacte adaptieve procedure die één van deze veertien tests overslaat kan de kritieke lijst niet van de overeenkomstige buurlijst onderscheiden. Dit is een eindige producenttoets plus wiskundige afleiding; 22 nieuwe Lean-rapporten zijn nog open en het adaptieve beslisboomargument is niet afzonderlijk in Lean geverifieerd. Geen nieuwe fysieke QTM-grens of algemene puzzeloptimaliteit."
     }
   ]
 }
