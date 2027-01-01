@@ -4075,6 +4075,51 @@
       "title": "Afzonderlijke noodzakelijkheidstoets en gehalveerde optiebank",
       "summary": "Voor de vaste 623 vragen, maximaal 349 woordparen en 1.192 beeldtoetsen, ondersteunt een eindige replay op 2.788 opties de afzonderlijke uitsluiting van aanwezigheid van de eerste toets zonder de tweede: twee gelijktijdige schrappingen met een strikte marge van één. De tegenproeven begrenzen die afleiding. Bij aanwezigheid van beide toetsen beperkt een aparte boekhoudkundige bovengrens de ongebruikte bijdrage tot drie eenheden; 1.399 van 2.798 opties en 653 van 1.383 verschillende paren blijven over, met alle vragen nog bediend. Op de beperkte bank resteren 24 van de eerdere 48 schrappingen. De vier nieuwe Lean-modules met 21 rapporten zijn nog open; de oorspronkelijke tweede concrete uitsluitingsvoorwaarde is niet formeel gesloten. Geen fysieke QTM-aanscherping of algemene puzzeloptimaliteit.",
       "status": "active"
+    },
+    {
+      "id": "full-joint-hidden-correction-1194-1895",
+      "date": "2027-01-01T08:01:21Z",
+      "track": "solver",
+      "wave": "Full-correcties",
+      "title": "Gecombineerde verborgen correctie met begrensde Full-prijs",
+      "summary": "In de gezamenlijke overdracht van 1 januari is het onderzoekscheckpoint van 31 december gemeld. Voor iedere bereikbare vaste 3^5-stand met een gegeven Labels-oplossingswoord van lengte v geeft de constructie een Full-bovengrens v+1.194 QTM (180+440+574). Voor het specifieke zichtbare woord van 893 QTM is de extra grens 1.002 (180+358+464), dus 1.895 voor alle bijbehorende bereikbare lifts. De eindige controles omvatten 84 decoderuitvoeringen en zes pilootwoorden; voor één gereconstrueerde stand zijn drie verschillende Full-woorden van 1.185 QTM gecontroleerd. De grenzen tellen fysieke laagkwartslagen inclusief opzetten en inversen; geen aftrek van veronderstelde annuleringen. Constructief producentbewijs met eindige certificaten; geen Lean- of onafhankelijke acceptatie, geen primitieve optimaliteit. De algemene Full-grens 1.499 blijft open.",
+      "status": "result"
+    },
+    {
+      "id": "frm-02-commutation-fixed-word-2004-leaf-group-2896",
+      "date": "2027-01-01T08:01:21Z",
+      "track": "solver",
+      "wave": "FRM-02",
+      "title": "Commutatieclassificatie en kortere woorden op een vaste bladgroep",
+      "summary": "Op 1 januari gemeld onderzoekscheckpoint: voor vaste wereldassen en volledige fysieke laagkwartslagen zijn 1.725.456 ongeordende generatorparen op 17 geometrieën gecontroleerd zonder afwijking van de analytische commutatieregel. Op 3^5 zijn 180 gerichte operatoren en 3.510 commuterende paren. Hetzelfde fysieke einddoel van het vaste FRM-02-woord van 2.360 QTM wordt bereikt met 2.004 QTM. Afzonderlijk verlaagt een constructieve decoder voor de specifieke groep van 40 disjuncte K4-bladoperatoren de bovengrens van 3.008 via 2.948 naar 2.896 QTM; 70 getekende proefgevallen zijn gecontroleerd. Dit zijn geen grenzen voor willekeurige Full-invoeren, geen behoud van willekeurige interne sneden, geen primitieve optimaliteit of gemeten productversnelling. Lokale analytische afleiding en producentcontroles; de groepsgrens is niet onafhankelijk beoordeeld.",
+      "status": "result"
+    },
+    {
+      "id": "light-pair-essential-support-six-cases",
+      "date": "2027-01-01T08:01:57Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Directe noodzakelijkheidstoets vervangt lange eliminatiereeks",
+      "summary": "Voor de vaste 623 vragen en de combinatie van maximaal 349 woordparen en 1.192 beeldtoetsen leidt een algemene noodzakelijkheidstoets tot een nieuwe uitsluitingsroute. Eén verboden toets beperkt de verruimde bank tot 2.787 opties, alle vragen behouden een optie. Zes gevallen geven een rekenkundige marge van twee eenheden; zonder die uitsluiting verdwijnt de strikte marge. De onderzochte aanwezigheid van de eerste toets vereist ten minste 350 paren of 1.193 toetsen; onder beide oorspronkelijke grenzen is deze toets afwezig en de tweede noodzakelijk. Eindige controle van beide naburige bovengrenzen; elf nieuwe Lean-stellingen wachten op dit checkpoint nog op controle. De oorspronkelijke afzonderlijke eliminatiepropositie op de ongewijzigde beginpool blijft open. Geen fysieke QTM-aanscherping.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-two-edits-42-witnesses",
+      "date": "2027-01-01T08:40:12Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Twee wijzigingen volstaan voor de naburige bovengrens",
+      "summary": "De vaste bank bevat 2.583 exacte gezamenlijke opties voor 623 vragen. Bij werkelijk gebruik van de onderzochte toets vereisen de naburige aantallen (350 paren, 1.192 beeldtoetsen) en (349 paren, 1.193 beeldtoetsen) respectievelijk één en twee gewijzigde vraagtoewijzingen ten opzichte van de vaste referentieselectie. Op afstand twee zijn exact 42 selecties gevonden, met één gemeenschappelijke wijziging. Alleen toevoegen zonder gebruik vereist geen wijziging. Een afzonderlijke lezer van de getekende fysieke matrices bevestigt beide getuigen en detecteert negatieve controles. De 101 nieuwe stellingrapporten in elf modules zijn nog niet formeel gecontroleerd. Geen algemene selectieminimaliteit, fysieke QTM-reductie of puzzeloptimaliteit.",
+      "status": "result"
+    },
+    {
+      "id": "formal-distance-hp45-complete-4546",
+      "date": "2027-01-01T08:47:50Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Incrementele Lean-bundel: 4.546 rapporten en noodzakelijke steun",
+      "summary": "De bundel van 460 modules is volledig succesvol behandeld: vijf nieuw gecompileerd en 455 hergebruikt. Alle 455 hergebruiksleutels sluiten aan op de voorgaande succesvolle bundel. De 32 unieke nieuwe stellingrapporten gebruiken uitsluitend toegestane axioma's en brengen het totaal op 4.546. Geen mislukte of geblokkeerde modules. De semantische uitsluiting en noodzakelijke steun voor de vaste 623 vragen zijn nu formeel gecontroleerd binnen het gegeven tabelcontract: aanwezigheid van de onderzochte toets vereist minstens 350 woordparen of 1.193 beeldtoetsen. De concrete latere bovengrensgetuigen en de oorspronkelijke afzonderlijke eliminatiepropositie vallen buiten deze formele sluiting. Dit is geen schone eindverificatie of nieuwe fysieke afstandsgrens.",
+      "status": "result"
     }
   ]
 }
