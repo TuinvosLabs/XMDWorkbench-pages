@@ -4174,6 +4174,42 @@
       "title": "Vier gelijktijdige gebruikers van één beeldtoets",
       "summary": "Een externe controle van de vaste bank met 623 vragen identificeert vier mogelijke gebruikers onder 35 vragen met de betreffende plaats. Alle vier kunnen gelijktijdig worden bediend met 349 woordparen en 1.193 beeldtoetsen. Alle 623 paarverwijzingen en 2.492 geordende toetsverwijzingen zijn gecontroleerd. De negen directe varianten met alleen vier gewijzigde vragen overschrijden minstens één limiet; vijf wijzigingen zijn minimaal ten opzichte van de specifieke herstelde referentietoewijzing, niet voor willekeurige beginlijsten. Ook alle zeven niet-lege deelverzamelingen van drie gebruikers zijn extern gecontroleerd. Negentien nieuwe rapporten over gebruik en de scherpe drempel wachten op Lean, evenals achttien eerdere rapporten voor de gerepareerde en afhankelijke modules. Het formele bewijs van de ondergrens hangt nog af van de geblokkeerde wederzijdse toets. Geen algemene optimaliteit, fysieke QTM-reductie of nieuwe universele grens.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-exact-use-spectrum-1194",
+      "date": "2027-01-01T11:02:48Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Scherpe toetskosten voor zestien exacte gebruikspatronen",
+      "summary": "Binnen de vaste bank van 623 vragen en maximaal 349 woordparen zijn alle zestien exacte gebruikspatronen van één specifieke beeldtoets eindig onderzocht. Zonder gebruik volstaan minimaal 1.192 toetsen; voor twee specifieke niet-lege patronen zijn 1.194 nodig en voor de overige dertien niet-lege patronen 1.193. Vier gehele prijscertificaten over 2.583 gezamenlijke opties geven strikt positieve marges. Drie vaste selecties zijn nodig en voldoende om de veertien haalbare patronen bij 1.193 te dekken; één vaste selectie met 1.194 dekt alle zestien. Onafhankelijke keuze per vraag is toegestaan binnen dezelfde vooraf vastgelegde selectie, niet bij een gedeeld verbruiksquotum. Deze eindige onder- en bovengrenzen zijn nog niet volledig in Lean gecertificeerd. Geen fysieke QTM-grens of algemene optimaliteit."
+    },
+    {
+      "id": "formal-distance-hp48-partial-4696",
+      "date": "2027-01-01T11:45:45Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Partiële Lean-verificatie: 4.696 bruikbare rapporten",
+      "summary": "De incrementele bundel van 479 modules leverde 474 hergebruikte en drie nieuw geslaagde modules op. De 27 nieuwe unieke rapporten met uitsluitend toegestane axioma's brengen het bruikbare totaal op 4.696. De eerder geblokkeerde wederzijdse toets en de scherpe drempels voor aanschaf en beschikbaar gebruik zijn nu incrementeel gecontroleerd binnen het vaste bankcontract. Eén module mislukte bij de afleiding van een beslisbare voorwaarde en alle rapporten daarvan zijn uitgesloten; één afhankelijke module bleef geblokkeerd. Een bronreparatie is beschikbaar maar nog niet geverifieerd. De laatste volledig geslaagde incrementele bundel blijft 472 modules met 4.655 rapporten. Geen schone eindverificatie of nieuwe fysieke grens."
+    },
+    {
+      "id": "light-pair-three-purchases-exact-cover-14",
+      "date": "2027-01-01T11:48:07Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Drie vaste selecties dekken veertien exacte gebruikspatronen",
+      "summary": "De drie concrete selecties van elk 349 woordparen en 1.193 toetsen zijn aanvullend gecontroleerd op alle 623 vragen en 2.583 gezamenlijke opties. Zij ondersteunen respectievelijk acht, vier en twee verschillende gebruikspatronen, met 652, 650 en 642 betaalde opties. Een tegenvoorbeeld toont dat lokale haalbaarheid voor de vier gebruikers na verwijdering van een toets onvoldoende is: een andere vraag verliest haar enige passende optie. Vier gehele prijscertificaten hebben marges 8, 8, 1 en 2 voor de uitzonderingspatronen. De formele constructie van deze certificaten en de nieuwe dekkingsstellingen staan nog open. Geen algemene optimaliteit bij uitwisseling van middelen of fysieke QTM-grens."
+    },
+    {
+      "id": "light-pair-three-strict-price-tables",
+      "date": "2027-01-01T12:00:03Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Drie in plaats van vier strikte prijscertificaten",
+      "summary": "Voor de twee uitzonderlijke gebruikspatronen binnen dezelfde vaste bank kunnen twee van de vier eerdere prijsgevallen één gemeenschappelijke tabel gebruiken. De drie resterende strikte marges zijn 2, 1 en 2. Gehele tegenproeven sluiten vijf van de zes mogelijke samenvoegingen uit: drie tabellen zijn noodzakelijk en voldoende binnen deze specifieke certificaatopzet. De nieuwe gedeelde tabel volstaat niet voor de gewone ondergrens zonder gebruikseis; de oudere vier tabellen behouden daarom hun functie. De drie prijstabellen zijn iets anders dan de drie concrete selecties die de bovengrenzen leveren. Vijf nieuwe formele stellingrapporten en de concrete certificaatinstanties wachten op Lean. Geen gemeten versnelling, algemene bewijsminimaliteit of fysieke QTM-winst."
     }
   ]
 }
