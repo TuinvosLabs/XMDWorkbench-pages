@@ -4228,6 +4228,15 @@
       "status": "active",
       "title": "Incrementele Lean-verificatie volledig geslaagd: 4.756 rapporten",
       "summary": "De vastgepinde bundel van 484 modules is volledig geslaagd: 477 gecontroleerd hergebruikt met 4.696 eerdere rapporten en zeven nieuw gecompileerd met 60 unieke rapporten met uitsluitend toegestane axioma's. Geen mislukte of geblokkeerde modules. De eerder open afleidingen voor werkelijke gebruikers, drie vaste selecties, de voorwaardelijke prijsgrenzen en het gebruiksspectrum zijn binnen deze bundel formeel gecontroleerd. De concrete nieuwe prijscertificaten uit het volgende checkpoint vallen buiten deze bundel. Geen schone eindverificatie, algemene puzzeloptimaliteit of nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "light-pair-ten-patterns-636-row-witnesses",
+      "date": "2027-01-01T12:55:53Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Tien patrooncontroles en 636 verschillende rijgetuigen",
+      "summary": "Voor drie vaste selecties binnen dezelfde bank van 623 vragen volstaan tien niet vooraf aan een selectie toegewezen positieve patrooncontroles om de veertien toegelaten patronen te dekken, onder de bewezen benodigde scheidingsvoorwaarden. De eindige abstracte toets van 34.220 ongeordende drietallen levert tien disjuncte minimale tekorten en precies zestien minimale toetsverzamelingen. Vier abstracte producten leveren een tegenvoorbeeld; fysieke realiseerbaarheid daarvan is niet aangetoond. Voor de drie specifieke bestaande selecties delen 1.875 rijverplichtingen slechts 636 verschillende vraag-paargetuigen, waarvan twintig buiten de 621 eerder gecontroleerde rijen. Een afzonderlijke eindige minimumafleiding over alle 2.583 exacte opties bevestigt beide minima voor dit rijgetuigenmodel. Beide concrete controles delen de bestaande geometrielezer. Negen nieuwe formele stellingrapporten en de toepassing met concrete prijscertificaten staan nog open. Geen algemene bewijsminimaliteit, gemeten versnelling of fysieke QTM-grens."
     }
   ]
 }
