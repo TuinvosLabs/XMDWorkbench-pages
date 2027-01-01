@@ -4021,6 +4021,33 @@
       "title": "Verplichte beeldtoets en scherp minimum bij een aanvullende eis",
       "summary": "Voor alle 623 vragen van de vaste lichte certificaatbanken scherpen twee eindige controles de noodzakelijke voorwaarden aan bij maximaal 349 woordparen en 1.192 beeldtoetsen. Van twee onderscheiden beeldtoetsen moet de tweede aanwezig zijn en mag de eerste niet voorkomen. Als aanwezigheid van de eerste verplicht wordt, is bij dezelfde grens van 1.192 beeldtoetsen precies 350 woordparen het minimum; een volledige eindig gecontroleerde selectie bereikt dat aantal. De stapsgewijze uitsluiting van onbetaalbare opties laat zowel uit 2.798 verruimde als uit 2.583 volledig getoetste gezamenlijke opties dezelfde 905 vraag-paarcombinaties over. Binnen deze grenzen zijn minstens 262 specifieke paren en 1.085 specifieke toetsen verplicht. De resterende opties zijn geen telling van geldige selecties en de eerdere verbonden familie wordt niet als volledig verondersteld. De drie nieuwe Lean-rapporten en de formele certificering van de eindige uitsluitingen zijn nog open. Geen fysieke QTM-aanscherping of algemene optimaliteit.",
       "status": "active"
+    },
+    {
+      "id": "formal-distance-hp42-partial-4225",
+      "date": "2027-01-01T06:11:32Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Incrementele formele controle: 4.225 bruikbare rapporten",
+      "summary": "De controle van 448 Lean-modules levert 26 nieuw geslaagde en 387 hergebruikte modules op. Er zijn 108 nieuwe bruikbare stellingrapporten, één mislukte module en 34 daardoor geblokkeerde modules. De zeven rapporten van de mislukte module tellen niet mee. De uitkomst is partieel; de eerdere volledig geslaagde bundel bevatte 4.104 rapporten. Geen nieuwe fysieke QTM-grens.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-sparse-elimination-50",
+      "date": "2027-01-01T06:46:25Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Compacte eindige certificaten: 50 schrappingen",
+      "summary": "Binnen de vaste bank van 623 vragen, maximaal 349 woordparen en 1.192 beeldtoetsen is de eerdere uitsluiting van één specifieke beeldtoets teruggebracht van 1.933 naar 50 gecontroleerde schrappingen. Twee volstaan wanneer alleen de uitgesloten toets wordt verondersteld; 48 in tien ronden wanneer beide onderscheiden toetsen worden verondersteld. Een afzonderlijke prijscontrole met gedeelde invoer controleert alle 623 rijminima per schrapping. Alle 50 enkelvoudige weglatingen breken deze specifieke afleiding; dit is geen bewijs van mondiale minimaliteit. Onder voorwaarden voor hergebruik van geldige eerdere prijzen blijven 562 concrete optiecontroles over. De twee nieuwe Lean-modules bevatten zeven nog open rapporten en de concrete uitsluitingscertificaten zijn niet formeel gesloten. Geen fysieke QTM-aanscherping.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-hp43-complete-4501",
+      "date": "2027-01-01T06:49:43Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Volledige incrementele Lean-bundel: 4.501 rapporten",
+      "summary": "Na herstel van de eerdere bewijsfout zijn alle 452 modules van deze vastgelegde bundel succesvol behandeld: 39 nieuw gecompileerd en 413 hergebruikt. De 4.225 hergebruikte rapporten sluiten aan bij de voorgaande partiële controle; 276 nieuwe rapporten brengen het totaal op 4.501, zonder mislukte of geblokkeerde modules. De bundel omvat de eerdere bronverplichtingen tot en met het checkpoint over de noodzakelijke beeldtoets; de daarna toegevoegde compacte certificaten met zeven rapporten vallen er niet onder. Formele stellingcontrole is geen certificering van alle concrete externe tellingen, geen nieuwe fysieke afstandsgrens en geen bewijs van algemene puzzeloptimaliteit.",
+      "status": "result"
     }
   ]
 }
