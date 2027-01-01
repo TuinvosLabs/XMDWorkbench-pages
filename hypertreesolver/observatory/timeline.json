@@ -4120,6 +4120,15 @@
       "title": "Incrementele Lean-bundel: 4.546 rapporten en noodzakelijke steun",
       "summary": "De bundel van 460 modules is volledig succesvol behandeld: vijf nieuw gecompileerd en 455 hergebruikt. Alle 455 hergebruiksleutels sluiten aan op de voorgaande succesvolle bundel. De 32 unieke nieuwe stellingrapporten gebruiken uitsluitend toegestane axioma's en brengen het totaal op 4.546. Geen mislukte of geblokkeerde modules. De semantische uitsluiting en noodzakelijke steun voor de vaste 623 vragen zijn nu formeel gecontroleerd binnen het gegeven tabelcontract: aanwezigheid van de onderzochte toets vereist minstens 350 woordparen of 1.193 beeldtoetsen. De concrete latere bovengrensgetuigen en de oorspronkelijke afzonderlijke eliminatiepropositie vallen buiten deze formele sluiting. Dit is geen schone eindverificatie of nieuwe fysieke afstandsgrens.",
       "status": "result"
+    },
+    {
+      "id": "light-pair-original-pool-five-cuts-two-rounds",
+      "date": "2027-01-01T08:58:31Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Vijf schrappingen in twee ronden vanaf de oorspronkelijke voorraad",
+      "summary": "Voor de vaste 623 vragen en 2.798 voorspelde opties, met beide toetsen aangekocht en zonder vooraf uitgesloten toets, vervangt een nieuw eindig gecontroleerd certificaat 48 schrappingen in tien ronden door vijf schrappingen in twee ronden. Drie gelijktijdige schrappingen maken twee volgende schrappingen mogelijk; herstel van één van de eerste drie heft de strikte tweede prijsmarge op. 42 directe positieve prijscontroles en 4.356 eindige controles van de prijsverdelingsregel ondersteunen het resultaat. De oorspronkelijke afzonderlijke uitsluitingspropositie is nu buiten Lean gecontroleerd; acht nieuwe Lean-rapporten zijn nog open. Geen claim van globale minimaliteit, gemeten versnelling, fysieke QTM-reductie of primitieve optimaliteit.",
+      "status": "active"
     }
   ]
 }
