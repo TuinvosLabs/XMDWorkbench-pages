@@ -4264,6 +4264,15 @@
       "status": "active",
       "title": "Zes minimale dekkingsvormen en achttien lokale voorwaarden",
       "summary": "Voor drie onafhankelijke producten die uitsluitend toegelaten gebruikspatronen bevatten, levert de abstracte eindige controle zes minimale dekkingsvormen op, afgezien van de namen van de selecties. Elk bevat een partitie van acht, vier en twee patronen en vereist achttien lokale gebruiksmogelijkheden. Van 95.284 ongeordende drietallen zijn 25 volledige dekkingen binnen deze begrenzing gevonden. Een aparte controle van 551.368 benoemde drietallen bevestigt de noodzaak van de drie lokale uitsluitingsvoorwaarden; het afzonderlijk weglaten daarvan geeft abstracte tegenvoorbeelden. Voor de drie specifieke bestaande selecties van elk 349 woordparen en 1.193 beeldtoetsen bevestigen 4.188 kandidaatcontroles de lokale verdeling van zeven, zes en vijf mogelijkheden en drie afwezigheden. De volledige rijverplichtingen en de 636 verschillende getuigen veranderen niet; dezelfde geometrielezer wordt hergebruikt. Veertien nieuwe formele stellingrapporten wachten op verificatie. Geen vervanging van de prijsbewijzen, algemene optimaliteitsclaim of fysieke QTM-reductie."
+    },
+    {
+      "id": "formal-distance-82-odd-core-provenance-135",
+      "date": "2027-01-01T14:41:01Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Herkomstcontrole bevestigt formele deelketen voor minstens 82 oneven kernwerkingen",
+      "summary": "De herkomstcontrole van de eerder beschreven kandidaatstelling voor de vaste 3^5-geometrie volgt 182 benodigde modules terug naar een geslaagd deel van een eerdere incrementele Lean-controle: 89 nieuw gebouwde modules met 1.993 stellingrapporten en 93 hergebruikte modules met 725 rapporten. Het oorspronkelijke stellingrapport en de overeenkomende latere hergebruiksregistratie zijn aangetroffen. Binnen dit contract bestaan voor elke combinatie van vijf zware relatieve K1-paardoelen met lokaal minimum zes en één volledig gemarkeerd K2-stuk met willekeurige beginplaats en toelaatbaar volledig relatief eindkader minstens 82 verschillende doelafhankelijke oneven kernwerkingen, elk met exact minimum 31 fysieke QTM. De kernfamilie wordt na de doelkeuze bepaald; dit is geen garantie voor iedere vooraf voorgeschreven kern, twee stukken of de gehele kubus. Het betreft een gereconcilieerde incrementele deelketen, geen nieuwe schone eindverificatie of onafhankelijke wetenschappelijke beoordeling."
     }
   ]
 }
