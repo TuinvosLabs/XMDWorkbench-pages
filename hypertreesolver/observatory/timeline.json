@@ -4282,6 +4282,33 @@
       "status": "active",
       "title": "Concrete prijscertificaten en compacte dekkingsregels formeel gecontroleerd",
       "summary": "De incrementele Lean-controle is geslaagd voor alle 515 modules: 485 hergebruikte modules met 4.765 rapporten en 30 nieuw gebouwde modules met 234 unieke stellingrapporten, samen 4.999. Alle 234 nieuwe rapporten komen overeen met de verwachte stellingen en gebruiken uitsluitend toegestane axioma's. De concrete prijsafleiding voor het exacte gebruikspatroongebied bij maximaal 349 woordparen, inclusief de uitsluiting van dekking door slechts twee vaste selecties bij maximaal 1.193 beeldtoetsen per selectie, is gecontroleerd. De drie constructieve selecties, de equivalentie met zeven volledige patrooncontroles en drie lokale controles, en de karakterisering met achttien lokale gebruiksmogelijkheden onder de betreffende voorwaarden zijn eveneens formeel gecontroleerd. De latere onderzoeksuitbreidingen vallen buiten deze bundel. Dit is een geslaagde incrementele controle, geen schone eindverificatie, algemene fysieke QTM-reductie of onafhankelijke wetenschappelijke beoordeling."
+    },
+    {
+      "id": "formal-distance-adaptive-query-complexity-136",
+      "date": "2027-01-01T14:58:22Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Adaptieve patrooncontrole: zes vragen in plaats van tien",
+      "summary": "In het abstracte productmodel met drie onafhankelijke producten, drie actieve voorwaarden, één vrije bit en gescheiden lage ankers zijn zes adaptieve vragen noodzakelijk en voldoende, ook bij volledige antwoorden. Voor vooraf vastgelegde vragen zijn negen nodig met alle passende antwoorden en tien bij één willekeurig passend antwoord of ja/nee. Voor k producten zijn de op papier afgeleide scherpe aantallen respectievelijk 2k, 2k + k(k-1)/2 en 2^k - 1 + k. De eindige controles omvatten 95.284 ongeordende drietallen, waarvan 3.800 volledig dekken; 114 daarvan missen zonder scheidingsvoorwaarde een gekoppelde keten. Alle 60 succesvolle adaptieve antwoordpaden voor de 34 volledig dekkende gescheiden drietallen zijn gecontroleerd. De zes concrete eindpunten zijn eerder aangetroffen; 3.738 directe rijverplichtingen zijn een afgeleide telling, geen verdere reductie van de 636 unieke getuigen. Algemene afleiding op papier en eindige producentcontroles; de 14 nieuwe Lean-rapporten zijn op dit checkpoint nog open. Geen fysieke QTM-grens of gemeten versnelling."
+    },
+    {
+      "id": "formal-distance-deletion-only-query-137",
+      "date": "2027-01-01T15:43:15Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Eén vraag volstaat onder vaste selectie en uitsluitend verwijdering",
+      "summary": "De zes-vragenondergrens voor het abstracte productmodel is eindig getoetst op zeven invoeren: optimale diepte zes, geen van 537.824 geordende reeksen van lengte vijf onderscheidt alle gevallen; bij lengte zes slagen 46.080 van 7.529.536. Bij drie specifieke bestaande selecties van elk 349 woordparen en 1.193 beeldtoetsen, uitsluitend verwijdering en behoud van dekking van alle 623 rijen per selectie, is de situatie anders. Van de 1.542 middelen per selectie zijn respectievelijk 1.541, 1.542 en 1.542 noodzakelijk; slechts één middel is optioneel. De twee haalbare gezamenlijke dekkingen bevatten zeven of veertien patronen. Zeven mogelijke ja/nee-vragen onderscheiden deze twee gevallen; één is voldoende en nul niet. De eindige toets omvat 652.281 rij-paarcontroles en 2.415 getekende vergelijkingen. Twee berekeningen delen de decoder. De 11 nieuwe Lean-rapporten zijn nog open en de concrete volledigheidsvoorwaarden zijn nog niet formeel ingevuld. Geen generalisatie naar vervanging van middelen, andere selecties, fysieke QTM of gemeten uitvoeringstijd."
+    },
+    {
+      "id": "formal-distance-hp52-partial-4999",
+      "date": "2027-01-01T15:48:08Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Adaptieve constructie nog niet volledig formeel geverifieerd",
+      "summary": "De incrementele controle van 516 modules eindigde partieel: alle 515 eerder bruikbare modules met 4.999 rapporten zijn hergebruikt, één nieuwe module is mislukt en geen modules zijn geblokkeerd. Alle 515 hergebruiksleutels sluiten aan op de voorgaande succesvolle bundel. De nieuwe module bevat vereenvoudigingsfouten in de concrete constructie; twee gerapporteerde stellingen gebruiken een onvoltooide bewijsstap. Geen van de 14 rapporten uit deze module wordt als bruikbaar geteld. De laatste volledig geslaagde incrementele bundel blijft 515 modules en 4.999 rapporten. De latere elf stellingen vallen buiten deze controle. Geen nieuwe fysieke afstandsgrens of onafhankelijke wetenschappelijke beoordeling."
     }
   ]
 }
