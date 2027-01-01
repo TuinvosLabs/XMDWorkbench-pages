@@ -3931,6 +3931,24 @@
       "title": "32 van 623 vragen hebben uitsluitend nulbedragen",
       "summary": "Binnen de vaste lichte certificaatbanken zijn bij 32 vragen alle drie prijsvoorwaarden triviaal voldaan; dit betreft 528 van 2.798 gezamenlijke opties. De overige 591 vragen bevatten een positief bedrag. Een eindige tegenvoorbeeldtoets maakt duidelijk dat alleen de eerste kolom bekijken onjuist is. Voor willekeurige parenlijsten binnen de rijgrenzen is één vaste optie een tegenvoorbeeld bij alle 591 positieve vragen; die optie komt niet in de werkelijke verruimde producten voor. Dit bewijst dus niet dat elke afzonderlijke controle van de werkelijke producten noodzakelijk is. De oorspronkelijke aankoopvoorwaarde, volledige rij-insluiting en alle markerwaarnemingen blijven behouden. De vijftien nieuwe Lean-rapporten staan nog open. Geen fysieke tweestukkenafstand, universele catalogusdekking of nieuwe QTM-grens.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-threshold-fixed-order-178698",
+      "date": "2027-01-01T03:01:15Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Vroegtijdig stoppen verlaagt het aantal recordbezoeken",
+      "summary": "Voor 590 resterende actieve vragen in de vaste lichte certificaatbanken vergelijkt een eindige toets 2.269 gezamenlijke opties en 6.794 toepasselijke prijsongelijkheden. Bij niet-negatieve bijdragen mag de optelling stoppen zodra de drempel bereikt is. Onder alle 120 vaste volgordes van vijf volledige bijdragen is de beste gezamenlijke volgorde goed voor 179.369 recordbezoeken; twee vaste volgordes per prijskolom bereiken samen 178.698, tegenover 312.785 bij volledige optelling. Dit minimum geldt uitsluitend binnen deze klasse van vaste volgordes en het expliciete telmodel. Een werkelijk voorkomende optie weerlegt een vaste afkap na vier bijdragen. De oorspronkelijke rij-insluiting, markerwaarnemingen en prijsvoorwaarden blijven behouden. Acht nieuwe Lean-rapporten zijn nog open. Geen gemeten tijdwinst, fysieke QTM-reductie of universele optimaliteit.",
+      "status": "active"
+    },
+    {
+      "id": "light-pair-joint-credit-floor-12-of-32",
+      "date": "2027-01-01T03:45:49Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Twaalf noodzakelijke paarbijdragen blijven bestaan bij volledige richtingstoets",
+      "summary": "Voor één grote resterende vraag in de vaste lichte certificaatbanken bevestigt de eindige prijscontrole 32 gezamenlijke opties. Bij ongewijzigde afzonderlijke testbijdragen zijn voor twaalf opties elk twee aanvullende paareenheden nodig in de tweede prijsvoorwaarde; één eenheid is onvoldoende. De overige twintig vereisen geen aanvullende paareenheden in deze voorwaarde. Een afzonderlijke volledige richtingstoets over beide woordbanken voert 5.300 markervergelijkingen uit en vindt precies dezelfde 32 opties, inclusief alle twaalf kritieke paren. De prijscontrole omvat 160 afzonderlijke variaties van de paarbijdrage. Dit is een noodzakelijkheid binnen een vaste universele prijstoets, niet een eis dat een concrete aankoop alle twaalf paren tegelijk kiest. De voorgestelde formele overdracht en verdere reductie van de resterende bewijsverplichtingen zijn nog niet door Lean bevestigd. Geen nieuwe fysieke QTM-grens, volledige kubusoplossing of onafhankelijke wetenschappelijke acceptatie.",
+      "status": "active"
     }
   ]
 }
