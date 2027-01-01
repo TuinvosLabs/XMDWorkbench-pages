@@ -4327,6 +4327,51 @@
       "status": "active",
       "title": "Herstel van middelen in de eerste selectie via projectie zonder onderscheidende toets",
       "summary": "Onder dezelfde beperking tot verwijdering uit drie vaste selecties met volledige dekking van alle 623 rijen per selectie, levert de eerste selectie een projectie op 1.192 oorspronkelijke beeldtoetsen zonder de onderscheidende toets. Daarmee geeft de afleiding op papier behoud van alle 349 oorspronkelijke woordparen en alle overige beeldtoetsen. Voor selectie twee en drie is alleen het algemene behoud van alle beeldtoetsen afgeleid; het formele herstel van hun woordparen blijft open. De eindige producentcontrole vergelijkt 33.920 getekende eindpunt-woordcombinaties vóór betalingsfiltering en vindt overeenkomst voor alle 1.869 rij-optieverzamelingen met de eerdere berekening in omgekeerde evaluatievolgorde. Zonder gebruik van de onderscheidende toets zijn respectievelijk 623, 621 en 622 rijen bedienbaar; voor alle 349 woordparen per selectie zijn in de eindige toets noodzakelijke rijgetuigen gevonden. Beide berekeningen delen de decoder. De zeven nieuwe Lean-stellingen vallen buiten de reeds aangevraagde controle van 37 eerdere rapporten, die op dit checkpoint nog geen resultaat heeft. De afleiding gaat over lidmaatschap van middelen, niet lengte bij duplicaten. Geen nieuwe fysieke QTM-grens, algemene optimaliteit of onafhankelijke wetenschappelijke beoordeling."
+    },
+    {
+      "id": "formal-distance-shared-pair-panel-140",
+      "date": "2027-01-01T16:59:33Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Eén gezamenlijke rijlijst voor twee paarbewijzen: minimum 350",
+      "summary": "Voor de twee resterende paarhelften van de vaste selecties, met 349 woordparen per selectie en de oorspronkelijke volledige dekking van alle 623 vragen, ondersteunt de begrensde producenttoets een minimum van 350 verschillende getuigenrijen. De ondergrens volgt uit 350 onverenigbare verplichtingen; de constructieve lijst dekt ook de derde selectie in de eindige toets. Voor 345 gemeenschappelijke paren volstaat één gezamenlijke controle per paar; acht overige lokale controles gebruiken vijf extra rijen. Daarmee worden 698 losse paarverplichtingen vervangen door 353 controles voor de bovengrens. Een tegenproef toont dat een lijst van 349 voor één selectie de andere niet noodzakelijk dekt en dat de betalingsvoorwaarde wezenlijk is. De algemene ondergrens is op papier afgeleid; de formele constructieve bovengrens vereist nog de gedeelde getuigenpremisse. Alle tien nieuwe Lean-rapporten zijn op dit checkpoint nog open. De tickethelften en volledige rijdekking blijven afzonderlijke verplichtingen. Geen nieuwe fysieke QTM-grens, algemene optimaliteit of gemeten versnelling."
+    },
+    {
+      "id": "formal-distance-hp53-partial-5022",
+      "date": "2027-01-01T17:14:04Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "23 aanvullende Lean-rapporten; adaptieve constructie nog partieel",
+      "summary": "De vastgepinde incrementele controle van 519 modules hergebruikt 515 eerder bruikbare modules met 4.999 rapporten en levert 23 nieuwe unieke rapporten uit drie geslaagde modules, samen 5.022. De regels voor deelverzamelingen, adaptieve vraagtranscripten en de onderscheidende toets zijn daarmee formeel gecontroleerd binnen hun oorspronkelijke voorwaarden. Eén module voor de gepaarde constructie is mislukt met zes vereenvoudigingsfouten; alle 14 rapporten uit die module zijn uitgesloten, ook de rapporten zonder onvoltooide bewijsstap. Geen geblokkeerde modules. De laatste volledig geslaagde incrementele bundel blijft op dit checkpoint de eerdere 515 modules. Geen schone eindverificatie, nieuwe fysieke QTM-grens of onafhankelijke wetenschappelijke beoordeling."
+    },
+    {
+      "id": "formal-distance-shared-panel-forecast-141",
+      "date": "2027-01-01T17:47:43Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Veilige bovenschatting maakt 345 gedeelde rijgetuigen controleerbaar",
+      "summary": "De nieuwe afleiding gebruikt een overbenadering van de fysieke opties in de vereniging van de twee vaste selecties. Van 345 gemeenschappelijke rijgetuigen hebben er zonder filters 134 één voorspelde optie, met alleen het paarfilter 286, met alleen het betalingsfilter 324 en met beide filters alle 345. De producenttoets vergelijkt 2.798 voorspelde met 2.583 exacte opties; op de vaste verenigingen komen alle betaalde rij-optieverzamelingen overeen, samen 660 opties verdeeld over 623 rijen. De lezers delen brongegevens en decoder. Een tegenvoorbeeld bij toevoeging van één paar laat zien dat de omgekeerde implicatie van voorspelde naar fysieke mogelijkheid niet geldig is. De vijf lokale uitzonderingsrijen blijven nodig. De 14 nieuwe modules met 111 verwachte stellingrapporten zijn nog open. De constructieve bovengrens voor de gezamenlijke lijst van 350 rijen blijft afhankelijk van deze formele voltooiing. Geen fysieke QTM-reductie of gemeten snelheidstoename."
+    },
+    {
+      "id": "formal-distance-hp54-complete-5053",
+      "date": "2027-01-01T17:55:31Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Volledige incrementele controle hersteld: 5.053 rapporten",
+      "summary": "De nieuwe incrementele Lean-bundel is geslaagd voor 521 modules: 518 hergebruikte modules met 5.022 eerdere rapporten en drie nieuw gebouwde modules met 31 unieke stellingrapporten met uitsluitend toegestane axioma's, samen 5.053. De eerder mislukte gepaarde constructie, de herstelregels voor de eerste selectie en de gezamenlijke ondergrens van 350 getuigenrijen zijn binnen deze bundel formeel gecontroleerd. De ondergrens voor de twee vaste paarhelften vereist niet de gedeelde getuigenpremisse; de constructieve minimaliteitsstelling vereist deze nog wel. De latere nieuwe modules voor de gedeelde getuigen en overdracht naar de derde selectie vallen buiten de geslaagde bundel. Geen schone eindverificatie, algemene puzzeloptimaliteit of nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-two-of-three-support-basis-142",
+      "date": "2027-01-01T17:57:22Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Twee van drie paarbewijzen bepalen het derde",
+      "summary": "Voor een eindige verzameling eisen geldt de nieuwe algemene afleiding op papier: iedere geschikte getuigenlijst raakt een doelverzameling precies wanneer minstens één oorspronkelijke getuigenverzameling daarin is opgenomen. Voor de drie vaste selecties levert de begrensde producenttoets uit 1.047 paarverplichtingen 357 verschillende getuigenverzamelingen en 350 inclusieminimale, onderling disjuncte verzamelingen. Elk van de drie combinaties van twee selecties levert dezelfde minimale familie, zodat iedere lijst die twee paarhelften dekt ook de derde dekt. Van de 350 keuzes liggen er 237 vast; de overige 113 hebben alternatieven binnen hun eigen getuigenverzameling. Een afzonderlijke voldoende overdracht gebruikt vijf lokale controles in plaats van een nieuwe tabel van 349 paargetuigen. De algemene equivalentie, noodzakelijkheid en minimale familie zijn eindig getoetst; de tien nieuwe Lean-rapporten en de eerdere constructieve gedeelde getuigen blijven open. De 623 oorspronkelijke vragen, tickethelften en herstelvoorwaarden blijven afzonderlijk vereist. Geen nieuwe fysieke QTM-grens, gemeten versnelling of algemene puzzeloptimaliteit."
     }
   ]
 }
