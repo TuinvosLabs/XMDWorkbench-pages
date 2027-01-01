@@ -4480,6 +4480,33 @@
       "status": "active",
       "title": "Volledige testdiepte aan beide kanten van een prijsgrens",
       "summary": "Onder de onafhankelijke productvoorwaarden heeft iedere correcte deterministische beslisboom bij iedere overgang tussen aangrenzende prijzen met verschillende uitkomsten aan beide kanten een invoer die de volledige testdiepte vergt. De getuigen mogen van de boom en de gekozen kant afhangen. Een afzonderlijke gelabelde minimaxcontrole bevestigt 4, 14 en 104 predicaat-prijscombinaties op respectievelijk 3, 6 en 216 profielen, met dieptes 2, 3 en 14. Dit geldt niet voor ieder prijsniveau: op de maximale prijs van C kan één test de prijs nul uitsluiten. De prijsbehoudende inbedding van de concrete C-profielen blijft een expliciete formele bewijsverplichting; 22 nieuwe Lean-rapporten zijn nog open. Geen wijziging in fysieke QTM of algemene optimaliteit."
+    },
+    {
+      "id": "formal-distance-five-residual-demands-152",
+      "date": "2027-01-01T23:03:21Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Vijf getuigenblokken bepalen de aanvullingsprijs van C",
+      "summary": "Voor de derde vaste selectie dekken geldige beginlijsten volgens de conditionele afleiding alle 345 eisen buiten vijf disjuncte resterende getuigenblokken. De prijs is het aantal nog niet geraakte blokken; een vast voorstuk, vaste volgorde of afwezigheid van herhalingen is niet vereist. De eindige toets bevestigt de 345 gedwongen eisen en vergelijkt alle 16.384 testprojecties, waarvan 12.288 geldig. Twee lijsten van gelijke grootte hebben verschillende prijzen; een ongeldige lijst kan alle vijf blokken raken en toch een andere noodzakelijke eis missen. De voorwaarde van volledige C-dekking blijft daarom essentieel. De nieuwe bron vult de prijsbehoudende inbedding in de voorgaande conditionele afleiding in, maar de tien nieuwe Lean-rapporten zijn nog open. Kosten tellen toegevoegde rijen of lidmaatschapstests, geen fysieke QTM."
+    },
+    {
+      "id": "formal-distance-hp58-complete-5243",
+      "date": "2027-01-01T23:30:48Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formele verificatie: 5.243 bruikbare rapporten",
+      "summary": "De volledige incrementele controle HP58 omvat 545 modules: twee nieuw gebouwde modules met 16 unieke stellingrapporten en 543 hergebruikte modules met 5.227 rapporten uit HP57. Alle 543 hergebruikssleutels komen overeen met HP57; de nieuwe rapporten gebruiken uitsluitend toegestane Lean-axioma's, zonder fouten. De vaste en adaptieve aanvullingsgrenzen van respectievelijk drie en twee rijen voor selectie B, het criterium voor één lidmaatschapstest en de algemene omgekeerde overdracht onder de gestelde voorwaarden zijn formeel gecontroleerd. De latere numerieke C-toepassing en aanvullende prijsstellingen vallen buiten deze bundel. Dit is een incrementele controle, geen schone herbouw of onafhankelijke wetenschappelijke eindbeoordeling. Geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-c-exact-repair-observations-153",
+      "date": "2027-01-01T23:41:39Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Eén vraag garandeert vier rijen; exacte reparatie vereist veertien",
+      "summary": "Voor geldige beginlijsten van de derde vaste selectie heeft de minimale aanvullingsprijs bereik 0 tot en met 4. De beoogde scherpe vaste prijs is vijf rijen en de adaptieve worstcaseprijs vier; precies twee afzonderlijke lidmaatschapstests kunnen elk zelfstandig een geschikte aanvulling van vier rijen kiezen. De eindige toetsen vinden 24 minimale vaste verzamelingen en bevestigen beide éénvraagstrategieën op alle 12.288 uitbreidbare projecties. Een optimale aanvulling per bereikbaar blad van een deterministische beslisboom vergt in het slechtste geval veertien vragen: iedere afzonderlijke wijziging aan de kritieke lijst verandert de optimale prijs. De toets controleert 24.576 aanvullingen op twee vertegenwoordigers per geldig profiel, met gedeelde tabelinvoer. De voldoende richting geeft alleen bestaan van een optimale aanvulling per blad; een uitvoerbare decoder ontbreekt nog. Een uitbreidbare projectie is niet vanzelf een geldige beginlijst. De drie nieuwe modules met 23 Lean-rapporten zijn nog niet formeel gecontroleerd. Geen nieuwe fysieke QTM-grens, algemene puzzeloptimaliteit of gemeten versnelling."
     }
   ]
 }
