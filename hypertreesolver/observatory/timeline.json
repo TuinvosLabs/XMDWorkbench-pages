@@ -4210,6 +4210,24 @@
       "status": "active",
       "title": "Drie in plaats van vier strikte prijscertificaten",
       "summary": "Voor de twee uitzonderlijke gebruikspatronen binnen dezelfde vaste bank kunnen twee van de vier eerdere prijsgevallen één gemeenschappelijke tabel gebruiken. De drie resterende strikte marges zijn 2, 1 en 2. Gehele tegenproeven sluiten vijf van de zes mogelijke samenvoegingen uit: drie tabellen zijn noodzakelijk en voldoende binnen deze specifieke certificaatopzet. De nieuwe gedeelde tabel volstaat niet voor de gewone ondergrens zonder gebruikseis; de oudere vier tabellen behouden daarom hun functie. De drie prijstabellen zijn iets anders dan de drie concrete selecties die de bovengrenzen leveren. Vijf nieuwe formele stellingrapporten en de concrete certificaatinstanties wachten op Lean. Geen gemeten versnelling, algemene bewijsminimaliteit of fysieke QTM-winst."
+    },
+    {
+      "id": "light-pair-three-concrete-price-witnesses-131",
+      "date": "2027-01-01T12:40:06Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Drie concrete prijstabellen en onafhankelijke getekende toets",
+      "summary": "De drie eerder afgeleide strikte prijstabellen zijn concreet ingevuld voor de vaste bank van 623 vragen en maximaal 349 woordparen. De teruggelezen minima overschrijden de respectieve capaciteiten met 1, 2 en 2 prijseenheden. Alle 1.869 afzonderlijke verhogingen van een rijminimum met één eenheid falen. Zonder de uitzonderingsvoorwaarden verdwijnt elke strikte marge. Een afzonderlijke getekende markercontrole bevestigt met 111.920 vergelijkingen dezelfde 2.583 exacte opties uit 2.798 voorselecties als de matrixlezer. Van de 215 afgewezen opties falen 192 op plaats, 18 aanvullend op as en vijf uitsluitend op teken. Alle 38 te goedkope kandidaten zijn fysiek ongeldig binnen deze bank. De 25 nieuwe Lean-modules met 195 verwachte rapporten zijn nog niet formeel gecontroleerd; de concrete uitsluitingscertificaten en het volledige exacte spectrum blijven open. Prijseenheden zijn geen fysieke QTM-afstand."
+    },
+    {
+      "id": "formal-distance-hp49-complete-4756",
+      "date": "2027-01-01T12:48:01Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Incrementele Lean-verificatie volledig geslaagd: 4.756 rapporten",
+      "summary": "De vastgepinde bundel van 484 modules is volledig geslaagd: 477 gecontroleerd hergebruikt met 4.696 eerdere rapporten en zeven nieuw gecompileerd met 60 unieke rapporten met uitsluitend toegestane axioma's. Geen mislukte of geblokkeerde modules. De eerder open afleidingen voor werkelijke gebruikers, drie vaste selecties, de voorwaardelijke prijsgrenzen en het gebruiksspectrum zijn binnen deze bundel formeel gecontroleerd. De concrete nieuwe prijscertificaten uit het volgende checkpoint vallen buiten deze bundel. Geen schone eindverificatie, algemene puzzeloptimaliteit of nieuwe fysieke QTM-grens."
     }
   ]
 }
