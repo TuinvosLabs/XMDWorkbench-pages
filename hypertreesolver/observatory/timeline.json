@@ -4129,6 +4129,24 @@
       "title": "Vijf schrappingen in twee ronden vanaf de oorspronkelijke voorraad",
       "summary": "Voor de vaste 623 vragen en 2.798 voorspelde opties, met beide toetsen aangekocht en zonder vooraf uitgesloten toets, vervangt een nieuw eindig gecontroleerd certificaat 48 schrappingen in tien ronden door vijf schrappingen in twee ronden. Drie gelijktijdige schrappingen maken twee volgende schrappingen mogelijk; herstel van één van de eerste drie heft de strikte tweede prijsmarge op. 42 directe positieve prijscontroles en 4.356 eindige controles van de prijsverdelingsregel ondersteunen het resultaat. De oorspronkelijke afzonderlijke uitsluitingspropositie is nu buiten Lean gecontroleerd; acht nieuwe Lean-rapporten zijn nog open. Geen claim van globale minimaliteit, gemeten versnelling, fysieke QTM-reductie of primitieve optimaliteit.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-omission-exact-payment-909",
+      "date": "2027-01-01T09:45:11Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Verplichte toetskeuzes en gezamenlijke exacte betaling",
+      "summary": "Voor de vaste 623 vragen zijn twee doorsneden met uitsluiting van een specifieke beeldtoets onderzocht: bij maximaal 1.192 toetsen is de beoogde scherpe grens 350 woordparen en bij maximaal 349 paren 1.193 toetsen. De concrete getuigen zijn eindig gecontroleerd; toevoegen van de uitgesloten toets kan een andere toets vermijdbaar maken. Onder de oorspronkelijke maxima van 349 paren en 1.192 toetsen, met de eerste eerder onderzochte toets afwezig en de tweede inbegrepen, is de totale betaalcapaciteit 12.608 eenheden, precies gelijk aan de som van de eisen van alle 623 vragen. Vanuit 2.543 opties met exacte betaling resteren na 17 gelijktijdige eliminatieronden 909 opties, tegenover 910 bij afzonderlijke controle. De noodzakelijke voorwaarden omvatten ten minste 262 specifieke paren en 1.085 specifieke toetsen. Een tegenvoorbeeld laat zien waarom afzonderlijke aanwezigheid onvoldoende is. Twintig nieuwe Lean-rapporten en de formele overdracht van de iteratie zijn nog open. Geen volledige grenscurve, globale oplossing, fysieke afstandswinst of primitieve optimaliteit.",
+      "status": "active"
+    },
+    {
+      "id": "formal-distance-hp46-complete-4655",
+      "date": "2027-01-01T09:47:29Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Incrementele Lean-bundel: 4.655 rapporten en concrete getuigen",
+      "summary": "De incrementele bundel van 472 modules is volledig geslaagd: twaalf nieuw gecompileerd en 460 hergebruikt. Alle 460 hergebruiksleutels sluiten aan op de voorgaande succesvolle bundel. De 109 unieke nieuwe stellingrapporten gebruiken uitsluitend toegestane axioma's en brengen het totaal op 4.655. Er zijn geen mislukte of geblokkeerde modules. De concrete naburige bovengrensgetuigen voor de vaste 623 vragen en de oorspronkelijke afzonderlijke uitsluiting met vijf schrappingen zijn nu formeel gecontroleerd binnen het gegeven tabelcontract. De daarna ontwikkelde drie modules met twintig rapporten en de gezamenlijke eindige eliminatie blijven buiten deze bundel. Geen schone eindverificatie, nieuwe fysieke QTM-grens of primitieve optimaliteit.",
+      "status": "result"
     }
   ]
 }
