@@ -4012,6 +4012,15 @@
       "title": "9.663.676.416 selecties binnen één verbonden familie",
       "summary": "Twee eindige telmethoden met gedeelde invoertabellen onderzoeken alle 623 vaste vragen met vijf lichte relatieve paren, identiteitskern, twee voorgeschreven beelden per vraag en dezelfde vaste woordbanken. Bij 349 woordparen en 1.192 beeldtoetsen levert het wijzigen van uitsluitend de paren 337 vaste paren plus twaalf onafhankelijke binaire keuzes op: 4.096 paarverzamelingen. De bijbehorende familie bevat 2.359.296 toetsverzamelingen. De twee eindige insluitingscontroles geven een verbonden familie van precies 9.663.676.416 verschillende selecties wanneer per stap slechts één van beide verzamelingen verandert en de dekking en grenzen behouden blijven. Een gelijktijdige wissel van beide verzamelingen levert nog een geldige selectie buiten deze familie; het totale aantal is dus minstens 9.663.676.417 en blijft open. De telling betreft verzamelingen, niet toewijzingen, fysieke puzzelstanden of QTM. Achttien nieuwe Lean-rapporten voor dit checkpoint zijn nog niet geverifieerd; de concrete telling is buiten Lean uitgevoerd.",
       "status": "active"
+    },
+    {
+      "id": "light-pair-mandatory-test-corner-905",
+      "date": "2027-01-01T05:57:06Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "title": "Verplichte beeldtoets en scherp minimum bij een aanvullende eis",
+      "summary": "Voor alle 623 vragen van de vaste lichte certificaatbanken scherpen twee eindige controles de noodzakelijke voorwaarden aan bij maximaal 349 woordparen en 1.192 beeldtoetsen. Van twee onderscheiden beeldtoetsen moet de tweede aanwezig zijn en mag de eerste niet voorkomen. Als aanwezigheid van de eerste verplicht wordt, is bij dezelfde grens van 1.192 beeldtoetsen precies 350 woordparen het minimum; een volledige eindig gecontroleerde selectie bereikt dat aantal. De stapsgewijze uitsluiting van onbetaalbare opties laat zowel uit 2.798 verruimde als uit 2.583 volledig getoetste gezamenlijke opties dezelfde 905 vraag-paarcombinaties over. Binnen deze grenzen zijn minstens 262 specifieke paren en 1.085 specifieke toetsen verplicht. De resterende opties zijn geen telling van geldige selecties en de eerdere verbonden familie wordt niet als volledig verondersteld. De drie nieuwe Lean-rapporten en de formele certificering van de eindige uitsluitingen zijn nog open. Geen fysieke QTM-aanscherping of algemene optimaliteit.",
+      "status": "active"
     }
   ]
 }
