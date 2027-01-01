@@ -4462,6 +4462,24 @@
       "status": "active",
       "title": "Eén kritieke C-lijst onderscheidt alle veertien noodzakelijke tests",
       "summary": "De eindige controle met twee kaderrepresentaties vergelijkt 1.246 betaalde bedieningsverzamelingen voor de eerste en derde vaste selectie. Twintig bedieningen verdwijnen op zeventien rijen binnen de gekozen grens van 23. Van de 16.384 mogelijke doorsneden van de veertien relevante rij-indices zijn 12.288 geldig voor C; de exacte aanvullingsprijs is 0, 1, 2, 3 of 4 voor respectievelijk 1.785, 5.617, 4.357, 527 en 2 doorsneden. Eén kritieke lijst van 350 rijen kost drie aanvullende rijen: elk van twee verwijderingen verhoogt de prijs naar vier, elk van twaalf toevoegingen verlaagt haar naar twee. Een exacte adaptieve procedure die één van deze veertien tests overslaat kan de kritieke lijst niet van de overeenkomstige buurlijst onderscheiden. Dit is een eindige producenttoets plus wiskundige afleiding; 22 nieuwe Lean-rapporten zijn nog open en het adaptieve beslisboomargument is niet afzonderlijk in Lean geverifieerd. Geen nieuwe fysieke QTM-grens of algemene puzzeloptimaliteit."
+    },
+    {
+      "id": "formal-distance-boolean-price-depth-150",
+      "date": "2027-01-01T22:00:37Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Ook één bit over de herstelprijs vereist de volledige testdiepte",
+      "summary": "Voor de drie vaste selectieprojecties vragen alle niet-constante ja-neevragen over de minimale aanvullingsprijs in het slechtste geval respectievelijk 2, 3 en 14 afzonderlijke lidmaatschapstests, ook bij adaptieve keuze. Een eindige minimaxcontrole bevestigt dit voor respectievelijk 2, 6 en 30 predicaten. De wiskundige afleiding vereist onafhankelijke componenten, vaste overige antwoorden voor de ondergrens en een geldige prijsformule voor de bovengrens. Afzonderlijke gevoelige invoeren volstaan zonder die structuur niet: een klein tegenvoorbeeld vereist drie vaste vragen maar slechts twee adaptieve vragen. Vier nieuwe Lean-rapporten over het vraagpad staan open. Geen fysieke QTM-grens, algemene puzzeloptimaliteit of gemeten versnelling."
+    },
+    {
+      "id": "formal-distance-both-sides-price-crossing-151",
+      "date": "2027-01-01T22:43:58Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Volledige testdiepte aan beide kanten van een prijsgrens",
+      "summary": "Onder de onafhankelijke productvoorwaarden heeft iedere correcte deterministische beslisboom bij iedere overgang tussen aangrenzende prijzen met verschillende uitkomsten aan beide kanten een invoer die de volledige testdiepte vergt. De getuigen mogen van de boom en de gekozen kant afhangen. Een afzonderlijke gelabelde minimaxcontrole bevestigt 4, 14 en 104 predicaat-prijscombinaties op respectievelijk 3, 6 en 216 profielen, met dieptes 2, 3 en 14. Dit geldt niet voor ieder prijsniveau: op de maximale prijs van C kan één test de prijs nul uitsluiten. De prijsbehoudende inbedding van de concrete C-profielen blijft een expliciete formele bewijsverplichting; 22 nieuwe Lean-rapporten zijn nog open. Geen wijziging in fysieke QTM of algemene optimaliteit."
     }
   ]
 }
