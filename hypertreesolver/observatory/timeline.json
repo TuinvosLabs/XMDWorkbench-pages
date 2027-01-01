@@ -4372,6 +4372,24 @@
       "status": "active",
       "title": "Twee van drie paarbewijzen bepalen het derde",
       "summary": "Voor een eindige verzameling eisen geldt de nieuwe algemene afleiding op papier: iedere geschikte getuigenlijst raakt een doelverzameling precies wanneer minstens één oorspronkelijke getuigenverzameling daarin is opgenomen. Voor de drie vaste selecties levert de begrensde producenttoets uit 1.047 paarverplichtingen 357 verschillende getuigenverzamelingen en 350 inclusieminimale, onderling disjuncte verzamelingen. Elk van de drie combinaties van twee selecties levert dezelfde minimale familie, zodat iedere lijst die twee paarhelften dekt ook de derde dekt. Van de 350 keuzes liggen er 237 vast; de overige 113 hebben alternatieven binnen hun eigen getuigenverzameling. Een afzonderlijke voldoende overdracht gebruikt vijf lokale controles in plaats van een nieuwe tabel van 349 paargetuigen. De algemene equivalentie, noodzakelijkheid en minimale familie zijn eindig getoetst; de tien nieuwe Lean-rapporten en de eerdere constructieve gedeelde getuigen blijven open. De 623 oorspronkelijke vragen, tickethelften en herstelvoorwaarden blijven afzonderlijk vereist. Geen nieuwe fysieke QTM-grens, gemeten versnelling of algemene puzzeloptimaliteit."
+    },
+    {
+      "id": "formal-distance-two-direction-patches-143",
+      "date": "2027-01-01T18:47:31Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Twee exacte overdrachten tussen vaste paarbewijzen",
+      "summary": "Voor dezelfde willekeurige getuigenlijst binnen de drie vaste selecties zijn twee overdrachtsrichtingen eindig getoetst: gegeven de tweede selectie volstaan en zijn drie specifieke getuigenrijen noodzakelijk voor de eerste; omgekeerd volstaan en zijn twee specifieke rijen noodzakelijk voor de tweede. De derde selectie dwingt alle vijf rijen af. Weglating van elk van die rijen levert een afzonderlijk tegenvoorbeeld. Een andere betaalde bediening op dezelfde vraag toont waarom één geldige bediening geen gedwongen paar bewijst. De twee producenttoetsen delen invoer en decoder. De negentien nieuwe Lean-stellingen vallen buiten de volgende geslaagde incrementele bundel; de derde overdrachtsrichting blijft in dit checkpoint slechts eindig getoetst. De volledige dekking van 623 vragen, tickethelften en maskervoorwaarden blijven afzonderlijke eisen. Geen fysieke QTM-grens, algemene optimaliteitsclaim of gemeten versnelling."
+    },
+    {
+      "id": "formal-distance-hp55-complete-5174",
+      "date": "2027-01-01T18:50:05Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formeel minimum van 350 getuigenrijen voor drie vaste paarbewijzen",
+      "summary": "De volledige incrementele Lean-bundel is geslaagd voor 536 modules: 521 hergebruikte modules met 5.053 rapporten en vijftien nieuw gebouwde modules met 121 unieke stellingrapporten met uitsluitend toegestane axioma's, samen 5.174. De gedeelde getuigenpremisse is nu formeel ingevuld; de constructieve lijst van 350 rijen dekt alle drie de vaste paarverplichtingen en iedere lijst die alle drie dekt heeft minstens 350 rijen. De voldoende overdracht naar de eerste selectie met drie aanvullende rijen is eveneens formeel gecontroleerd. De nieuwe exacte overdrachten en afzonderlijke noodzakelijkheid uit de volgende onderzoeksronde vallen buiten deze bundel. Het minimum betreft uitsluitend de vaste paarverplichtingen, niet de tickethelften, de volledige fysieke puzzel, een QTM-afstand of een gemeten versnelling. Geen schone eindverificatie of onafhankelijke wetenschappelijke beoordeling."
     }
   ]
 }
