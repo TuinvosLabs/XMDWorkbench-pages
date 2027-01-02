@@ -4642,6 +4642,51 @@
       "status": "active",
       "title": "Constructieve selectie van een werkelijk paneel voor een tekortmasker",
       "summary": "Een expliciete constructie behoudt verplichte positieve antwoorden, ook buiten de oorspronkelijke catalogus, en sluit alle verboden getuigen uit. Een afzonderlijke toets onderscheidt aangeboden diensten van ondubbelzinnige getuigen: het bestaan van een dienst voor iedere eis is op zichzelf niet voldoende. In de eindige toets van 81 antwoordpatronen maal 32 maskers komen alle 2.592 uitkomsten overeen; 576 zijn geldig, waarvan 192 ten onrechte zouden worden afgewezen door uitsluitend catalogusrijen toe te laten. Deze aantallen beschrijven uitsluitend de onderzochte testgevallen, geen algemene frequentie. Elf nieuwe Lean-rapporten wachten op verificatie; formele familietelling en minimale proefselectie blijven open. Geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-joint-feasibility-optimality-probes-164",
+      "date": "2027-01-02T04:59:03Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Dezelfde proefpanelen voor haalbaarheid en individuele optimaliteit",
+      "summary": "Onder de gescheiden steun- en overdrachtsvoorwaarden kunnen maximaal twee vooraf gekozen werkelijke proefpanelen tegelijk alle vaste aanvullingen op haalbaarheid en individuele optimaliteit toetsen. Van 162 niet-lege tekortmaskerfamilies volstaat één gezamenlijke proef voor 24 en zijn twee nodig voor 138; bij 111 van die 138 volstaat één proef voor haalbaarheid alleen. De eindige toets onderscheidt 56 gezamenlijke antwoordprofielen inclusief leeg, goed voor zes vaste bits zonder neveninformatie. Een tegenvoorbeeld met overlappende steunen vereist drie proeven. Vier Lean-rapporten zijn op dit checkpoint nog open; geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-hp64-incremental-5406",
+      "date": "2027-01-02T05:39:55Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formele verificatie HP64: 5.406 bruikbare rapporten, volledig incrementeel geslaagd",
+      "summary": "Alle 571 modules zijn incrementeel geslaagd: 568 hergebruikt en drie nieuw gebouwd, met 16 unieke nieuwe stellingrapporten en uitsluitend toegestane Lean-axioma's. De conditionele werkelijke proefpanelen, het verschil in vaste en adaptieve aanvullingsprijs en de tekortmaskercriteria zijn formeel gecontroleerd. De oorspronkelijke uitvoer en hergebruikssleutels sluiten aan op de vastgelegde verificatie. Geen schone herbouw, onafhankelijke wetenschappelijke eindbeoordeling of nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-constructive-second-probe-165",
+      "date": "2027-01-02T05:42:41Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Constructieve keuze van de tweede proef via één prijsvergelijking",
+      "summary": "Gegeven twee werkelijke panelen die samen universele haalbaarheid toetsen, blijft het eerste staan. Vergelijk de aanvullingsprijs van het tweede met die van de samengevoegde panelen: bij gelijkheid kan het tweede door een passende uitbreiding van het eerste worden vervangen; anders blijft het paar behouden. De keuze gaat aan de te toetsen aanvulling vooraf. In 4.125 eindige gevallen geeft de regel nul afwijkingen; altijd vervangen, nooit vervangen en alleen losse prijzen vergelijken geven respectievelijk 2.781, 333 en 1.371 afwijkingen. De vier nieuwe Lean-rapporten zijn op dit checkpoint nog open; het construeren van het oorspronkelijke paar uit alleen antwoorden is nog afzonderlijk. Geen fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-hp65-partial-5414",
+      "date": "2027-01-02T05:49:40Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formele verificatie HP65: 5.414 bruikbare rapporten, gedeeltelijk geslaagd",
+      "summary": "Van 575 modules zijn 571 hergebruikt en twee nieuw geslaagd, met acht unieke nieuwe stellingrapporten en uitsluitend toegestane Lean-axioma's. Eén module faalt en één afhankelijke module is geblokkeerd; alle rapporten uit de mislukte module zijn uitgesloten. De conditionele gezamenlijke proefreductie en keuze van een tweede proef uit een gegeven paar zijn formeel gecontroleerd, de volledige constructieve paneelketen nog niet. De oorspronkelijke log en hergebruikssleutels zijn tegen de duurzaam vastgelegde gerichte controle vergeleken; geen volledige onafhankelijke heruitvoering van die audit of schone herbouw. Geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-answer-path-probe-pair-166",
+      "date": "2027-01-02T05:56:02Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Twee werkelijke proefpanelen rechtstreeks uit vragen en antwoorden",
+      "summary": "Een conditionele constructie berekent de mogelijk ontbrekende eisen via vijf afzonderlijke deeltekorttoetsen en splitst deze in twee geschikte groepen. Zo ontstaat op een bewoond antwoordpad een werkelijk proefpaar zonder vooraf aangeleverd paar of enumeratie van alle 32 tekortmaskers. De tweede proef kan daarna worden geselecteerd voor gelijktijdige haalbaarheids- en individuele optimaliteitstoetsing. De eindige replay stemt overeen voor beide vragen op 69.984 combinaties. Ongesplitste samenvoeging en een eis van exact tekort geven tegenvoorbeelden. Vier nieuwe Lean-rapporten en de benodigde reparatie van de paneelketen zijn nog open. Geen claim over minimale berekeningstijd of fysieke QTM."
     }
   ]
 }
