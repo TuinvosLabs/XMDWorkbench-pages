@@ -4723,6 +4723,33 @@
       "status": "active",
       "title": "Duale proefbasis voor onbekende aanvullingslijsten",
       "summary": "De omgekeerde vraag houdt een onbekende aanvullingslijst vast en bevraagt antwoordpaden. Binnen hetzelfde model geeft de afleiding 56 verschillende kolomklassen en scherpe grenzen van 24 vaste paden of zes adaptieve proeven in het slechtste geval, los van de eerdere 26 en vijf voor een onbekend pad. Een gereduceerde tabel van 1.344 antwoordparen reproduceert met de afleidingsregel alle 3.584 paren; beide eerdere decoders behouden hun kosten en de antwoorden langs 13.440 adaptieve testsporen blijven gelijk, inclusief de eerder gevonden 48 foutieve vroege stops. Bij willekeurige lijsten kan een strikt kortere dekking eveneens onmogelijkheid aantonen uit een positief optimaliteitsantwoord. De klasse bewaart niet noodzakelijk de lijstprijs. Zes nieuwe Lean-rapporten staan open; de numerieke scherpte is op papier afgeleid en eindig getoetst, niet formeel bewezen. Geen fysieke QTM- of gemeten runtimeclaim."
+    },
+    {
+      "id": "visible-inverse-mixer-portfolio-producer-checkpoint",
+      "date": "2027-01-02T08:06:57Z",
+      "track": "solver",
+      "wave": "Zichtbare correcties",
+      "status": "active",
+      "title": "Voorwaartse en inverse K4/K5-opties: gelijke score is geen gelijke vervolgtoestand",
+      "summary": "Een producenttoets op 576 synthetische legale 3⁵-ontwikkelstanden vergelijkt voorwaartse en inverse operatorfamilies met per rang 1.920 verschillende acties in elke richting. De beste lokale beoordelingsscore is in alle getoetste gevallen gelijk en de inverse familie geeft geen extra dekking bij deze toets. De 1.152 geselecteerde fysieke toepassingen en inverse terugwegen zijn volgens het uitvoeringsrecord gecontroleerd. De 288 K4-paren verschillen echter in hun hogere zichtbare toestand; dezelfde lokale score volstaat dus niet als equivalentie voor het vervolg. De symmetrieafleiding betreft positie-incidentie en zuivere oriëntatie, niet alle gemengde invoeren. Alleen producentcontrole op synthetische standen; onafhankelijke beoordeling en volledige vervolgkosten staan open. Geen nieuwe QTM-besparing, Full-grens of productprestatieclaim."
+    },
+    {
+      "id": "formal-distance-dual-arbitrary-list-equivalence-171",
+      "date": "2027-01-02T08:50:14Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Duale antwoordgelijkheid voor willekeurige aanvullingslijsten",
+      "summary": "Een conditionele semantische afleiding karakteriseert gelijkheid van beide antwoorden op alle paden door vijf doelindicatoren en een vlag voor een werkelijk pad met gemeenschappelijk optimum. Dezelfde 56 codes uit de eerdere classificatie volstaan, ook voor willekeurige lijsten; de codes behouden niet noodzakelijk de lijstprijs. Een afzonderlijke eindige toets zonder de eerdere antwoorddecoder vergelijkt 114.688 deelverzameling-lengtecombinaties, 368 verschillende masker-lengteparen en 20.608 antwoordparen. Alle 56 kolomklassen en 1.540 profielparen worden onderscheiden; zes disjuncte onderscheidingsverplichtingen ondersteunen de eerdere duale grens. De toets deelt de oorspronkelijke modelinvoer. Tien nieuwe Lean-rapporten staan open; geen nieuwe formele telling of fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-cumulative-dual-query-sum-172",
+      "date": "2027-01-02T08:56:25Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Cumulatieve duale decoder: scherpe som van 256 vragen",
+      "summary": "Voor één afzonderlijke uitvoering op elk van de 56 duale kolomklassen, met gelijk gewicht, daalt het totaal van 308 naar 256 antwoordpaarvragen; de maximale diepte blijft zes. De afleiding onder de bestaande antwoordwetten en een eindige optimalisatie van 218 deelproblemen ondersteunen de scherpe somgrens. Van 120 getoetste volgordes halen 48 het minimum; alle herkennen de juiste klasse. De eerdere 3.584 antwoordparen en 13.440 adaptieve sporen, inclusief de bekende tegenvoorbeelden, blijven behouden. De vaste en adaptieve kosten voor het omgekeerde informatieprobleem blijven ongewijzigd. De drie nieuwe Lean-rapporten betreffen de semantiek en staan open; de numerieke kostenstelling is niet formeel bewezen. Geen fysieke QTM-, runtime- of populatiekansclaim."
     }
   ]
 }
