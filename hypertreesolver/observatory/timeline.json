@@ -4588,6 +4588,33 @@
       "status": "active",
       "title": "Constructieve keuze van één maximale proef en aaneengesloten prijsinterval",
       "summary": "Een geobserveerd positief element van het onderscheidende paar krijgt voorrang bij de keuze van één maximaal geprijsd proefpaneel. Daarmee volstaat één kleine maskertoets voor het bestaan van een gemeenschappelijke kortste aanvulling, met compatibiliteit voor de omgekeerde implicatie. Blind het eerste toegelaten element kiezen geeft in de eindige toets 252.240 fout-positieve beslissingen; vier positieve waarnemingen zijn minimaal voor deze specifieke fout. Binnen een antwoordklasse wordt elke gehele prijs tussen twee bereikbare prijzen bereikt; onder compatibiliteit zijn ook de berekende uitersten bereikbaar. De controle omvat 4.782.969 ternaire patronen. Dit vermindert niet de worstcase van veertien lidmaatschapstests. De 25 nieuwe Lean-rapporten vallen buiten de aangevraagde HP62-verificatie. Kosten betreffen aanvullingsrijen, geen fysieke QTM."
+    },
+    {
+      "id": "formal-distance-hp62-incremental-5360",
+      "date": "2027-01-02T02:51:50Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formele verificatie HP62: 5.360 bruikbare rapporten, volledig incrementeel geslaagd",
+      "summary": "Alle 565 modules zijn incrementeel geslaagd: 563 hergebruikt en twee nieuw gebouwd, met 17 unieke nieuwe stellingrapporten en uitsluitend toegestane Lean-axioma's. De positieve rekenaanvulling en de conditionele proefpaneelcriteria zijn formeel gecontroleerd. De oorspronkelijke uitvoer en het hergebruik zijn tegen het vastgelegde verificatierapport gecontroleerd. Geen schone herbouw, onafhankelijke wetenschappelijke eindbeoordeling of nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-direct-forcing-fixed-price-160",
+      "date": "2027-01-02T02:57:45Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Directe dekkingstoets voor vaste en gemeenschappelijke optimale aanvullingen",
+      "summary": "Een directe toets op toegestane getuigen vervangt de eerdere synthetische proef voor het bepalen van alle mogelijk ontbrekende eisen. De vaste minimumprijs is hun aantal; een gemeenschappelijke optimale aanvulling bestaat onder het onderzochte model precies wanneer alle getuigen voor die eisen expliciet negatief zijn beantwoord. Een tegenvoorbeeld met vier antwoorden bevestigt dat de oude omgekeerde proefregel haar compatibiliteitsvoorwaarde behoudt. De eindige toets omvat 39.402 lokale patronen; factorisatie geeft 94.143.178.827 patronen op 23 rijen, waarvan 80.575.273.792 uitbreidbaar en 25.167.851.280 uniform. Buiten de oude voorwaarden ontstaan 1.725.621.125 foutieve afwijzingen. Dit zijn combinatorische aantallen, geen kansen. Vijf Lean-rapporten zijn op dit checkpoint nog open. Kosten betreffen aanvullingsrijen, geen fysieke QTM."
+    },
+    {
+      "id": "formal-distance-actual-representatives-price-gap-161",
+      "date": "2027-01-02T03:48:06Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Maximaal twee werkelijke proefpanelen; scherp verschil in aanvullingsprijs",
+      "summary": "Voor ieder niet-leeg antwoordpad volstaan volgens de nieuwe afleiding twee werkelijke proefpanelen, vooraf gekozen, om alle vaste aanvullingen te toetsen. Eén volstaat precies wanneer ten minste één element van het onderscheidende paar is bevraagd, onafhankelijk van het antwoord. Dan is de vaste minimumprijs gelijk aan de hoogste individuele minimumprijs; anders is zij precies één rij hoger. Dit is niet hetzelfde als een gemeenschappelijke individuele optimale aanvulling. Onafhankelijke eindige factorisatie over 623 rijcoördinaten geeft zeven achtste van de uitbreidbare antwoordpatronen met één voldoende proef en één achtste met twee. Op 23 relevante rijen zijn de aantallen 70.503.364.568 en 10.071.909.224. De elf nieuwe Lean-rapporten zijn nog open; de volledige producttelling en een uitvoerbare algemene selector zijn niet formeel vastgesteld. Geen nieuwe fysieke QTM-grens."
     }
   ]
 }
