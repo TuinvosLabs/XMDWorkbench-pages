@@ -4687,6 +4687,15 @@
       "status": "active",
       "title": "Twee werkelijke proefpanelen rechtstreeks uit vragen en antwoorden",
       "summary": "Een conditionele constructie berekent de mogelijk ontbrekende eisen via vijf afzonderlijke deeltekorttoetsen en splitst deze in twee geschikte groepen. Zo ontstaat op een bewoond antwoordpad een werkelijk proefpaar zonder vooraf aangeleverd paar of enumeratie van alle 32 tekortmaskers. De tweede proef kan daarna worden geselecteerd voor gelijktijdige haalbaarheids- en individuele optimaliteitstoetsing. De eindige replay stemt overeen voor beide vragen op 69.984 combinaties. Ongesplitste samenvoeging en een eis van exact tekort geven tegenvoorbeelden. Vier nieuwe Lean-rapporten en de benodigde reparatie van de paneelketen zijn nog open. Geen claim over minimale berekeningstijd of fysieke QTM."
+    },
+    {
+      "id": "formal-distance-answer-profile-classification-167",
+      "date": "2027-01-02T06:50:11Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Classificatie van antwoordpaden voor haalbaarheid en individuele optimaliteit",
+      "summary": "De conditionele classificatie onderscheidt antwoordpaden precies via de verzameling mogelijk ontbrekende eisen en één vlag voor een werkelijk pad met een gemeenschappelijke individuele optimale aanvulling. Een lege verzameling tekorten alleen onderscheidt een onmogelijk pad niet van volledige dekking. De eerdere telling van 56 gezamenlijke antwoordprofielen (32 zonder en 24 met de vlag) is langs een afzonderlijke eindige toets gereproduceerd: 12.288 geldige projecties uit 16.384, alle 1.540 profielparen onderscheiden met 33 vaste aanvullingsklassen; geen minimaliteitsclaim voor die 33 toetsen. Zes bits blijven noodzakelijk en voldoende voor vaste codering zonder neveninformatie, niet voor het verkrijgen van de waarnemingen. De nieuwe classificatie en realisatie hebben 19 open Lean-rapporten en zijn onafhankelijk van de nog open constructieve proefpaneelketen. Geen nieuwe fysieke QTM-grens."
     }
   ]
 }
