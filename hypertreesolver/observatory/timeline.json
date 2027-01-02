@@ -4795,6 +4795,24 @@
       "status": "active",
       "title": "Getrouwe binaire projectie van werkelijke vraagadressen",
       "summary": "Een conditionele constructie behoudt de volledige gewone uitvoeringspaden, prefixes, eindbladeren en eerste onderscheidingsadressen bij projectie van een vierwegclassificator op een binaire restrictie. De tweede antwoordbit moet per bezochte vraag voor alle gewone invoeren vastliggen; zonder die wet ontstaat een projectiebotsing. Herhaalde vraaglabels zijn geen identieke adressen. De eindige toets omvat 256 classificatoren, 8.192 gewone invoeren, 6.144 eerste onderscheidingsadressen, 73.522 prefixes en 25.600 aanvullende prefixcontroles. De elf nieuwe Lean-rapporten zijn nog open. De exacte formele telling van representanten, kostenvergelijking en koppeling aan de ondergrens blijven open. Geen fysieke QTM-grens of gemeten solverprestatie."
+    },
+    {
+      "id": "formal-distance-optimal-adaptive-continuations-178",
+      "date": "2027-01-02T12:02:42Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Optimale adaptieve vervolgvragen en afwijkingskosten",
+      "summary": "Binnen het conditionele model van 56 gelijk gewogen antwoordklassen is een recursief criterium voor optimale vervolgvragen afgeleid. De eindige toets onderscheidt 106.752 optimale adaptieve bitbomen; de minimale strikt positieve verhoging van de totale vraagkosten bij een eerste afwijking per niveau is 6, 5, 3, 1 en 1. De somgrens van 256 blijft ongewijzigd. De eenvoudigere deelverzamelingsvoorwaarde vereist neerwaartse geslotenheid; zonder die voorwaarde bestaan tegenvoorbeelden. Twee nieuwe Lean-rapporten staan open. Geen fysieke QTM-grens, primitieve optimaliteit of gemeten solverprestatie."
+    },
+    {
+      "id": "formal-distance-exact-address-cost-ledger-179",
+      "date": "2027-01-02T12:50:17Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Exacte adresmultipliciteiten en kosten van classificatoren",
+      "summary": "Een conditionele constructie verbindt werkelijke vraagadressen met de 32 gewone en 24 gemarkeerde antwoordklassen. De gewone padkosten blijven exact; gemarkeerde paden betalen ten minste de diepte van hun eerste onderscheidingsvraag plus één. Dubbele en ongeldige adressen geven tegenvoorbeelden als de voorwaarden worden weggelaten. De eindige toets omvat 81.610 vlagbomen, 1.085.146 adressen, 485.322 afgewezen corrupte adresregistraties en 10.000 willekeurige lijsten; een afzonderlijke toets omvat 81.610 opnieuw gemarkeerde vormen en 128 classificatoren met 7.168 klasse-adressen. De 36 nieuwe Lean-rapporten zijn open; de noodzakelijke positieve eenzijdige markering en de formele bovengrens blijven te bewijzen. Geen fysieke QTM-grens of gemeten solverprestatie."
     }
   ]
 }
