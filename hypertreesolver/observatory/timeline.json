@@ -4813,6 +4813,24 @@
       "status": "active",
       "title": "Exacte adresmultipliciteiten en kosten van classificatoren",
       "summary": "Een conditionele constructie verbindt werkelijke vraagadressen met de 32 gewone en 24 gemarkeerde antwoordklassen. De gewone padkosten blijven exact; gemarkeerde paden betalen ten minste de diepte van hun eerste onderscheidingsvraag plus één. Dubbele en ongeldige adressen geven tegenvoorbeelden als de voorwaarden worden weggelaten. De eindige toets omvat 81.610 vlagbomen, 1.085.146 adressen, 485.322 afgewezen corrupte adresregistraties en 10.000 willekeurige lijsten; een afzonderlijke toets omvat 81.610 opnieuw gemarkeerde vormen en 128 classificatoren met 7.168 klasse-adressen. De 36 nieuwe Lean-rapporten zijn open; de noodzakelijke positieve eenzijdige markering en de formele bovengrens blijven te bewijzen. Geen fysieke QTM-grens of gemeten solverprestatie."
+    },
+    {
+      "id": "formal-distance-local-branch-deficits-180",
+      "date": "2027-01-02T12:59:46Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Lokale kostengrens en uitsluiting van suboptimale vervolgvragen",
+      "summary": "Een conditionele afleiding combineert het tekort aan gewone bladeren en de kosten van eenzijdige markeringen per antwoordtak. Voor abstracte bomen met een kleine tak en een positieve markering zijn 263 of 264 vragen scherp, afhankelijk van de plaats van de markering; dit zijn geen geldige classificatorgetuigen. Binnen het vijfdoelenmodel worden 10.266 van 10.752 lokale mogelijkheden uitgesloten zonder recursieve prijsberekening; de resterende 486 optimale keuzes leveren dezelfde familie van optimale bomen als eerder. De eindige toets omvat 566.202 lokale boomcontroles en vergelijking met 960 Bellman-populaties. Het optimum blijft 256 vragen over 56 gelijk gewogen klasse-uitvoeringen. Drie nieuwe Lean-rapporten zijn open; de werkelijke markering is hier nog een voorwaarde. Geen fysieke QTM-grens of gemeten solverversnelling."
+    },
+    {
+      "id": "formal-distance-occupied-empty-separation-181",
+      "date": "2027-01-02T13:41:23Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Werkelijke lege afscheiding en algemene ondergrens in het antwoordmodel",
+      "summary": "Een afleiding op papier verbindt het werkelijke eerste onderscheidingsadres van de lege gemarkeerde klasse met een eenzijdige positieve markering in het gewone boomskelet. Daarmee volgt de ondergrens van 256 vragen voor iedere correcte deterministische classificator in het onderzochte antwoordmodel, zonder de eerdere afzonderlijke markering aan te nemen. De sterkere takgrens vereist nog een geïdentificeerde wortel en hoogstens acht gewone bladeren rechts; een enkelvoudige niet-lege vraag met zestien bladeren rechts weerlegt een ruimere toepassing. De eindige toets omvat 684 classificatoren, 21.888 gewone paden en 3.732 gedeelde prefixes. Veertien nieuwe Lean-rapporten zijn open, evenals de formele constructieve bovengrens. De maat is de totale vraagdiepte over 56 canonieke antwoordklassen, niet fysieke QTM of een gemeten solverprestatie."
     }
   ]
 }
