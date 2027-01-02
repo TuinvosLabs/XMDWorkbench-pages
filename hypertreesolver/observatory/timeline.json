@@ -4750,6 +4750,15 @@
       "status": "active",
       "title": "Cumulatieve duale decoder: scherpe som van 256 vragen",
       "summary": "Voor één afzonderlijke uitvoering op elk van de 56 duale kolomklassen, met gelijk gewicht, daalt het totaal van 308 naar 256 antwoordpaarvragen; de maximale diepte blijft zes. De afleiding onder de bestaande antwoordwetten en een eindige optimalisatie van 218 deelproblemen ondersteunen de scherpe somgrens. Van 120 getoetste volgordes halen 48 het minimum; alle herkennen de juiste klasse. De eerdere 3.584 antwoordparen en 13.440 adaptieve sporen, inclusief de bekende tegenvoorbeelden, blijven behouden. De vaste en adaptieve kosten voor het omgekeerde informatieprobleem blijven ongewijzigd. De drie nieuwe Lean-rapporten betreffen de semantiek en staan open; de numerieke kostenstelling is niet formeel bewezen. Geen fysieke QTM-, runtime- of populatiekansclaim."
+    },
+    {
+      "id": "formal-distance-first-split-potential-173",
+      "date": "2027-01-02T09:45:20Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Kosteninductie voor eerste onderscheidingen in beslisbomen",
+      "summary": "De eerder gevonden somgrens van 256 antwoordpaarvragen wordt onder expliciete voorwaarden ontleed in twee algemene kosteninducties: minimaal 160 kosten voor echte splitsingen van 32 gewone klassen en minimaal 94 plus een toeslag voor late eerste onderscheidingen van 24 gemarkeerde klassen. Een eindige toets van 120 scanvolgordes en 36.864 potentiaaltests ondersteunt de afleiding. Een abstract tegenmodel van 254 toont dat de aanvullende voorwaarde essentieel is; het is geen geldige beslisboom onder de oorspronkelijke antwoordwetten. De formele koppeling van willekeurige beslisbomen aan de kostenstructuur en de formele bovengrens blijven open. Zestien nieuwe Lean-stellingen zijn geschreven maar niet gecompileerd. Geen nieuwe fysieke QTM-grens of gemeten solverprestatie."
     }
   ]
 }
