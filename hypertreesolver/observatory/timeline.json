@@ -4507,6 +4507,33 @@
       "status": "active",
       "title": "Eén vraag garandeert vier rijen; exacte reparatie vereist veertien",
       "summary": "Voor geldige beginlijsten van de derde vaste selectie heeft de minimale aanvullingsprijs bereik 0 tot en met 4. De beoogde scherpe vaste prijs is vijf rijen en de adaptieve worstcaseprijs vier; precies twee afzonderlijke lidmaatschapstests kunnen elk zelfstandig een geschikte aanvulling van vier rijen kiezen. De eindige toetsen vinden 24 minimale vaste verzamelingen en bevestigen beide éénvraagstrategieën op alle 12.288 uitbreidbare projecties. Een optimale aanvulling per bereikbaar blad van een deterministische beslisboom vergt in het slechtste geval veertien vragen: iedere afzonderlijke wijziging aan de kritieke lijst verandert de optimale prijs. De toets controleert 24.576 aanvullingen op twee vertegenwoordigers per geldig profiel, met gedeelde tabelinvoer. De voldoende richting geeft alleen bestaan van een optimale aanvulling per blad; een uitvoerbare decoder ontbreekt nog. Een uitbreidbare projectie is niet vanzelf een geldige beginlijst. De drie nieuwe modules met 23 Lean-rapporten zijn nog niet formeel gecontroleerd. Geen nieuwe fysieke QTM-grens, algemene puzzeloptimaliteit of gemeten versnelling."
+    },
+    {
+      "id": "formal-distance-residual-mask-decoder-154",
+      "date": "2027-01-02T00:03:48Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Een optimale aanvulling per restverzameling",
+      "summary": "Voor een klasse met een aangewezen geldige beginlijst van selectie C geeft gelijkheid van de ongedekte eisen precies de voorwaarde voor één gemeenschappelijke kortste aanvulling, onder de lokale uitsluitingsvoorwaarde. Een expliciete decoder kiest één vaste rij per ontbrekende eis uit de vijf disjuncte steunen. De eindige toets controleert 12.288 uitbreidbare projecties en 576 geordende maskerparen; er zijn 24 restmaskers en 216 verschillende ongeordende optimale rijverzamelingen. Als alleen het bericht de keuze bepaalt, volstaan en zijn vijf vaste binaire bits na observatie noodzakelijk. Dit bespaart geen bewezen lidmaatschapsvragen. Gelijke prijs alleen volstaat niet, en zonder uitsluiting kan één rij meerdere restverzamelingen dekken. De nieuwe module importeert één eerdere module en omzeilt acht andere bewijsafhankelijkheden; geen modules verwijderd, geen gemeten tijdwinst. Acht Lean-rapporten zijn op dit checkpoint nog open. Geen fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-hp59-partial-5274",
+      "date": "2027-01-02T00:40:46Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formele verificatie HP59: 5.274 bruikbare rapporten, gedeeltelijk geslaagd",
+      "summary": "Van 557 modules zijn 545 hergebruikt en zeven nieuw geslaagd, met 31 unieke nieuwe stellingrapporten en uitsluitend toegestane Lean-axioma's. Eén module faalt en vier afhankelijke modules zijn geblokkeerd; vier foutherstelrapporten uit de mislukte module tellen niet mee. De exacte relevante testverzameling voor selectie C en de algemene product- en prijsgrensstellingen in de geslaagde modules zijn formeel gecontroleerd. De volledige numerieke prijsrealisatie en latere decoder vallen niet onder dit geslaagde deel. HP58 blijft de laatste volledig geslaagde incrementele controle. De oorspronkelijke uitvoer is brongebonden gecontroleerd; geen schone herbouw of onafhankelijke wetenschappelijke eindbeoordeling."
+    },
+    {
+      "id": "formal-distance-omitted-answer-decoder-155",
+      "date": "2027-01-02T00:41:44Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Niet gesteld is niet hetzelfde als negatief beantwoord",
+      "summary": "Bij geldige beginlijsten van selectie C kan een ontbrekend antwoord soms uit de overige antwoorden worden afgeleid. De eindige toets van alle veertien mogelijke weggelaten vragen en 8.192 antwoordpatronen per vraag vindt 114.688 klassen: 24.576 leeg en 90.112 bewoond. In 62.592 bewoonde klassen is standaard nee optimaal, in 8.192 is ja afleidbaar en kost standaard nee één extra rij, en in 19.328 zijn geldige uitbreidingen met verschillende prijzen mogelijk. Een concrete klasse met dertien negatieve antwoorden heeft een optimale aanvulling van vier rijen, tegenover vijf bij onterecht standaard nee. Dit is conditioneel op het dienstenmodel en verandert de worstcase-ondergrens voor exacte optimaliteit niet. Zeven nieuwe Lean-rapporten zijn nog open; geen nieuwe fysieke QTM-grens."
     }
   ]
 }
