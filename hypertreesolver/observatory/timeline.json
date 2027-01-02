@@ -4759,6 +4759,24 @@
       "status": "active",
       "title": "Kosteninductie voor eerste onderscheidingen in beslisbomen",
       "summary": "De eerder gevonden somgrens van 256 antwoordpaarvragen wordt onder expliciete voorwaarden ontleed in twee algemene kosteninducties: minimaal 160 kosten voor echte splitsingen van 32 gewone klassen en minimaal 94 plus een toeslag voor late eerste onderscheidingen van 24 gemarkeerde klassen. Een eindige toets van 120 scanvolgordes en 36.864 potentiaaltests ondersteunt de afleiding. Een abstract tegenmodel van 254 toont dat de aanvullende voorwaarde essentieel is; het is geen geldige beslisboom onder de oorspronkelijke antwoordwetten. De formele koppeling van willekeurige beslisbomen aan de kostenstructuur en de formele bovengrens blijven open. Zestien nieuwe Lean-stellingen zijn geschreven maar niet gecompileerd. Geen nieuwe fysieke QTM-grens of gemeten solverprestatie."
+    },
+    {
+      "id": "formal-distance-unary-mark-cost-174",
+      "date": "2027-01-02T10:05:02Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Scherpere kosteninductie voor gemarkeerde eenzijdige vragen",
+      "summary": "Voor het onderzochte abstracte binaire boommodel met 32 gewone bladeren en 24 markeringen geldt op papier C+D ≥ 254+2T, waarbij T het aantal gemarkeerde knopen met precies één bewoonde gewone tak telt. Eén dergelijke knoop volstaat dus onder de modelvoorwaarden voor de bekende ondergrens van 256 antwoordpaarvragen; bij gelijkheid moet T=1 zijn en mogen geen restkosten overblijven. Een ongemarkeerde extra vraag geeft een abstract tegenvoorbeeld met 255. Een eindige toets van 103.701 statistieken en 120 scanvolgordes ondersteunt de afleiding. Vier nieuwe Lean-rapporten zijn nog open. De extractie uit een willekeurige classificator en de formele bovengrens blijven open. Geen fysieke QTM- of solverprestatieclaim."
+    },
+    {
+      "id": "formal-distance-first-separation-addresses-175",
+      "date": "2027-01-02T10:46:28Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Eerste onderscheidingen in werkelijke vierwegclassificatoren",
+      "summary": "Een conditionele afleiding koppelt de 32 gewone klassen en 24 gemarkeerde klassen aan echte eerste afscheidingsadressen in een eindige deterministische classificator met twee antwoorden per vraag. De gewone padkosten blijven behouden en de eerste gemarkeerde afscheidingsdiepten begrenzen de volledige gemarkeerde kosten van onderen. De lege gemarkeerde klasse levert de noodzakelijke eenzijdige markering voor de bekende somgrens van 256 antwoordpaarvragen. Een afzonderlijke eindige toets van 384 classificatoren en 9.216 eerste afscheidingsgetuigen ondersteunt de telling en kostenvergelijking. Twaalf nieuwe Lean-rapporten zijn nog open; de formele boomextractie, kostentelling en bovengrens blijven open. Geen nieuwe fysieke QTM-grens of gemeten solverprestatie."
     }
   ]
 }
