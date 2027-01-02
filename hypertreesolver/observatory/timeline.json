@@ -4831,6 +4831,33 @@
       "status": "active",
       "title": "Werkelijke lege afscheiding en algemene ondergrens in het antwoordmodel",
       "summary": "Een afleiding op papier verbindt het werkelijke eerste onderscheidingsadres van de lege gemarkeerde klasse met een eenzijdige positieve markering in het gewone boomskelet. Daarmee volgt de ondergrens van 256 vragen voor iedere correcte deterministische classificator in het onderzochte antwoordmodel, zonder de eerdere afzonderlijke markering aan te nemen. De sterkere takgrens vereist nog een geïdentificeerde wortel en hoogstens acht gewone bladeren rechts; een enkelvoudige niet-lege vraag met zestien bladeren rechts weerlegt een ruimere toepassing. De eindige toets omvat 684 classificatoren, 21.888 gewone paden en 3.732 gedeelde prefixes. Veertien nieuwe Lean-rapporten zijn open, evenals de formele constructieve bovengrens. De maat is de totale vraagdiepte over 56 canonieke antwoordklassen, niet fysieke QTM of een gemeten solverprestatie."
+    },
+    {
+      "id": "formal-distance-first-question-width-182",
+      "date": "2027-01-02T14:01:04Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Vraagbreedte bepaalt de ondergrens van de eerste vraag",
+      "summary": "Een conditionele afleiding koppelt de breedte van de eerste vraag aan de exacte rechterpopulatie en een sterkere lokale bezettingsgrens. Bij drie vereiste coördinaten bedraagt de afgeleide ondergrens minimaal 276 vragen, bij vier minimaal 282; de eindige modelminima zijn respectievelijk 285 en 297. Alleen vijf gemarkeerde enkelvoudige vragen kunnen het optimum van 256 bereiken; willekeurige voortzettingen zijn niet automatisch optimaal. De toets omvat 11.698 boomstatistieken, 510 gelijkheidsgetuigen en 57 wortelgevallen tegen 948 Bellman-toestanden. Een lege tak en een onvoldoende gewogen markering leveren tegenvoorbeelden. Acht Lean-rapporten zijn open. Alle prijzen betreffen totale vraagdiepte over 56 abstracte antwoordklassen, niet fysieke QTM."
+    },
+    {
+      "id": "formal-distance-constructive-scan-minimum-183",
+      "date": "2027-01-02T14:41:53Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Constructieve bovengrens in hetzelfde classificatiemodel",
+      "summary": "Een nieuwe afleiding op papier koppelt de bestaande cumulatieve scan aan werkelijke vragen en behoudt beide antwoordbits, eindlabel en betaalde diepte. De beoogde constructie heeft 161 gewone en 95 gemarkeerde vragen over 56 canonieke antwoordklassen, totaal 256 en maximale diepte zes. Samen met de eerdere ondergrens ontstaat een kandidaat voor een algemeen exact minimum in hetzelfde antwoordmodel. De afzonderlijke eindige toets controleert 1.792 antwoordparen en 6.720 routes over 120 volgordes; 48 kosten 256. Zonder de laatste lege vraag blijven slechts 55 onderscheiden labels. Dertien nieuwe Lean-rapporten zijn open; de formele boven- en ondergrens zijn nog niet geverifieerd. Geen fysieke QTM- of solverprestatieclaim."
+    },
+    {
+      "id": "formal-distance-one-step-adaptive-transfer-184",
+      "date": "2027-01-02T14:55:40Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Eénstapscriterium voor adaptieve overdracht en compacte kostentoets",
+      "summary": "Een equivalentie op papier karakteriseert behoud van eindlabel en exacte vraagdiepte voor alle eindige adaptieve plannen door een lokale éénvraagdecoder die voor alle invoeren werkt. De globale symmetriereductie bewaart prijs en aantallen optimale voortzettingen; de lokale partitieprojectie bewaart alleen prijs, niet noodzakelijk multipliciteit. Alle 10.752 gedwongen kosten en aantallen zijn vergeleken op 192 contexten; de oorspronkelijke recursie bezocht 960 toestanden, de telvariant 215 en de prijsvariant 86. De vergelijking gebruikt hetzelfde antwoordmodel; er is geen looptijdmeting. Het optimum blijft 256 vragen over 56 gelijk gewogen klasse-uitvoeringen. Eén nieuw Lean-rapport is open; geen fysieke QTM- of optimaliteitsclaim."
     }
   ]
 }
