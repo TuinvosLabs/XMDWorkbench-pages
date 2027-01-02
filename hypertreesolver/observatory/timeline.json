@@ -4696,6 +4696,33 @@
       "status": "active",
       "title": "Classificatie van antwoordpaden voor haalbaarheid en individuele optimaliteit",
       "summary": "De conditionele classificatie onderscheidt antwoordpaden precies via de verzameling mogelijk ontbrekende eisen en één vlag voor een werkelijk pad met een gemeenschappelijke individuele optimale aanvulling. Een lege verzameling tekorten alleen onderscheidt een onmogelijk pad niet van volledige dekking. De eerdere telling van 56 gezamenlijke antwoordprofielen (32 zonder en 24 met de vlag) is langs een afzonderlijke eindige toets gereproduceerd: 12.288 geldige projecties uit 16.384, alle 1.540 profielparen onderscheiden met 33 vaste aanvullingsklassen; geen minimaliteitsclaim voor die 33 toetsen. Zes bits blijven noodzakelijk en voldoende voor vaste codering zonder neveninformatie, niet voor het verkrijgen van de waarnemingen. De nieuwe classificatie en realisatie hebben 19 open Lean-rapporten en zijn onafhankelijk van de nog open constructieve proefpaneelketen. Geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-minimal-answer-path-tests-168",
+      "date": "2027-01-02T07:04:29Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Scherpe vaste en adaptieve proefkosten voor onbekende antwoordpaden",
+      "summary": "Binnen het vijfdoelenmodel bepaalt een proef twee antwoorden (universele haalbaarheid en gemeenschappelijke individuele optimaliteit). De afleiding geeft precies 26 vaste proeven en minimaal 64 betaalde aanvullingsrijen in totaal; adaptieve selectie heeft scherpe worstcasegrenzen van vijf proeven en twintig betaalde rijen. Beide decoders herkennen alle 56 antwoordklassen in de eindige replay; alle 1.540 profielparen zijn onderscheiden. De 33 eerdere proefklassen blijven een historische controle, geen minimum. De lengteafleiding vereist dat één rij hoogstens één doel bedient. Vijf nieuwe Lean-rapporten over het criterium en de vaste constructie staan open; de numerieke minimaliteit en adaptieve variant zijn niet formeel geverifieerd. Proeven en rijen zijn afzonderlijke kostenmaten, geen fysieke QTM."
+    },
+    {
+      "id": "formal-distance-adaptive-trace-stop-condition-169",
+      "date": "2027-01-02T07:44:46Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Adaptieve ondergrens langs één pad en veilige vroegtijdige stop",
+      "summary": "Een bewoond variabel antwoordpad dwingt onder de bestaande uitsluitingsvoorwaarden alle vijf afzonderlijke weglatingsproeven af; dat geeft op hetzelfde pad een ondergrens van twintig betaalde rijen. De bestaande decoder bereikt beide maxima in de eindige toets van 56 × 64 antwoordtypen. De nieuwe stopanalyse laat zien dat een positief optimaliteitsantwoord bij een canonieke proef onmogelijkheid alleen universeel detecteert als beide gekoppelde doelen geraakt zijn. Direct stoppen werkt bij 72 van de 120 weglatingsvolgordes; de andere 48 geven een tegenvoorbeeld. Uitstel van de beslissing tot de eindunie slaagt bij alle 6.720 getoetste combinaties. Negentien nieuwe Lean-rapporten staan open. Geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-dual-completion-profile-basis-170",
+      "date": "2027-01-02T07:55:15Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Duale proefbasis voor onbekende aanvullingslijsten",
+      "summary": "De omgekeerde vraag houdt een onbekende aanvullingslijst vast en bevraagt antwoordpaden. Binnen hetzelfde model geeft de afleiding 56 verschillende kolomklassen en scherpe grenzen van 24 vaste paden of zes adaptieve proeven in het slechtste geval, los van de eerdere 26 en vijf voor een onbekend pad. Een gereduceerde tabel van 1.344 antwoordparen reproduceert met de afleidingsregel alle 3.584 paren; beide eerdere decoders behouden hun kosten en de antwoorden langs 13.440 adaptieve testsporen blijven gelijk, inclusief de eerder gevonden 48 foutieve vroege stops. Bij willekeurige lijsten kan een strikt kortere dekking eveneens onmogelijkheid aantonen uit een positief optimaliteitsantwoord. De klasse bewaart niet noodzakelijk de lijstprijs. Zes nieuwe Lean-rapporten staan open; de numerieke scherpte is op papier afgeleid en eindig getoetst, niet formeel bewezen. Geen fysieke QTM- of gemeten runtimeclaim."
     }
   ]
 }
