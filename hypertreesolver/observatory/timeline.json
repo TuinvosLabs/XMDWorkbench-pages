@@ -4570,6 +4570,24 @@
       "status": "active",
       "title": "Formele verificatie HP61: 5.343 bruikbare rapporten, volledig incrementeel geslaagd",
       "summary": "Alle 563 modules zijn incrementeel geslaagd: 558 hergebruikt en vijf nieuw gebouwd, met 34 unieke nieuwe stellingrapporten en uitsluitend toegestane Lean-axioma's. De eerdere blokkade is opgeheven. Onder de gestelde modelvoorwaarden zijn de gemeenschappelijke optimale aanvulling per volledige antwoordklasse, de exacte aanvullingsstrategie en de regels voor ongestelde antwoorden formeel gecontroleerd. De zes aanvullende stellingen van de nieuwe positieve decoder vallen buiten HP61. Geen schone herbouw, onafhankelijke wetenschappelijke eindbeoordeling of nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-two-trials-fixed-suffix-158",
+      "date": "2027-01-02T02:03:38Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Twee proefpanelen voor vaste aanvullingen; één voor de bestaansvraag",
+      "summary": "Voor de volledige klasse van geldige beginlijsten volstaan onder de onderzochte voorwaarden maximaal twee proefpanelen om een vooraf vastgelegde aanvulling op alle invoeren te toetsen. Bij compatibele waarnemingen is de toets ook noodzakelijk; op de veertien standaardvragen is die compatibiliteit automatisch. In 531.441 van de 4.782.969 ternaire antwoordpatronen zijn twee werkelijke proeven nodig voor alle vaste aanvullingen. Voor het bestaan van één gemeenschappelijke kortste aanvulling volstaat één werkelijk lid met voldoende hoge prijs. Een tegenvoorbeeld met extra negatieve waarnemingen begrenst de omgekeerde implicatie. De eindige toets is uitgevoerd; elf nieuwe Lean-rapporten zijn op dit checkpoint nog open. Geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-maximal-trial-price-interval-159",
+      "date": "2027-01-02T02:44:42Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Constructieve keuze van één maximale proef en aaneengesloten prijsinterval",
+      "summary": "Een geobserveerd positief element van het onderscheidende paar krijgt voorrang bij de keuze van één maximaal geprijsd proefpaneel. Daarmee volstaat één kleine maskertoets voor het bestaan van een gemeenschappelijke kortste aanvulling, met compatibiliteit voor de omgekeerde implicatie. Blind het eerste toegelaten element kiezen geeft in de eindige toets 252.240 fout-positieve beslissingen; vier positieve waarnemingen zijn minimaal voor deze specifieke fout. Binnen een antwoordklasse wordt elke gehele prijs tussen twee bereikbare prijzen bereikt; onder compatibiliteit zijn ook de berekende uitersten bereikbaar. De controle omvat 4.782.969 ternaire patronen. Dit vermindert niet de worstcase van veertien lidmaatschapstests. De 25 nieuwe Lean-rapporten vallen buiten de aangevraagde HP62-verificatie. Kosten betreffen aanvullingsrijen, geen fysieke QTM."
     }
   ]
 }
