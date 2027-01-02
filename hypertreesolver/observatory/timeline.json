@@ -4777,6 +4777,24 @@
       "status": "active",
       "title": "Eerste onderscheidingen in werkelijke vierwegclassificatoren",
       "summary": "Een conditionele afleiding koppelt de 32 gewone klassen en 24 gemarkeerde klassen aan echte eerste afscheidingsadressen in een eindige deterministische classificator met twee antwoorden per vraag. De gewone padkosten blijven behouden en de eerste gemarkeerde afscheidingsdiepten begrenzen de volledige gemarkeerde kosten van onderen. De lege gemarkeerde klasse levert de noodzakelijke eenzijdige markering voor de bekende somgrens van 256 antwoordpaarvragen. Een afzonderlijke eindige toets van 384 classificatoren en 9.216 eerste afscheidingsgetuigen ondersteunt de telling en kostenvergelijking. Twaalf nieuwe Lean-rapporten zijn nog open; de formele boomextractie, kostentelling en bovengrens blijven open. Geen nieuwe fysieke QTM-grens of gemeten solverprestatie."
+    },
+    {
+      "id": "formal-distance-optimal-root-profiles-176",
+      "date": "2027-01-02T11:04:16Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Vijf eerste vraagprofielen laten een optimale voortzetting toe",
+      "summary": "Voor de 56 semantische kolomklassen met gelijke gewichten en één onafhankelijke uitvoering per klasse geeft een conditionele afleiding vijf gemarkeerde singletonprofielen die een totale som van 256 antwoordpaarvragen kunnen bereiken. De overige 51 profielen vereisen ten minste 262; die grens is bereikbaar bij een ongemarkeerde singleton. Voor de eerder beschreven scan is de laatste positie van een van de twee conflictbits noodzakelijk en voldoende voor optimale kosten binnen die scanfamilie. Een abstract tegenmodel van 260 toont waarom de semantische wortelvoorwaarde nodig is. De vastgelegde eindige toets omvat 224.400 lokale gevallen en 13.440 uitvoeringen. Vijf nieuwe Lean-rapporten zijn nog open, evenals de formele extractie en bovengrens. Geen fysieke QTM-grens of gemeten solverprestatie."
+    },
+    {
+      "id": "formal-distance-faithful-binary-address-projection-177",
+      "date": "2027-01-02T11:46:16Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Getrouwe binaire projectie van werkelijke vraagadressen",
+      "summary": "Een conditionele constructie behoudt de volledige gewone uitvoeringspaden, prefixes, eindbladeren en eerste onderscheidingsadressen bij projectie van een vierwegclassificator op een binaire restrictie. De tweede antwoordbit moet per bezochte vraag voor alle gewone invoeren vastliggen; zonder die wet ontstaat een projectiebotsing. Herhaalde vraaglabels zijn geen identieke adressen. De eindige toets omvat 256 classificatoren, 8.192 gewone invoeren, 6.144 eerste onderscheidingsadressen, 73.522 prefixes en 25.600 aanvullende prefixcontroles. De elf nieuwe Lean-rapporten zijn nog open. De exacte formele telling van representanten, kostenvergelijking en koppeling aan de ondergrens blijven open. Geen fysieke QTM-grens of gemeten solverprestatie."
     }
   ]
 }
