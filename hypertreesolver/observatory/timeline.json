@@ -4615,6 +4615,33 @@
       "status": "active",
       "title": "Maximaal twee werkelijke proefpanelen; scherp verschil in aanvullingsprijs",
       "summary": "Voor ieder niet-leeg antwoordpad volstaan volgens de nieuwe afleiding twee werkelijke proefpanelen, vooraf gekozen, om alle vaste aanvullingen te toetsen. Eén volstaat precies wanneer ten minste één element van het onderscheidende paar is bevraagd, onafhankelijk van het antwoord. Dan is de vaste minimumprijs gelijk aan de hoogste individuele minimumprijs; anders is zij precies één rij hoger. Dit is niet hetzelfde als een gemeenschappelijke individuele optimale aanvulling. Onafhankelijke eindige factorisatie over 623 rijcoördinaten geeft zeven achtste van de uitbreidbare antwoordpatronen met één voldoende proef en één achtste met twee. Op 23 relevante rijen zijn de aantallen 70.503.364.568 en 10.071.909.224. De elf nieuwe Lean-rapporten zijn nog open; de volledige producttelling en een uitvoerbare algemene selector zijn niet formeel vastgesteld. Geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-hp63-incremental-5390",
+      "date": "2027-01-02T03:52:13Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formele verificatie HP63: 5.390 bruikbare rapporten, volledig incrementeel geslaagd",
+      "summary": "Alle 568 modules zijn incrementeel geslaagd: 565 hergebruikt en drie nieuw gebouwd, met 30 unieke nieuwe stellingrapporten en uitsluitend toegestane Lean-axioma's. De directe dekkingstoets, keuze van een proef met maximale prijs en het conditionele aaneengesloten prijsspectrum zijn formeel gecontroleerd. De oorspronkelijke uitvoer, compilatiesleutels en hergebruik sluiten aan op de vastgelegde verificatie. Geen schone herbouw, onafhankelijke wetenschappelijke eindbeoordeling of nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-deficit-mask-families-162",
+      "date": "2027-01-02T04:00:10Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Exacte tekortmaskers, families en prijsspectra",
+      "summary": "Een conditionele afleiding toetst het gehele gewenste tekortmasker door vereiste treffers toe te voegen en verboden getuigen uit te sluiten; afzonderlijke tekorten testen is onvoldoende. In het onderzochte eindige model zijn er 163 verschillende maskerfamilies inclusief leeg en 16 verschillende prijsspectra. Bij vaste berichtlengte en zonder neveninformatie zijn daarvoor respectievelijk acht en vier bits nodig; dit zijn representatiekosten na observatie, geen waarnemingskosten. De toets omvat 9.216 kleine gevallen en 640 herhaalde panelen. Van de 162 niet-lege families volstaat één werkelijke proef voor 135 families en zijn twee nodig voor 27; dit is geen frequentie van antwoordpaden. Gelijke spectra garanderen geen gemeenschappelijke optimale aanvulling. Vijf Lean-rapporten zijn op dit checkpoint nog open; familietelling en selector zijn niet formeel bewezen. Geen fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-constructive-mask-panel-163",
+      "date": "2027-01-02T04:44:34Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Constructieve selectie van een werkelijk paneel voor een tekortmasker",
+      "summary": "Een expliciete constructie behoudt verplichte positieve antwoorden, ook buiten de oorspronkelijke catalogus, en sluit alle verboden getuigen uit. Een afzonderlijke toets onderscheidt aangeboden diensten van ondubbelzinnige getuigen: het bestaan van een dienst voor iedere eis is op zichzelf niet voldoende. In de eindige toets van 81 antwoordpatronen maal 32 maskers komen alle 2.592 uitkomsten overeen; 576 zijn geldig, waarvan 192 ten onrechte zouden worden afgewezen door uitsluitend catalogusrijen toe te laten. Deze aantallen beschrijven uitsluitend de onderzochte testgevallen, geen algemene frequentie. Elf nieuwe Lean-rapporten wachten op verificatie; formele familietelling en minimale proefselectie blijven open. Geen nieuwe fysieke QTM-grens."
     }
   ]
 }
