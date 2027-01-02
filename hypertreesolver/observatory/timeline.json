@@ -4534,6 +4534,42 @@
       "status": "active",
       "title": "Niet gesteld is niet hetzelfde als negatief beantwoord",
       "summary": "Bij geldige beginlijsten van selectie C kan een ontbrekend antwoord soms uit de overige antwoorden worden afgeleid. De eindige toets van alle veertien mogelijke weggelaten vragen en 8.192 antwoordpatronen per vraag vindt 114.688 klassen: 24.576 leeg en 90.112 bewoond. In 62.592 bewoonde klassen is standaard nee optimaal, in 8.192 is ja afleidbaar en kost standaard nee één extra rij, en in 19.328 zijn geldige uitbreidingen met verschillende prijzen mogelijk. Een concrete klasse met dertien negatieve antwoorden heeft een optimale aanvulling van vier rijen, tegenover vijf bij onterecht standaard nee. Dit is conditioneel op het dienstenmodel en verandert de worstcase-ondergrens voor exacte optimaliteit niet. Zeven nieuwe Lean-rapporten zijn nog open; geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-hp60-partial-5309",
+      "date": "2027-01-02T00:50:26Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formele verificatie HP60: 5.309 bruikbare rapporten, gedeeltelijk geslaagd",
+      "summary": "Van 561 modules zijn 552 hergebruikt en zes nieuw geslaagd, met 35 unieke nieuwe stellingrapporten en uitsluitend toegestane Lean-axioma's. Eén module faalt en twee afhankelijke modules zijn geblokkeerd. Alle negen rapporten uit de mislukte module zijn uitgesloten, waaronder vijf foutherstelrapporten. De constructieve restmaskerdecoder is formeel gecontroleerd; de volledige aanvullende prijsketen nog niet. Uitvoeringsbewijs is brongebonden gecontroleerd; geen schone herbouw of onafhankelijke wetenschappelijke eindbeoordeling."
+    },
+    {
+      "id": "formal-distance-common-optimal-answer-class-156",
+      "date": "2027-01-02T01:00:13Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Eén kortste aanvulling voor een volledige antwoordklasse",
+      "summary": "Voor een volledige klasse van geldige beginlijsten met dezelfde waarnemingen is constante aanvullingsprijs voldoende en noodzakelijk voor het bestaan van één gemeenschappelijke optimale aanvulling, onder de sluitingsvoorwaarden van het model. Van 4.782.969 ternaire antwoordpatronen zijn 531.441 leeg, 1.261.200 niet-leeg met een gemeenschappelijke optimale aanvulling en 2.990.328 incompatibel. De kortste certificaten per invoer variëren van vier tot veertien tests; slechts twee van 12.288 uitbreidbare projecties vereisen veertien. Dit geeft geen gelijktijdige optimale beslisboom. Tegenvoorbeelden begrenzen de uitspraak voor willekeurige deelklassen. Vier Lean-rapporten op dit checkpoint nog open; geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-positive-completion-decoder-157",
+      "date": "2027-01-02T01:48:17Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Constructieve decoder voor uniforme antwoordklassen",
+      "summary": "Binnen de volledige klasse van geldige beginlijsten kan de decoder de positief beantwoorde en nog niet gestelde vragen gebruiken om één gemeenschappelijke optimale aanvulling te construeren wanneer die bestaat. De toegevoegde vragen zijn een rekenhulpmiddel, geen feitelijke waarnemingen. De eindige toets van 4.782.969 ternaire patronen bevestigt dit voor alle 1.261.200 niet-lege uniforme klassen; standaard negatief invullen kost bij 504.480 daarvan één rij extra (40% bij gelijk gewogen patronen, geen kansverdeling over invoer). Voor willekeurige beperkte deelklassen faalt de regel. Zes nieuwe Lean-rapporten staan nog open; geen nieuwe fysieke QTM-grens."
+    },
+    {
+      "id": "formal-distance-hp61-incremental-5343",
+      "date": "2027-01-02T01:51:03Z",
+      "track": "solver",
+      "wave": "Formele afstand",
+      "status": "active",
+      "title": "Formele verificatie HP61: 5.343 bruikbare rapporten, volledig incrementeel geslaagd",
+      "summary": "Alle 563 modules zijn incrementeel geslaagd: 558 hergebruikt en vijf nieuw gebouwd, met 34 unieke nieuwe stellingrapporten en uitsluitend toegestane Lean-axioma's. De eerdere blokkade is opgeheven. Onder de gestelde modelvoorwaarden zijn de gemeenschappelijke optimale aanvulling per volledige antwoordklasse, de exacte aanvullingsstrategie en de regels voor ongestelde antwoorden formeel gecontroleerd. De zes aanvullende stellingen van de nieuwe positieve decoder vallen buiten HP61. Geen schone herbouw, onafhankelijke wetenschappelijke eindbeoordeling of nieuwe fysieke QTM-grens."
     }
   ]
 }
